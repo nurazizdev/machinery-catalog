@@ -1,0 +1,51 @@
+---
+import { getLangFromUrl, useTranslations } from "../i18n/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const items = [
+  {
+    titleKey: "trust.years.title",
+    descKey: "trust.years.desc",
+    icon: "M12 2 3 6v6c0 5 4 8.5 9 10 5-1.5 9-5 9-10V6l-9-4Z M9 12l2 2 4-4",
+  },
+  {
+    titleKey: "trust.certified.title",
+    descKey: "trust.certified.desc",
+    icon: "M12 2 3 6v6c0 5 4 8.5 9 10 5-1.5 9-5 9-10V6l-9-4Z",
+  },
+  {
+    titleKey: "trust.shipping.title",
+    descKey: "trust.shipping.desc",
+    icon: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z M3 12h18 M12 3c2.5 2.5 3.5 6 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-6-3.5-9S9.5 5.5 12 3Z",
+  },
+  {
+    titleKey: "trust.support.title",
+    descKey: "trust.support.desc",
+    icon: "M4 13v-1a8 8 0 1 1 16 0v1 M4 13a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h1v-6H4Z M20 13a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-1v-6h1Z",
+  },
+] as const;
+---
+
+<section class="py-20 sm:py-24">
+  <div class="container-page">
+    <h2 class="text-center font-heading text-3xl font-extrabold text-ink-900 sm:text-4xl" data-reveal>
+      {t("trust.heading")}
+    </h2>
+
+    <div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4" data-reveal-group>
+      {items.map((item) => (
+        <div class="text-center">
+          <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-accent-50 text-accent-600">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d={item.icon} stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="mt-4 font-heading text-base font-bold text-ink-900">{t(item.titleKey)}</h3>
+          <p class="mt-2 text-sm text-ink-500">{t(item.descKey)}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

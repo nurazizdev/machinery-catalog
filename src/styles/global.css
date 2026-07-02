@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/manrope";
+
+/*
+  RADIANS design tokens.
+  Accent scale is generated around the brand blue #1B4B8F (accent-600).
+  Swap these values to re-theme the whole site.
+*/
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-accent-50: #eef3fa;
+  --color-accent-100: #d9e4f4;
+  --color-accent-200: #b3c9e9;
+  --color-accent-300: #8dadde;
+  --color-accent-400: #4e7cc4;
+  --color-accent-500: #23579e;
+  --color-accent-600: #1b4b8f;
+  --color-accent-700: #163e77;
+  --color-accent-800: #12315f;
+  --color-accent-900: #0d2447;
+
+  --color-ink-50: #f7f8f9;
+  --color-ink-100: #eceef0;
+  --color-ink-200: #d5d9de;
+  --color-ink-300: #adb5bd;
+  --color-ink-400: #7c8792;
+  --color-ink-500: #5a6570;
+  --color-ink-600: #414a53;
+  --color-ink-700: #2f363d;
+  --color-ink-800: #1f2429;
+  --color-ink-900: #14171a;
+
+  --shadow-card: 0 1px 2px rgba(20, 23, 26, 0.04), 0 8px 24px rgba(20, 23, 26, 0.06);
+  --shadow-card-hover: 0 4px 8px rgba(20, 23, 26, 0.06), 0 16px 40px rgba(20, 23, 26, 0.12);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink-800);
+    scroll-behavior: auto; /* Lenis drives smooth scroll; native smooth-scroll would fight it */
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  body {
+    background-color: #ffffff;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-accent-600 px-6 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-accent-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-600;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-ink-200 bg-white px-6 py-3 text-sm font-semibold text-ink-800 transition-colors duration-200 hover:border-accent-600 hover:text-accent-600;
+  }
+
+  .card {
+    box-shadow: var(--shadow-card);
+    @apply rounded-lg bg-white transition-[transform,box-shadow] duration-300 ease-out;
+  }
+
+  .card:hover {
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-4px);
+  }
+
+  .section-eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.14em] text-accent-600;
+  }
+
+  /* Sticky header: shrinks + gains a background/shadow once the page scrolls */
+  .site-header {
+    @apply sticky top-0 z-50 w-full border-b border-transparent bg-white/95 backdrop-blur transition-[border-color,box-shadow] duration-300;
+  }
+  .site-header.is-scrolled {
+    @apply border-ink-100 shadow-sm;
+  }
+  .site-header-inner {
+    @apply flex items-center justify-between gap-6 py-5 transition-[padding] duration-300;
+  }
+  .site-header.is-scrolled .site-header-inner {
+    @apply py-3;
+  }
+
+  /* Mega-menu: pure-CSS height/opacity transition on hover or keyboard focus */
+  .mega-menu-panel {
+    @apply invisible absolute left-1/2 top-full grid w-[min(90vw,780px)] -translate-x-1/2 grid-rows-[0fr] opacity-0 transition-[grid-template-rows,opacity,visibility] duration-300 ease-out;
+  }
+  .group\/nav:hover .mega-menu-panel,
+  .group\/nav:focus-within .mega-menu-panel {
+    @apply visible grid-rows-[1fr] opacity-100;
+  }
+  .mega-menu-panel > div {
+    @apply overflow-hidden;
+  }
+
+  /* Product card image crossfade. Gated to real-hover/fine-pointer devices only,
+     so touch devices never get stuck in a "hovered" state after a tap. */
+  .product-card-img-primary,
+  .product-card-img-secondary {
+    @apply absolute inset-0 h-full w-full object-cover transition-opacity duration-[250ms] ease-out;
+  }
+  .product-card-img-primary {
+    @apply opacity-100;
+  }
+  .product-card-img-secondary {
+    @apply opacity-0;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .product-card:hover .product-card-img-primary {
+      opacity: 0;
+    }
+    .product-card:hover .product-card-img-secondary {
+      opacity: 1;
+    }
+  }
+}

@@ -1,0 +1,48 @@
+---
+import { Image } from "astro:assets";
+import type { CollectionEntry } from "astro:content";
+import { getCategory } from "../data/categories";
+import { getLangFromUrl, useTranslations, useTranslatedPath } from "../i18n/utils";
+
+interface Props {
+  product: CollectionEntry<"products-uz"> | CollectionEntry<"products-ru">;
+}
+
+const { product } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const translatePath = useTranslatedPath(lang);
+
+const category = getCategory(product.data.category);
+const secondaryImage = product.data.galleryImages[1] ?? product.data.galleryImages[0];
+---
+
+<a href={translatePath(`/products/${product.id}`)} class="product-card card group block overflow-hidden">
+  <div class="relative aspect-[4/3] overflow-hidden bg-ink-50">
+    <Image
+      src={product.data.mainImage}
+      alt={product.data.name}
+      width={640}
+      height={480}
+      class="product-card-img-primary"
+      loading="lazy"
+    />
+    <Image
+      src={secondaryImage}
+      alt=""
+      width={640}
+      height={480}
+      class="product-card-img-secondary"
+      loading="lazy"
+      aria-hidden="true"
+    />
+  </div>
+  <div class="p-5">
+    {category && <p class="text-xs font-semibold uppercase tracking-wide text-accent-600">{category.name[lang]}</p>}
+    <h3 class="mt-1 font-heading text-lg font-bold text-ink-900">{product.data.name}</h3>
+    <p class="mt-2 line-clamp-2 text-sm text-ink-500">{product.data.shortDescription}</p>
+    <span class="btn-secondary mt-4 inline-flex px-4 py-2 text-xs">
+      {t("cta.requestQuote")}
+    </span>
+  </div>
+</a>

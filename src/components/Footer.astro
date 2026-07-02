@@ -1,0 +1,92 @@
+---
+import { categories } from "../data/categories";
+import { getLangFromUrl, useTranslations, useTranslatedPath } from "../i18n/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const translatePath = useTranslatedPath(lang);
+
+const year = new Date().getFullYear();
+
+const quickLinks = [
+  { href: translatePath("/"), label: t("nav.home") },
+  { href: translatePath("/products"), label: t("nav.allProducts") },
+  { href: translatePath("/applications"), label: t("nav.applications") },
+  { href: translatePath("/about"), label: t("nav.about") },
+  { href: translatePath("/contact"), label: t("nav.contact") },
+];
+---
+
+<footer class="border-t border-ink-100 bg-ink-900 text-ink-200">
+  <div class="container-page grid grid-cols-1 gap-10 py-16 sm:grid-cols-2 lg:grid-cols-4">
+    <div>
+      <p class="font-heading text-xl font-extrabold text-white">RADIANS</p>
+      <p class="mt-3 max-w-xs text-sm text-ink-300">{t("footer.tagline")}</p>
+      <ul class="mt-5 space-y-2 text-sm">
+        <!-- Placeholder contact details — replace with the company's real information -->
+        <li>
+          <a href="tel:+998000000000" class="transition-colors hover:text-white">+998 00 000 00 00</a>
+        </li>
+        <li>
+          <a href="mailto:info@radians.example" class="transition-colors hover:text-white">info@radians.example</a>
+        </li>
+        <li class="text-ink-300">Toshkent, O‘zbekiston</li>
+      </ul>
+    </div>
+
+    <div>
+      <p class="text-sm font-semibold uppercase tracking-wide text-white">{t("footer.quickLinks")}</p>
+      <ul class="mt-4 space-y-2 text-sm">
+        {quickLinks.map((link) => (
+          <li>
+            <a href={link.href} class="text-ink-300 transition-colors hover:text-white">{link.label}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div>
+      <p class="text-sm font-semibold uppercase tracking-wide text-white">{t("nav.products")}</p>
+      <ul class="mt-4 space-y-2 text-sm">
+        {categories.map((category) => (
+          <li>
+            <a
+              href={translatePath(`/products/category/${category.slug}`)}
+              class="text-ink-300 transition-colors hover:text-white"
+            >
+              {category.name[lang]}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div>
+      <p class="text-sm font-semibold uppercase tracking-wide text-white">{t("footer.newsletter.heading")}</p>
+      <!--
+        TODO: replace YOUR_FORM_ID with your real Formspree form ID (https://formspree.io/).
+        This same pattern (POST to Formspree) is reused for the quote-request modal on product pages.
+      -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="mt-4 flex flex-col gap-3">
+        <label for="newsletter-email" class="sr-only">{t("footer.newsletter.placeholder")}</label>
+        <input
+          id="newsletter-email"
+          type="email"
+          name="email"
+          required
+          placeholder={t("footer.newsletter.placeholder")}
+          class="rounded-md border border-ink-700 bg-ink-800 px-4 py-2.5 text-sm text-white placeholder:text-ink-400 focus:border-accent-400 focus:outline-none"
+        />
+        <button type="submit" class="btn-primary">
+          {t("cta.subscribe")}
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="border-t border-ink-800">
+    <div class="container-page flex flex-col items-center justify-between gap-2 py-6 text-xs text-ink-400 sm:flex-row">
+      <p>&copy; {year} RADIANS. {t("footer.rights")}</p>
+    </div>
+  </div>
+</footer>
