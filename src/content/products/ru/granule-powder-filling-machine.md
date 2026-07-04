@@ -1,6 +1,6 @@
 ---
 name: "RDS-GF20 Весовой дозатор для гранул и порошков"
-category: "filling-machines"
+category: "filling-machine"
 shortDescription: "Оборудование на базе цифровых весов для точной фасовки гранулированных и порошковых продуктов."
 mainImage: "../../../assets/products/photo_2026-03-26_16-07-20.jpg"
 galleryImages:

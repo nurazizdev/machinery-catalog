@@ -1,0 +1,72 @@
+---
+import Section from "./Section.astro";
+import { getLangFromUrl, useTranslations } from "../i18n/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const faqs = [
+  {
+    question: { uz: "Buyurtma qanday amalga oshiriladi?", ru: "Как оформляется заказ?" },
+    answer: {
+      uz: "Kerakli mahsulot sahifasida \"Narx so‘rash\" tugmasini bosing yoki biz bilan telefon/Telegram orqali bog‘laning — talablaringizni aniqlashtirib, taklif tayyorlaymiz.",
+      ru: "Нажмите «Запросить цену» на странице нужного товара или свяжитесь с нами по телефону/Telegram — мы уточним требования и подготовим предложение.",
+    },
+  },
+  {
+    question: { uz: "Yetkazib berish muddati qancha?", ru: "Какие сроки изготовления и поставки?" },
+    answer: {
+      uz: "Muddat mashina turi va buyurtma hajmiga qarab farq qiladi. Aniq muddat narx so‘rovi bilan birga taqdim etiladi.",
+      ru: "Срок зависит от типа оборудования и объёма заказа. Точный срок сообщается вместе с коммерческим предложением.",
+    },
+  },
+  {
+    question: { uz: "Kafolat qanday ta’minlanadi?", ru: "Как обеспечивается гарантия?" },
+    answer: {
+      uz: "Barcha uskunalarga standart ishlab chiqaruvchi kafolati beriladi, muddati mashina turiga qarab belgilanadi.",
+      ru: "На всё оборудование предоставляется стандартная гарантия производителя, срок зависит от типа машины.",
+    },
+  },
+  {
+    question: { uz: "Xalqaro yetkazib berish mumkinmi?", ru: "Возможна ли доставка за рубеж?" },
+    answer: {
+      uz: "Ha, eksportga tayyor qadoqlash va logistika hamkorlari orqali dunyoning istalgan nuqtasiga yetkazib beramiz.",
+      ru: "Да, доставляем в любую точку мира с экспортной упаковкой через наших логистических партнёров.",
+    },
+  },
+  {
+    question: { uz: "Mashinani ehtiyojimga moslashtirish mumkinmi?", ru: "Можно ли адаптировать машину под мои задачи?" },
+    answer: {
+      uz: "Ha, ko‘pgina modellar sig‘im, idish o‘lchami va boshqaruv talablaringizga moslashtiriladi. Batafsil ma’lumot uchun biz bilan bog‘laning.",
+      ru: "Да, многие модели адаптируются под ваш объём, размер тары и требования к управлению. Свяжитесь с нами для подробностей.",
+    },
+  },
+] as const;
+---
+
+<Section scheme="alt">
+  <div class="container-page">
+    <div class="mx-auto max-w-2xl text-center">
+      <p class="section-eyebrow" data-reveal>{t("faq.eyebrow")}</p>
+      <h2 class="mt-3 font-heading text-3xl font-extrabold text-ink-900 sm:text-4xl" data-reveal>{t("faq.heading")}</h2>
+      <p class="mt-4 text-ink-500" data-reveal>{t("faq.subheading")}</p>
+    </div>
+
+    <div class="mx-auto mt-10 max-w-3xl divide-y divide-ink-100 rounded-lg bg-white shadow-card" data-reveal-group>
+      {faqs.map((faq, i) => (
+        <div class="faq-item">
+          <input type="checkbox" id={`faq-${i}`} class="hidden" />
+          <label for={`faq-${i}`} class="flex cursor-pointer items-center justify-between gap-4 px-6 py-5">
+            <span class="font-heading text-base font-bold text-ink-900">{faq.question[lang]}</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" class="faq-chevron shrink-0 text-ink-400">
+              <path d="M3.5 6L8 10.5 12.5 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </label>
+          <div class="faq-answer">
+            <p class="overflow-hidden px-6 pb-5 text-sm text-ink-500">{faq.answer[lang]}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</Section>

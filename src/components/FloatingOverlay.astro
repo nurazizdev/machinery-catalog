@@ -1,0 +1,41 @@
+---
+/**
+ * Floating-content-over-media utility (Part 2.4). Pass the background image or
+ * video into the "media" slot (absolutely positioned, fill the container) and
+ * the text/CTA block into the "content" slot. This single component powers
+ * the hero, every promo banner slide, and the video interstitial.
+ */
+interface Props {
+  hAlign?: "left" | "center" | "right";
+  vAlign?: "top" | "center" | "bottom";
+  overlay?: boolean;
+  padding?: string;
+  contentClass?: string;
+}
+
+const {
+  hAlign = "center",
+  vAlign = "bottom",
+  overlay = true,
+  padding = "p-8 sm:p-12 lg:p-16",
+  contentClass = "",
+} = Astro.props;
+
+const justify = { left: "justify-start", center: "justify-center", right: "justify-end" }[hAlign];
+const items = { top: "items-start", center: "items-center", bottom: "items-end" }[vAlign];
+const textAlign = { left: "text-left", center: "text-center", right: "text-right" }[hAlign];
+---
+
+<div class="relative h-full w-full overflow-hidden">
+  <slot name="media" />
+
+  {overlay && (
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-900/80 via-ink-900/30 to-ink-900/0" />
+  )}
+
+  <div class={`relative flex h-full w-full ${items} ${justify} ${padding}`}>
+    <div class={`max-w-xl text-white ${textAlign} ${contentClass}`} data-reveal>
+      <slot name="content" />
+    </div>
+  </div>
+</div>

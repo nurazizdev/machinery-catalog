@@ -1,0 +1,31 @@
+---
+import FloatingOverlay from "./FloatingOverlay.astro";
+import interstitialVideo from "../assets/product-videos/IMG_0672.MP4";
+import posterImage from "../assets/products/photo_2026-03-27_15-57-00.jpg";
+import { getLangFromUrl, useTranslations, useTranslatedPath } from "../i18n/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const translatePath = useTranslatedPath(lang);
+---
+
+<section class="relative h-[420px] sm:h-[500px]">
+  <FloatingOverlay hAlign="center" vAlign="center">
+    <video
+      slot="media"
+      class="absolute inset-0 h-full w-full object-cover"
+      src={interstitialVideo}
+      poster={posterImage.src}
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="none"
+    />
+    <Fragment slot="content">
+      <h2 class="font-heading text-3xl font-extrabold sm:text-4xl">{t("interstitial.heading")}</h2>
+      <p class="mt-4 text-white/85">{t("interstitial.subtext")}</p>
+      <a href={translatePath("/products")} class="btn-primary mt-8">{t("cta.viewAll")}</a>
+    </Fragment>
+  </FloatingOverlay>
+</section>

@@ -1,6 +1,6 @@
 ---
 name: "RDS-LF80 Двухканальная машина для розлива жидкости"
-category: "filling-machines"
+category: "filling-machine"
 shortDescription: "Точный дозатор с цифровым управлением для лаборатории и мелкосерийного производства."
 mainImage: "../../../assets/products/photo_2026-04-07_17-18-07.jpg"
 galleryImages:
@@ -25,6 +25,7 @@ specs:
     value: "220В, 50Гц"
   - label: "Вес"
     value: "12 кг"
+demoVideo: "https://youtu.be/qb4Ar9W69go"
 datasheetPdf: "/datasheets/rds-lf80.pdf"
 industries: ["cosmetic", "pharmaceutical", "chemical"]
 featured: true

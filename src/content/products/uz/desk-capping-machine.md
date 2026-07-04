@@ -1,6 +1,6 @@
 ---
 name: "RDS-CP210 Stol usti pnevmatik qopqoqlash mashinasi"
-category: "capping-machines"
+category: "capping-machine"
 shortDescription: "Ikki boshli, pnevmatik boshqariladigan, raqamli sozlanadigan qopqoqlash uskunasi."
 mainImage: "../../../assets/products/photo_2026-04-18_12-46-44.jpg"
 galleryImages:
@@ -24,6 +24,7 @@ specs:
     value: "Alyuminiy profil, SUS304 asos plita"
   - label: "Og‘irligi"
     value: "22 kg"
+demoVideo: "https://youtu.be/QuI_vLqJHPo"
 datasheetPdf: "/datasheets/rds-cp210.pdf"
 industries: ["cosmetic", "pharmaceutical", "chemical"]
 featured: true

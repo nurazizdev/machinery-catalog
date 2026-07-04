@@ -1,150 +1,321 @@
 ---
 import { categories } from "../data/categories";
 import { getLangFromUrl, useTranslations, useTranslatedPath, getLocalizedPath, languages } from "../i18n/utils";
+import AnnouncementBar from "./AnnouncementBar.astro";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
 
-const navLinks = [
-  { href: translatePath("/"), label: t("nav.home") },
-  { href: translatePath("/about"), label: t("nav.about") },
-  { href: translatePath("/applications"), label: t("nav.applications") },
+const PHONE_DISPLAY = "+998 93 389 11 22";
+const PHONE_HREF = "tel:+998933891122";
+const YOUTUBE_URL = "https://www.youtube.com/@RADIANSUZ";
+const INSTAGRAM_URL = "https://www.instagram.com/radians.uz/";
+const TELEGRAM_URL = "https://t.me/radians_uz";
+
+const aboutLinks = [
+  { href: translatePath("/about"), label: t("nav.aboutUs") },
   { href: translatePath("/contact"), label: t("nav.contact") },
+  { href: translatePath("/faq"), label: t("nav.faq") },
 ];
 ---
 
 <header class="site-header" data-header>
-  <div class="container-page site-header-inner">
-    <a href={translatePath("/")} class="font-heading text-xl font-extrabold tracking-tight text-ink-900">
-      RADIANS
-    </a>
+  <AnnouncementBar />
 
-    <nav class="hidden items-center gap-8 md:flex" aria-label="Main">
-      <a href={navLinks[0].href} class="text-sm font-medium text-ink-700 transition-colors hover:text-accent-600">
-        {navLinks[0].label}
+  <div class="header-row border-b border-ink-100 bg-white">
+    <div class="container-page site-header-inner">
+      <a href={translatePath("/")} class="font-heading text-xl font-extrabold tracking-tight text-ink-900 sm:text-2xl">
+        RADIANS
       </a>
 
-      <div class="group/nav relative">
+      <a
+        href={PHONE_HREF}
+        class="hidden items-center gap-2 text-base font-bold text-accent-600 transition-colors hover:text-accent-700 sm:flex sm:text-lg"
+        aria-label={t("nav.callUs")}
+      >
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="shrink-0">
+          <path
+            d="M4.2 2.8h2.9l1.3 3.9-1.9 1.6a10 10 0 0 0 5.2 5.2l1.6-1.9 3.9 1.3v2.9a1.4 1.4 0 0 1-1.5 1.4A14.7 14.7 0 0 1 2.8 4.3a1.4 1.4 0 0 1 1.4-1.5Z"
+            stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"
+          />
+        </svg>
+        {PHONE_DISPLAY}
+      </a>
+
+      <div class="flex items-center gap-4">
+        <input type="checkbox" id="search-toggle" class="peer/search hidden" />
+        <label
+          for="search-toggle"
+          class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-md text-ink-600 transition-colors hover:bg-accent-50 hover:text-accent-600"
+          aria-label={t("nav.search")}
+        >
+          <svg width="19" height="19" viewBox="0 0 19 19" fill="none" aria-hidden="true">
+            <circle cx="8.5" cy="8.5" r="6" stroke="currentColor" stroke-width="1.5" />
+            <path d="M13.2 13.2 17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </label>
+
+        <div class="hidden items-center gap-3 sm:flex">
+          <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="text-ink-500 transition-colors hover:text-accent-600">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M22 12s0-3.2-.4-4.7a2.9 2.9 0 0 0-2-2C17.9 5 12 5 12 5s-5.9 0-7.6.3a2.9 2.9 0 0 0-2 2C2 8.8 2 12 2 12s0 3.2.4 4.7a2.9 2.9 0 0 0 2 2C6.1 19 12 19 12 19s5.9 0 7.6-.3a2.9 2.9 0 0 0 2-2C22 15.2 22 12 22 12Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="m10 9.5 5 2.5-5 2.5v-5Z" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-ink-500 transition-colors hover:text-accent-600">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="17.2" cy="6.8" r="1" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="text-ink-500 transition-colors hover:text-accent-600">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 4 3 11.5l6 2m12-9.5-2.2 15L9 14m12-9.5L9 14m0 0-.5 5.5L12 15.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <input type="checkbox" id="mobile-menu-toggle" class="peer/mobile hidden" />
+        <label
+          for="mobile-menu-toggle"
+          class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-md text-ink-700 lg:hidden"
+          aria-label="Menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+            <path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </label>
+      </div>
+    </div>
+
+    <div class="search-panel">
+      <div class="container-page overflow-hidden py-4">
+        <form action={translatePath("/products")} method="GET" class="flex items-center gap-3">
+          <input
+            type="search"
+            name="q"
+            placeholder={t("nav.search")}
+            class="w-full rounded-md border border-ink-200 px-4 py-2.5 text-sm focus:border-accent-500 focus:outline-none"
+          />
+          <button type="submit" class="btn-primary shrink-0">{t("nav.search")}</button>
+        </form>
+      </div>
+    </div>
+
+    <a
+      href={PHONE_HREF}
+      class="flex items-center justify-center gap-2 border-t border-ink-100 bg-accent-50 py-2 text-sm font-bold text-accent-700 sm:hidden"
+      aria-label={t("nav.callUs")}
+    >
+      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M4.2 2.8h2.9l1.3 3.9-1.9 1.6a10 10 0 0 0 5.2 5.2l1.6-1.9 3.9 1.3v2.9a1.4 1.4 0 0 1-1.5 1.4A14.7 14.7 0 0 1 2.8 4.3a1.4 1.4 0 0 1 1.4-1.5Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      {PHONE_DISPLAY}
+    </a>
+  </div>
+
+  <nav class="relative hidden bg-white lg:block" aria-label="Main">
+    <div class="container-page flex items-center gap-8 py-3">
+      <a href={translatePath("/")} class="text-sm font-medium text-ink-700 transition-colors hover:text-accent-600">
+        {t("nav.home")}
+      </a>
+
+      <div class="group/nav">
         <button
           type="button"
           class="flex items-center gap-1 text-sm font-medium text-ink-700 transition-colors hover:text-accent-600"
           aria-haspopup="true"
         >
           {t("nav.products")}
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" class="mt-0.5">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" class="mt-0.5 transition-transform duration-200 group-hover/nav:rotate-180">
             <path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </button>
 
         <div class="mega-menu-panel">
-          <div class="mt-3 rounded-lg border border-ink-100 bg-white p-6 shadow-card-hover" style="box-shadow: var(--shadow-card-hover);">
-            <div class="grid grid-cols-2 gap-5 sm:grid-cols-4">
+          <div class="border-t border-ink-100 bg-white shadow-card-hover">
+            <div class="container-page grid grid-cols-2 gap-x-6 gap-y-8 py-8 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-8">
               {categories.map((category) => (
-                <a
-                  href={translatePath(`/products/category/${category.slug}`)}
-                  class="group/item rounded-md p-2 transition-colors hover:bg-accent-50"
-                >
-                  <span class="block text-sm font-semibold text-ink-800 group-hover/item:text-accent-700">
+                <div>
+                  <a
+                    href={translatePath(`/products/category/${category.slug}`)}
+                    class="block font-heading text-sm font-bold text-ink-900 transition-colors hover:text-accent-600"
+                  >
                     {category.name[lang]}
-                  </span>
-                  <span class="mt-1 block text-xs text-ink-500">
-                    {category.description[lang]}
-                  </span>
-                </a>
+                  </a>
+                  <ul class="mt-3 space-y-2">
+                    {category.subtypes.map((subtype) => (
+                      <li>
+                        <a
+                          href={translatePath(`/products/category/${category.slug}?type=${subtype.slug}`)}
+                          class="text-sm text-ink-500 transition-colors hover:text-accent-600"
+                        >
+                          {subtype.name[lang]}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-              <a
-                href={translatePath("/products")}
-                class="flex items-center gap-1 rounded-md p-2 text-sm font-semibold text-accent-600 transition-colors hover:bg-accent-50"
-              >
-                {t("nav.allProducts")} &rarr;
-              </a>
+            </div>
+            <div class="border-t border-ink-100 bg-ink-50">
+              <div class="container-page py-4">
+                <a href={translatePath("/products")} class="inline-flex items-center gap-1 text-sm font-semibold text-accent-600 hover:text-accent-700">
+                  {t("nav.allProducts")} &rarr;
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </div>
 
-      {navLinks.slice(1).map((link) => (
-        <a href={link.href} class="text-sm font-medium text-ink-700 transition-colors hover:text-accent-600">
-          {link.label}
+      <a href={translatePath("/applications")} class="text-sm font-medium text-ink-700 transition-colors hover:text-accent-600">
+        {t("nav.applications")}
+      </a>
+
+      <div class="group/about relative" data-about-menu>
+        <button
+          type="button"
+          class="flex items-center gap-1 text-sm font-medium text-ink-700 transition-colors hover:text-accent-600"
+          aria-haspopup="true"
+        >
+          {t("nav.about")}
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" class="mt-0.5 transition-transform duration-200 group-hover/about:rotate-180">
+            <path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+        <div class="about-menu-panel">
+          <div class="mt-3 min-w-[180px] rounded-lg border border-ink-100 bg-white p-2 shadow-card-hover">
+            {aboutLinks.map((link) => (
+              <a href={link.href} class="block rounded-md px-3 py-2 text-sm text-ink-700 transition-colors hover:bg-accent-50 hover:text-accent-600">
+                {link.label}
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <a href={translatePath("/contact")} class="text-sm font-medium text-ink-700 transition-colors hover:text-accent-600">
+        {t("nav.contact")}
+      </a>
+
+      <div class="ml-auto flex items-center gap-5">
+        <div class="flex items-center gap-2 text-sm" aria-label={t("lang.switch")}>
+          {Object.entries(languages).map(([code], i) => (
+            <>
+              {i > 0 && <span class="text-ink-300">/</span>}
+              <a
+                href={getLocalizedPath(Astro.url.pathname, code as "uz" | "ru")}
+                class={`font-medium transition-colors ${lang === code ? "text-accent-600" : "text-ink-500 hover:text-accent-600"}`}
+                aria-current={lang === code ? "true" : undefined}
+              >
+                {code.toUpperCase()}
+              </a>
+            </>
+          ))}
+        </div>
+        <a href={translatePath("/contact")} class="btn-primary">
+          {t("cta.requestQuote")}
         </a>
-      ))}
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile slide-out drawer -->
+  <label for="mobile-menu-toggle" class="drawer-backdrop" aria-hidden="true"></label>
+  <div id="mobile-menu-panel" class="mobile-drawer">
+    <nav class="flex h-full flex-col overflow-y-auto p-6" aria-label="Mobile">
+      <a href={translatePath("/")} class="rounded-md px-3 py-3 text-base font-medium text-ink-800 hover:bg-accent-50">
+        {t("nav.home")}
+      </a>
+
+      <details class="mobile-accordion">
+        <summary class="rounded-md px-3 py-3 text-base font-semibold text-ink-800 hover:bg-accent-50">
+          {t("nav.products")}
+        </summary>
+        <div class="pl-3">
+          {categories.map((category) => (
+            <details class="mobile-accordion">
+              <summary class="rounded-md px-3 py-2.5 text-sm font-semibold text-ink-700 hover:bg-accent-50">
+                {category.name[lang]}
+              </summary>
+              <ul class="pl-3">
+                {category.subtypes.map((subtype) => (
+                  <li>
+                    <a
+                      href={translatePath(`/products/category/${category.slug}?type=${subtype.slug}`)}
+                      class="block rounded-md px-3 py-2 text-sm text-ink-500 hover:bg-accent-50"
+                    >
+                      {subtype.name[lang]}
+                    </a>
+                  </li>
+                ))}
+                <li>
+                  <a
+                    href={translatePath(`/products/category/${category.slug}`)}
+                    class="block rounded-md px-3 py-2 text-sm font-medium text-accent-600 hover:bg-accent-50"
+                  >
+                    {t("nav.viewCategory")} &rarr;
+                  </a>
+                </li>
+              </ul>
+            </details>
+          ))}
+        </div>
+      </details>
+
+      <a href={translatePath("/products")} class="rounded-md px-3 py-3 text-base font-semibold text-accent-600 hover:bg-accent-50">
+        {t("nav.allProducts")}
+      </a>
+      <a href={translatePath("/applications")} class="rounded-md px-3 py-3 text-base font-medium text-ink-800 hover:bg-accent-50">
+        {t("nav.applications")}
+      </a>
+
+      <details class="mobile-accordion">
+        <summary class="rounded-md px-3 py-3 text-base font-semibold text-ink-800 hover:bg-accent-50">
+          {t("nav.about")}
+        </summary>
+        <div class="pl-3">
+          {aboutLinks.map((link) => (
+            <a href={link.href} class="block rounded-md px-3 py-2.5 text-sm text-ink-700 hover:bg-accent-50">
+              {link.label}
+            </a>
+          ))}
+        </div>
+      </details>
+
+      <a href={translatePath("/contact")} class="rounded-md px-3 py-3 text-base font-medium text-ink-800 hover:bg-accent-50">
+        {t("nav.contact")}
+      </a>
+
+      <div class="mt-4 flex items-center gap-4 border-t border-ink-100 pt-4">
+        <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="text-ink-500 hover:text-accent-600">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 12s0-3.2-.4-4.7a2.9 2.9 0 0 0-2-2C17.9 5 12 5 12 5s-5.9 0-7.6.3a2.9 2.9 0 0 0-2 2C2 8.8 2 12 2 12s0 3.2.4 4.7a2.9 2.9 0 0 0 2 2C6.1 19 12 19 12 19s5.9 0 7.6-.3a2.9 2.9 0 0 0 2-2C22 15.2 22 12 22 12Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m10 9.5 5 2.5-5 2.5v-5Z" fill="currentColor"/></svg>
+        </a>
+        <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-ink-500 hover:text-accent-600">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg>
+        </a>
+        <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="text-ink-500 hover:text-accent-600">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 4 3 11.5l6 2m12-9.5-2.2 15L9 14m12-9.5L9 14m0 0-.5 5.5L12 15.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="ml-auto flex items-center gap-2 text-sm">
+          {Object.entries(languages).map(([code], i) => (
+            <>
+              {i > 0 && <span class="text-ink-300">/</span>}
+              <a href={getLocalizedPath(Astro.url.pathname, code as "uz" | "ru")} class={`font-medium ${lang === code ? "text-accent-600" : "text-ink-500"}`}>
+                {code.toUpperCase()}
+              </a>
+            </>
+          ))}
+        </div>
+      </div>
+
+      <a href={translatePath("/contact")} class="btn-primary mt-4 w-full">
+        {t("cta.requestQuote")}
+      </a>
     </nav>
-
-    <div class="hidden items-center gap-5 md:flex">
-      <div class="flex items-center gap-2 text-sm" aria-label={t("lang.switch")}>
-        {Object.entries(languages).map(([code, label], i) => (
-          <>
-            {i > 0 && <span class="text-ink-300">/</span>}
-            <a
-              href={getLocalizedPath(Astro.url.pathname, code as "uz" | "ru")}
-              class={`font-medium transition-colors ${lang === code ? "text-accent-600" : "text-ink-500 hover:text-accent-600"}`}
-              aria-current={lang === code ? "true" : undefined}
-            >
-              {code.toUpperCase()}
-            </a>
-          </>
-        ))}
-      </div>
-      <a href={translatePath("/contact")} class="btn-primary">
-        {t("cta.requestQuote")}
-      </a>
-    </div>
-
-    <input type="checkbox" id="mobile-menu-toggle" class="peer hidden" />
-    <label
-      for="mobile-menu-toggle"
-      class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-md text-ink-700 md:hidden"
-      aria-label="Menu"
-    >
-      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
-        <path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-      </svg>
-    </label>
-
-    <div
-      id="mobile-menu-panel"
-      class="fixed inset-x-0 top-[var(--mobile-header-h,64px)] z-40 hidden max-h-[calc(100vh-var(--mobile-header-h,64px))] overflow-y-auto border-t border-ink-100 bg-white p-6 shadow-lg peer-checked:flex md:hidden"
-      style="flex-direction: column;"
-    >
-      <nav class="flex flex-col gap-1" aria-label="Mobile">
-        {navLinks.map((link) => (
-          <a href={link.href} class="rounded-md px-3 py-3 text-base font-medium text-ink-800 hover:bg-accent-50">
-            {link.label}
-          </a>
-        ))}
-        <p class="mt-2 px-3 text-xs font-semibold uppercase tracking-wide text-ink-400">{t("nav.products")}</p>
-        {categories.map((category) => (
-          <a
-            href={translatePath(`/products/category/${category.slug}`)}
-            class="rounded-md px-3 py-3 text-base font-medium text-ink-800 hover:bg-accent-50"
-          >
-            {category.name[lang]}
-          </a>
-        ))}
-        <a href={translatePath("/products")} class="rounded-md px-3 py-3 text-base font-semibold text-accent-600 hover:bg-accent-50">
-          {t("nav.allProducts")}
-        </a>
-      </nav>
-
-      <div class="mt-4 flex items-center gap-3 border-t border-ink-100 px-3 pt-4 text-sm">
-        {Object.entries(languages).map(([code], i) => (
-          <>
-            {i > 0 && <span class="text-ink-300">/</span>}
-            <a
-              href={getLocalizedPath(Astro.url.pathname, code as "uz" | "ru")}
-              class={`font-medium ${lang === code ? "text-accent-600" : "text-ink-500"}`}
-            >
-              {code.toUpperCase()}
-            </a>
-          </>
-        ))}
-      </div>
-
-      <a href={translatePath("/contact")} class="btn-primary mt-4">
-        {t("cta.requestQuote")}
-      </a>
-    </div>
   </div>
 </header>
 
@@ -158,11 +329,19 @@ const navLinks = [
     window.addEventListener("scroll", toggleScrolled, { passive: true });
   }
 
-  // Close the mobile menu automatically when a nav link inside it is clicked.
   const mobileToggle = document.getElementById("mobile-menu-toggle") as HTMLInputElement | null;
   document.querySelectorAll<HTMLAnchorElement>("#mobile-menu-panel a").forEach((link) => {
     link.addEventListener("click", () => {
       if (mobileToggle) mobileToggle.checked = false;
     });
+  });
+
+  const searchToggle = document.getElementById("search-toggle") as HTMLInputElement | null;
+  document.addEventListener("click", (e) => {
+    if (!searchToggle?.checked) return;
+    const target = e.target as HTMLElement;
+    if (!target.closest(".search-panel") && !target.closest("label[for='search-toggle']")) {
+      searchToggle.checked = false;
+    }
   });
 </script>

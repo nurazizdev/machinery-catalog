@@ -1,0 +1,108 @@
+---
+/**
+ * Reusable Swiper carousel (Part 2.5). Reused for the hero, category promo
+ * banners, and every mid-page interstitial slideshow. Consumers place
+ * `<div class="swiper-slide">` markup (typically wrapping <FloatingOverlay>)
+ * directly in the default slot — this component only owns the Swiper chrome
+ * and initialization, driven entirely by data attributes so one shared client
+ * script can boot every instance on the page.
+ */
+interface Props {
+  navigation?: "none" | "dots" | "arrows" | "both";
+  autoplay?: boolean;
+  autoplayDelay?: number;
+  effect?: "slide" | "fade";
+  loop?: boolean;
+  class?: string;
+}
+
+const {
+  navigation = "dots",
+  autoplay = true,
+  autoplayDelay = 3500,
+  effect = "fade",
+  loop = true,
+  class: className = "",
+} = Astro.props;
+
+const showDots = navigation === "dots" || navigation === "both";
+const showArrows = navigation === "arrows" || navigation === "both";
+---
+
+<div
+  class={`slideshow-root swiper relative ${className}`}
+  data-nav={navigation}
+  data-autoplay={autoplay}
+  data-delay={autoplayDelay}
+  data-effect={effect}
+  data-loop={loop}
+>
+  <div class="swiper-wrapper">
+    <slot />
+  </div>
+
+  {showDots && <div class="swiper-pagination"></div>}
+  {showArrows && (
+    <>
+      <button type="button" class="swiper-button-prev" aria-label="Previous slide"></button>
+      <button type="button" class="swiper-button-next" aria-label="Next slide"></button>
+    </>
+  )}
+</div>
+
+<style>
+  .slideshow-root :global(.swiper-pagination-bullet) {
+    background: #ffffff;
+    opacity: 0.55;
+  }
+  .slideshow-root :global(.swiper-pagination-bullet-active) {
+    opacity: 1;
+    background: #ffffff;
+  }
+  .slideshow-root :global(.swiper-button-next),
+  .slideshow-root :global(.swiper-button-prev) {
+    color: #ffffff;
+    --swiper-navigation-size: 20px;
+  }
+</style>
+
+<script>
+  import Swiper from "swiper";
+  import { Autoplay, EffectFade, Navigation, Pagination } from "swiper/modules";
+  import "swiper/css";
+  import "swiper/css/effect-fade";
+  import "swiper/css/navigation";
+  import "swiper/css/pagination";
+
+  function initSlideshows() {
+    document.querySelectorAll<HTMLElement>(".slideshow-root").forEach((root) => {
+      if ((root as unknown as { swiper?: unknown }).swiper) return;
+
+      const { nav, autoplay, delay, effect, loop } = root.dataset;
+      const isFade = effect === "fade";
+
+      new Swiper(root, {
+        modules: [Autoplay, EffectFade, Navigation, Pagination],
+        effect: isFade ? "fade" : "slide",
+        fadeEffect: isFade ? { crossFade: true } : undefined,
+        loop: loop === "true",
+        speed: 700,
+        autoplay:
+          autoplay === "true"
+            ? { delay: Number(delay) || 3500, disableOnInteraction: false, pauseOnMouseEnter: true }
+            : false,
+        pagination: nav === "dots" || nav === "both" ? { el: ".swiper-pagination", clickable: true } : false,
+        navigation:
+          nav === "arrows" || nav === "both"
+            ? { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" }
+            : false,
+      });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initSlideshows);
+  } else {
+    initSlideshows();
+  }
+</script>

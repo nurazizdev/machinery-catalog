@@ -3,7 +3,26 @@
     "allow": [
       "WebFetch(domain:www.samfull.com)",
       "WebFetch(domain:www.zonesun.com)",
-      "Bash(cd *)"
+      "Bash(cd *)",
+      "Bash(awk '{print $5, $9}')",
+      "Read(//c/Users/ungbo/AppData/Local/Temp/claude/E--Github-machinery-catalog/15d03ee5-21c1-43ac-bb68-5eeca229fa05/scratchpad/**)",
+      "Bash(node extract-frames.mjs)",
+      "Bash(ffmpeg -version)",
+      "Bash(curl -s -o /dev/null -w \"home:%{http_code}\\\\n\" http://localhost:4321/)",
+      "Bash(curl -s -o /dev/null -w \"ru-home:%{http_code}\\\\n\" http://localhost:4321/ru/)",
+      "Bash(curl -s http://localhost:4321/)",
+      "Bash(curl -s http://localhost:4321/src/styles/global.css -o /tmp_css_check.css)",
+      "Bash(echo \"css fetch exit: $?\")",
+      "Bash(astro dev *)",
+      "Bash(curl -s -o /dev/null -w \"ru:%{http_code}\\\\n\" http://localhost:4321/ru/)",
+      "Bash(npx astro *)",
+      "Skill(run)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node scroll-test.js C:/Users/ungbo/AppData/Local/Temp/claude/E--Github-machinery-catalog/4782faba-a3c6-45ea-86de-00a7b8a91ee8/scratchpad/shots/home-scrolled.png)",
+      "Bash(node faq-debug.js)",
+      "Bash(curl -s \"http://localhost:4321/src/styles/global.css\")",
+      "Bash(grep -o \".\\\\{0,80\\\\}0fr.\\\\{0,80\\\\}\")"
     ]
   }
 }

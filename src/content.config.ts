@@ -15,6 +15,7 @@ const productSchema = ({ image }: { image: () => z.ZodType<ImageMetadata> }) =>
     shortDescription: z.string(),
     mainImage: image(),
     galleryImages: z.array(image()).min(1),
+    demoVideo: z.string().url().optional(), // YouTube URL, shown as the first gallery item when present
     specs: z.array(
       z.object({
         label: z.string(),

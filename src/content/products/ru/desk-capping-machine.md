@@ -1,6 +1,6 @@
 ---
 name: "RDS-CP210 Настольная пневматическая укупорочная машина"
-category: "capping-machines"
+category: "capping-machine"
 shortDescription: "Двухголовочное укупорочное устройство с пневматическим приводом и цифровой настройкой."
 mainImage: "../../../assets/products/photo_2026-04-18_12-46-44.jpg"
 galleryImages:
@@ -24,6 +24,7 @@ specs:
     value: "Алюминиевый профиль, плита из SUS304"
   - label: "Вес"
     value: "22 кг"
+demoVideo: "https://youtu.be/QuI_vLqJHPo"
 datasheetPdf: "/datasheets/rds-cp210.pdf"
 industries: ["cosmetic", "pharmaceutical", "chemical"]
 featured: true

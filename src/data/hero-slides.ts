@@ -3,19 +3,23 @@ import slide1 from "../assets/products/photo_2026-02-25_11-19-55.jpg";
 import slide2 from "../assets/products/photo_2026-02-26_17-12-39.jpg";
 import slide3 from "../assets/products/photo_2026-02-27_17-36-11.jpg";
 import slide4 from "../assets/products/photo_2026-03-26_16-07-20.jpg";
+import mainVideo from "../assets/product-videos/main-video.mp4";
+import secondVideo from "../assets/product-videos/video_2026-02-25_11-42-19.mp4";
 
 export interface HeroSlide {
-  image: ImageMetadata;
+  image: ImageMetadata; // used as poster (video slides) or the slide itself (image slides)
+  video?: string;
   headline: { uz: string; ru: string };
   subtext: { uz: string; ru: string };
   ctaLabel: { uz: string; ru: string };
   ctaHref: string;
 }
 
-/** Replace these images with dedicated hero-banner photography whenever it's ready. */
+/** Replace these images/videos with dedicated hero-banner footage whenever it's ready. */
 export const heroSlides: HeroSlide[] = [
   {
     image: slide1,
+    video: mainVideo,
     headline: {
       uz: "Aniqlik va unumdorlik — bir liniyada",
       ru: "Точность и производительность в одной линии",
@@ -42,6 +46,7 @@ export const heroSlides: HeroSlide[] = [
   },
   {
     image: slide3,
+    video: secondVideo,
     headline: {
       uz: "Farmatsevtikadan kimyogacha — har bir soha uchun",
       ru: "От фармацевтики до химии — для каждой отрасли",

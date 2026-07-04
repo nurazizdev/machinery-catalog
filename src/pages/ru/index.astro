@@ -1,19 +1,28 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import HeroCarousel from "../../components/HeroCarousel.astro";
-import CategoryGrid from "../../components/CategoryGrid.astro";
-import FeaturedProducts from "../../components/FeaturedProducts.astro";
+import Hero from "../../components/Hero.astro";
+import ShopByCategory from "../../components/ShopByCategory.astro";
+import CategoryShowcase from "../../components/CategoryShowcase.astro";
+import WatchInAction from "../../components/WatchInAction.astro";
+import VideoInterstitial from "../../components/VideoInterstitial.astro";
 import TrustSection from "../../components/TrustSection.astro";
-import ApplicationsSection from "../../components/ApplicationsSection.astro";
+import CollaboratorsSection from "../../components/CollaboratorsSection.astro";
+import FaqSection from "../../components/FaqSection.astro";
 ---
 
 <Layout
   title="Главная"
   description="RADIANS — промышленный каталог оборудования для розлива, укупорки, этикетирования и упаковки."
 >
-  <HeroCarousel />
-  <CategoryGrid />
-  <FeaturedProducts />
+  <Hero />
+  <ShopByCategory />
+  <CategoryShowcase categorySlug="filling-machine" scheme="default" ctaAlign={{ h: "right", v: "bottom" }} />
+  <CategoryShowcase categorySlug="capping-machine" scheme="alt" ctaAlign={{ h: "center", v: "center" }} />
+  <CategoryShowcase categorySlug="labeling-machine" scheme="default" ctaAlign={{ h: "left", v: "bottom" }} />
+  <CategoryShowcase categorySlug="production-line" scheme="alt" ctaAlign={{ h: "right", v: "bottom" }} />
+  <WatchInAction />
+  <VideoInterstitial />
   <TrustSection />
-  <ApplicationsSection />
+  <CollaboratorsSection />
+  <FaqSection />
 </Layout>

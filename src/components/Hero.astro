@@ -1,0 +1,56 @@
+---
+import { Image } from "astro:assets";
+import Slideshow from "./Slideshow.astro";
+import FloatingOverlay from "./FloatingOverlay.astro";
+import { heroSlides } from "../data/hero-slides";
+import { getLangFromUrl, useTranslations, useTranslatedPath } from "../i18n/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const translatePath = useTranslatedPath(lang);
+---
+
+<section class="relative">
+  <Slideshow navigation="both" autoplay={true} autoplayDelay={5500} effect="fade" class="h-[560px] sm:h-[620px] lg:h-[680px]">
+    {heroSlides.map((slide, index) => (
+      <div class="swiper-slide relative h-[560px] sm:h-[620px] lg:h-[680px]">
+        <FloatingOverlay hAlign="center" vAlign="bottom" padding="p-8 pb-16 sm:p-12 sm:pb-20 lg:pb-24">
+          <Fragment slot="media">
+            {slide.video ? (
+              <video
+                class="absolute inset-0 h-full w-full object-cover"
+                src={slide.video}
+                poster={slide.image.src}
+                autoplay
+                muted
+                loop
+                playsinline
+                preload={index === 0 ? "auto" : "none"}
+              />
+            ) : (
+              <Image
+                src={slide.image}
+                alt=""
+                class="absolute inset-0 h-full w-full object-cover"
+                widths={[640, 1024, 1600, 1920]}
+                sizes="100vw"
+                loading={index === 0 ? "eager" : "lazy"}
+                fetchpriority={index === 0 ? "high" : "auto"}
+              />
+            )}
+          </Fragment>
+          <Fragment slot="content">
+            <p class="text-xs font-semibold uppercase tracking-[0.14em] text-white/75">{t("hero.eyebrow")}</p>
+            <h1 class="mt-3 font-heading text-4xl font-extrabold leading-tight sm:text-5xl">
+              {slide.headline[lang]}
+            </h1>
+            <p class="mt-4 text-base text-white/85 sm:text-lg">{slide.subtext[lang]}</p>
+            <a href={translatePath(slide.ctaHref)} class="btn-primary mt-8">
+              {slide.ctaLabel[lang]}
+            </a>
+          </Fragment>
+        </FloatingOverlay>
+      </div>
+    ))}
+  </Slideshow>
+</section>

@@ -1,6 +1,6 @@
 ---
 name: "RDS-GF20 Granula va kukun tortib to‘ldirish mashinasi"
-category: "filling-machines"
+category: "filling-machine"
 shortDescription: "Raqamli tarozi asosidagi, granula va kukun mahsulotlarini aniq vazn bilan qadoqlash uskunasi."
 mainImage: "../../../assets/products/photo_2026-03-26_16-07-20.jpg"
 galleryImages:

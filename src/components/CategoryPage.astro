@@ -1,0 +1,53 @@
+---
+import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
+import Section from "./Section.astro";
+import FloatingOverlay from "./FloatingOverlay.astro";
+import ProductCard from "./ProductCard.astro";
+import { getCategory } from "../data/categories";
+import { getLangFromUrl, useTranslations } from "../i18n/utils";
+
+interface Props {
+  categorySlug: string;
+}
+
+const { categorySlug } = Astro.props;
+const category = getCategory(categorySlug);
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const allProducts = await getCollection(lang === "ru" ? "products-ru" : "products-uz");
+const products = allProducts.filter((p) => p.data.category === categorySlug);
+const bannerImage = products[0]?.data.mainImage;
+---
+
+{category && (
+  <>
+    <div class="relative h-72 sm:h-96">
+      <FloatingOverlay hAlign="center" vAlign="center">
+        {bannerImage && (
+          <Image slot="media" src={bannerImage} alt="" class="absolute inset-0 h-full w-full object-cover" widths={[640, 1024, 1600]} sizes="100vw" loading="eager" />
+        )}
+        <Fragment slot="content">
+          <h1 class="font-heading text-3xl font-extrabold sm:text-5xl">{category.name[lang]}</h1>
+          <p class="mt-4 text-white/85">{category.description[lang]}</p>
+        </Fragment>
+      </FloatingOverlay>
+    </div>
+
+    <Section scheme="default">
+      <div class="container-page">
+        {products.length > 0 ? (
+          <div class="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" data-reveal-group>
+            {products.map((product) => (
+              <ProductCard product={product} />
+            ))}
+          </div>
+        ) : (
+          <p class="text-center text-ink-500">{t("category.empty")}</p>
+        )}
+      </div>
+    </Section>
+  </>
+)}

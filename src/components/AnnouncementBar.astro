@@ -1,0 +1,19 @@
+---
+/**
+ * Thin promo bar above the header (Part 3.1). No copy is passed today, so it
+ * renders nothing — pass `text` (and optionally `href`) once there's a real
+ * promotion to run, no other changes needed.
+ */
+interface Props {
+  text?: string;
+  href?: string;
+}
+
+const { text, href } = Astro.props;
+---
+
+{text && (
+  <div class="bg-accent-600 py-2 text-center text-xs font-medium text-white">
+    {href ? <a href={href} class="hover:underline">{text}</a> : text}
+  </div>
+)}

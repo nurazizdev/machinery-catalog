@@ -1,0 +1,45 @@
+---
+import { getCollection } from "astro:content";
+import Section from "./Section.astro";
+import ProductCard from "./ProductCard.astro";
+import { getLangFromUrl, useTranslations } from "../i18n/utils";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const products = await getCollection(lang === "ru" ? "products-ru" : "products-uz");
+---
+
+<Section scheme="default">
+  <div class="container-page">
+    <div class="mx-auto max-w-2xl text-center">
+      <h1 class="font-heading text-3xl font-extrabold text-ink-900 sm:text-4xl" data-reveal>{t("nav.allProducts")}</h1>
+    </div>
+
+    <div id="all-products-grid" class="mt-12 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" data-reveal-group>
+      {products.map((product) => (
+        <div class="product-grid-item" data-name={product.data.name.toLowerCase()}>
+          <ProductCard product={product} />
+        </div>
+      ))}
+    </div>
+    <p id="all-products-empty" class="mt-12 hidden text-center text-ink-500">{t("category.empty")}</p>
+  </div>
+</Section>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get("q")?.trim().toLowerCase();
+  if (q) {
+    const items = document.querySelectorAll<HTMLElement>(".product-grid-item");
+    let visibleCount = 0;
+    items.forEach((item) => {
+      const matches = item.dataset.name?.includes(q);
+      item.style.display = matches ? "" : "none";
+      if (matches) visibleCount++;
+    });
+    if (visibleCount === 0) {
+      document.getElementById("all-products-empty")?.classList.remove("hidden");
+    }
+  }
+</script>

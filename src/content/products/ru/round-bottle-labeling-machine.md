@@ -1,6 +1,6 @@
 ---
 name: "RDS-LB300 Этикетировочная машина для круглых бутылок"
-category: "labeling-machines"
+category: "labeling-machine"
 shortDescription: "Полуавтоматическое устройство для круглой тары со встроенным рулоном этикеток."
 mainImage: "../../../assets/products/photo_2026-03-27_15-57-00 (2).jpg"
 galleryImages:

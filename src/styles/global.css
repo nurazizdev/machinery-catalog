@@ -85,7 +85,7 @@
 
   /* Sticky header: shrinks + gains a background/shadow once the page scrolls */
   .site-header {
-    @apply sticky top-0 z-50 w-full border-b border-transparent bg-white/95 backdrop-blur transition-[border-color,box-shadow] duration-300;
+    @apply sticky top-0 z-50 w-full border-b border-transparent bg-white transition-[border-color,box-shadow] duration-300;
   }
   .site-header.is-scrolled {
     @apply border-ink-100 shadow-sm;
@@ -97,16 +97,91 @@
     @apply py-3;
   }
 
-  /* Mega-menu: pure-CSS height/opacity transition on hover or keyboard focus */
+  /* Mega-menu: full-bleed panel (positions against the <nav>, not the trigger),
+     pure-CSS height/opacity transition on hover or keyboard focus. */
   .mega-menu-panel {
-    @apply invisible absolute left-1/2 top-full grid w-[min(90vw,780px)] -translate-x-1/2 grid-rows-[0fr] opacity-0 transition-[grid-template-rows,opacity,visibility] duration-300 ease-out;
+    @apply invisible absolute inset-x-0 top-full z-40 grid grid-rows-[minmax(0,0fr)] opacity-0 transition-[grid-template-rows,opacity,visibility] duration-300 ease-out;
   }
   .group\/nav:hover .mega-menu-panel,
   .group\/nav:focus-within .mega-menu-panel {
-    @apply visible grid-rows-[1fr] opacity-100;
+    @apply visible grid-rows-[minmax(0,1fr)] opacity-100;
   }
   .mega-menu-panel > div {
     @apply overflow-hidden;
+  }
+
+  /* About dropdown: small local panel, same height/opacity transition technique */
+  .about-menu-panel {
+    @apply invisible absolute left-0 top-full z-40 grid grid-rows-[minmax(0,0fr)] opacity-0 transition-[grid-template-rows,opacity,visibility] duration-300 ease-out;
+  }
+  .group\/about:hover .about-menu-panel,
+  .group\/about:focus-within .about-menu-panel {
+    @apply visible grid-rows-[minmax(0,1fr)] opacity-100;
+  }
+  .about-menu-panel > div {
+    @apply overflow-hidden;
+  }
+
+  /* Header search toggle: reveals a search bar below the top header row */
+  .search-panel {
+    @apply invisible grid grid-rows-[minmax(0,0fr)] border-t border-transparent opacity-0 transition-[grid-template-rows,opacity,visibility,border-color] duration-300 ease-out;
+  }
+  .header-row:has(#search-toggle:checked) .search-panel {
+    @apply visible grid-rows-[minmax(0,1fr)] border-ink-100 opacity-100;
+  }
+  .search-panel > div {
+    @apply overflow-hidden;
+  }
+
+  /* Mobile slide-out drawer + backdrop, driven by the hidden checkbox via :has() */
+  .drawer-backdrop {
+    @apply pointer-events-none fixed inset-0 z-40 bg-ink-900/50 opacity-0 transition-opacity duration-300 lg:hidden;
+  }
+  .mobile-drawer {
+    @apply fixed inset-y-0 right-0 z-50 w-[85vw] max-w-sm translate-x-full bg-white shadow-lg transition-transform duration-300 ease-out lg:hidden;
+  }
+  .site-header:has(#mobile-menu-toggle:checked) .drawer-backdrop {
+    @apply pointer-events-auto opacity-100;
+  }
+  .site-header:has(#mobile-menu-toggle:checked) .mobile-drawer {
+    @apply translate-x-0;
+  }
+
+  /* Mobile accordion (native <details>) inside the drawer */
+  .mobile-accordion > summary {
+    @apply flex cursor-pointer list-none items-center justify-between;
+  }
+  .mobile-accordion > summary::-webkit-details-marker {
+    display: none;
+  }
+  .mobile-accordion > summary::after {
+    content: "";
+    @apply ml-2 h-2 w-2 shrink-0 rotate-45 border-b-2 border-r-2 border-ink-400 transition-transform duration-200;
+  }
+  .mobile-accordion[open] > summary::after {
+    @apply rotate-[225deg];
+  }
+
+  /* FAQ accordion: checkbox-driven, smooth grid-rows height transition */
+  .faq-answer {
+    @apply grid grid-rows-[minmax(0,0fr)] overflow-hidden transition-[grid-template-rows] duration-300 ease-out;
+  }
+  .faq-item:has(input:checked) .faq-answer {
+    @apply grid-rows-[minmax(0,1fr)];
+  }
+  .faq-chevron {
+    @apply transition-transform duration-200;
+  }
+  .faq-item:has(input:checked) .faq-chevron {
+    @apply rotate-180 text-accent-600;
+  }
+
+  /* Request-a-quote modal (native <dialog>) */
+  .quote-modal {
+    @apply w-[min(90vw,480px)] rounded-xl border-0 p-0 shadow-card-hover;
+  }
+  .quote-modal::backdrop {
+    @apply bg-ink-900/60;
   }
 
   /* Product card image crossfade. Gated to real-hover/fine-pointer devices only,

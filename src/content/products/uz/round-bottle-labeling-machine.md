@@ -1,6 +1,6 @@
 ---
 name: "RDS-LB300 Dumaloq shisha etiketkalash mashinasi"
-category: "labeling-machines"
+category: "labeling-machine"
 shortDescription: "Dumaloq idishlar uchun yarim avtomatik, o‘rnatilgan etiketka rulosi bilan ishlaydigan uskuna."
 mainImage: "../../../assets/products/photo_2026-03-27_15-57-00 (2).jpg"
 galleryImages:

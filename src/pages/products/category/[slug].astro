@@ -1,0 +1,16 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import CategoryPage from "../../../components/CategoryPage.astro";
+import { categories, getCategory } from "../../../data/categories";
+
+export function getStaticPaths() {
+  return categories.map((category) => ({ params: { slug: category.slug } }));
+}
+
+const { slug } = Astro.params;
+const category = getCategory(slug!)!;
+---
+
+<Layout title={category.name.uz} description={category.description.uz}>
+  <CategoryPage categorySlug={slug!} />
+</Layout>

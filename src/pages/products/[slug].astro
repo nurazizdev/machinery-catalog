@@ -1,0 +1,16 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ProductDetail from "../../components/ProductDetail.astro";
+import { getCollection } from "astro:content";
+
+export async function getStaticPaths() {
+  const products = await getCollection("products-uz");
+  return products.map((product) => ({ params: { slug: product.id }, props: { product } }));
+}
+
+const { product } = Astro.props;
+---
+
+<Layout title={product.data.name} description={product.data.shortDescription}>
+  <ProductDetail product={product} />
+</Layout>
