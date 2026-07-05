@@ -1,36 +1,38 @@
 ---
-name: "3 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali)"
-category: "packing-machine"
-shortDescription: "3 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali) — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
-mainImage: "../../../assets/products/3-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg"
-galleryImages:
-  - "../../../assets/products/3-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg"
-specs:
-  - label: "Model"
-    value: "RS-280-3"
-  - label: "Kuchlanish"
-    value: "220 V 50/60 Hz"
-  - label: "Quvvat sarfi"
-    value: "2,2 kw"
-  - label: "Qadoq turi"
-    value: "3 tomonlama payka"
-  - label: "Uskuna materiali"
-    value: "Zanglamas metal"
-  - label: "Qadoqlash tezligi"
-    value: "30-75 qadoq / minut"
-  - label: "Qadoq uzunligi"
-    value: "40-200 mm"
-  - label: "Qadoq kengligi"
-    value: "30-140 mm"
-  - label: "Rulon eni"
-    value: "Maks. 280 mm"
-  - label: "Qadoqlash hajmi"
-    value: "20-200 gr (mahsulot turiga qarab)"
-  - label: "Uskuna og’irligi"
-    value: "320 kg"
-  - label: "Uskuna o’lchamlari"
-    value: "1080*850*1750 mm"
+name: 3 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali)
+category: packing-machine
 featured: false
+shortDescription: 3 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali) — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi.
+mainImage: ../../../assets/products/3-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg
+galleryImages:
+  - ../../../assets/products/3-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg
+specs:
+  - label: Model
+    value: RS-280-3
+  - label: Kuchlanish
+    value: 220 V 50/60 Hz
+  - label: Quvvat sarfi
+    value: 2,2 kw
+  - label: Qadoq turi
+    value: 3 tomonlama payka
+  - label: Uskuna materiali
+    value: Zanglamas metal
+  - label: Qadoqlash tezligi
+    value: 30-75 qadoq / minut
+  - label: Qadoq uzunligi
+    value: 40-200 mm
+  - label: Qadoq kengligi
+    value: 30-140 mm
+  - label: Rulon eni
+    value: Maks. 280 mm
+  - label: Qadoqlash hajmi
+    value: 20-200 gr (mahsulot turiga qarab)
+  - label: Uskuna og’irligi
+    value: 320 kg
+  - label: Uskuna o’lchamlari
+    value: 1080*850*1750 mm
+demoVideo: https://www.youtube.com/shorts/EquKPWb2psQ
+datasheetPdf: ''
 ---
 
 Ushbu uskunadan oziq-ovqat, tibbiyot, maishiy kimyo mahulotlari jumaladan granulalar, shakar, semechka, choy, tuz, ziravorlar va boshqa kukunli va granulali mahsulotlarni qadoqlashda keng foydalaniladi.
