@@ -21,6 +21,7 @@ const YOUTUBE_URL = "https://www.youtube.com/@RADIANSUZ";
 const INSTAGRAM_URL = "https://www.instagram.com/radians.uz/";
 const TELEGRAM_URL = "https://t.me/radians_uz";
 const TELEGRAM_QUOTE_URL = "https://t.me/Encyclopedist";
+const WHATSAPP_URL = "https://wa.me/998933236566";
 
 const aboutLinks = [
   { href: translatePath("/about"), label: t("nav.aboutUs") },
@@ -33,59 +34,63 @@ const aboutLinks = [
   <AnnouncementBar />
 
   <div class="header-row border-b border-ink-100 bg-white">
-    <div class="container-page site-header-inner grid grid-cols-[1fr_auto_1fr] items-center gap-4 py-3 sm:py-4">
-      <!-- Left: phone block (2.1) -->
-      <div class="hidden flex-col gap-1 sm:flex">
-        {PHONES.map((phone) => (
-          <a
-            href={phone.href}
-            class="flex items-center gap-1.5 text-sm font-bold text-accent-600 transition-colors hover:text-accent-700"
-            aria-label={t("nav.callUs")}
-          >
-            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="shrink-0">
-              <path
-                d="M4.2 2.8h2.9l1.3 3.9-1.9 1.6a10 10 0 0 0 5.2 5.2l1.6-1.9 3.9 1.3v2.9a1.4 1.4 0 0 1-1.5 1.4A14.7 14.7 0 0 1 2.8 4.3a1.4 1.4 0 0 1 1.4-1.5Z"
-                stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"
-              />
-            </svg>
-            {phone.display}
-          </a>
-        ))}
+    <div class="container-page site-header-inner flex items-center justify-between gap-4 py-3 sm:py-4">
+      <!-- Left: logo (bigger) + phone block, clustered together -->
+      <div class="flex items-center gap-4 sm:gap-6">
+        <a href={translatePath("/")} class="flex shrink-0 items-center transition-transform duration-200 hover:scale-[1.03]">
+          <Image src={logo} alt="RADIANS" height={128} class="h-11 w-auto object-contain sm:h-14 lg:h-16" />
+        </a>
+        <div class="hidden flex-col gap-1 border-l border-ink-100 pl-4 sm:flex sm:gap-1.5 sm:pl-6">
+          {PHONES.map((phone) => (
+            <a
+              href={phone.href}
+              class="flex items-center gap-1.5 text-sm font-bold text-accent-600 transition-colors hover:text-accent-700"
+              aria-label={t("nav.callUs")}
+            >
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="shrink-0">
+                <path
+                  d="M4.2 2.8h2.9l1.3 3.9-1.9 1.6a10 10 0 0 0 5.2 5.2l1.6-1.9 3.9 1.3v2.9a1.4 1.4 0 0 1-1.5 1.4A14.7 14.7 0 0 1 2.8 4.3a1.4 1.4 0 0 1 1.4-1.5Z"
+                  stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"
+                />
+              </svg>
+              {phone.display}
+            </a>
+          ))}
+        </div>
       </div>
 
-      <!-- Center: logo + socials (2.2, 2.3) -->
-      <div class="col-start-2 flex flex-col items-center gap-2">
-        <a href={translatePath("/")} class="flex items-center">
-          <Image src={logo} alt="RADIANS" height={96} class="h-9 w-auto object-contain sm:h-11" />
-        </a>
-        <div class="hidden items-center gap-4 sm:flex">
-          <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="text-ink-500 transition-colors hover:text-accent-600">
+      <!-- Right: socials + search + mobile toggle -->
+      <div class="flex items-center gap-3 sm:gap-5">
+        <div class="hidden items-center gap-3 border-r border-ink-100 pr-4 sm:flex sm:gap-4 sm:pr-5">
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="text-ink-500 transition-all duration-200 hover:-translate-y-0.5 hover:text-leaf-600">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.06h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.17 8.17 0 0 1-1.26-4.29c0-4.52 3.68-8.2 8.21-8.2 2.19 0 4.25.86 5.8 2.4a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.2-8.16 8.2Zm4.5-6.14c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.64 4.19 3.7.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z"/>
+            </svg>
+          </a>
+          <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="text-ink-500 transition-all duration-200 hover:-translate-y-0.5 hover:text-accent-600">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M22 12s0-3.2-.4-4.7a2.9 2.9 0 0 0-2-2C17.9 5 12 5 12 5s-5.9 0-7.6.3a2.9 2.9 0 0 0-2 2C2 8.8 2 12 2 12s0 3.2.4 4.7a2.9 2.9 0 0 0 2 2C6.1 19 12 19 12 19s5.9 0 7.6-.3a2.9 2.9 0 0 0 2-2C22 15.2 22 12 22 12Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
               <path d="m10 9.5 5 2.5-5 2.5v-5Z" fill="currentColor"/>
             </svg>
           </a>
-          <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-ink-500 transition-colors hover:text-accent-600">
+          <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-ink-500 transition-all duration-200 hover:-translate-y-0.5 hover:text-accent-600">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.4"/>
               <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/>
               <circle cx="17.2" cy="6.8" r="1" fill="currentColor"/>
             </svg>
           </a>
-          <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="text-ink-500 transition-colors hover:text-accent-600">
+          <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="text-ink-500 transition-all duration-200 hover:-translate-y-0.5 hover:text-accent-600">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M21 4 3 11.5l6 2m12-9.5-2.2 15L9 14m12-9.5L9 14m0 0-.5 5.5L12 15.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </a>
         </div>
-      </div>
 
-      <!-- Right: search + mobile toggle -->
-      <div class="col-start-3 flex items-center justify-end gap-4">
         <input type="checkbox" id="search-toggle" class="peer/search hidden" />
         <label
           for="search-toggle"
-          class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-md text-ink-600 transition-colors hover:bg-accent-50 hover:text-accent-600"
+          class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full text-ink-600 transition-colors hover:bg-accent-50 hover:text-accent-600"
           aria-label={t("nav.search")}
         >
           <svg width="19" height="19" viewBox="0 0 19 19" fill="none" aria-hidden="true">
@@ -97,7 +102,7 @@ const aboutLinks = [
         <input type="checkbox" id="mobile-menu-toggle" class="peer/mobile hidden" />
         <label
           for="mobile-menu-toggle"
-          class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-md text-ink-700 lg:hidden"
+          class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full text-ink-700 lg:hidden"
           aria-label="Menu"
         >
           <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
@@ -321,6 +326,9 @@ const aboutLinks = [
       </a>
 
       <div class="mt-4 flex items-center gap-4 border-t border-ink-100 pt-4">
+        <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="text-ink-500 hover:text-leaf-600">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.06h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.17 8.17 0 0 1-1.26-4.29c0-4.52 3.68-8.2 8.21-8.2 2.19 0 4.25.86 5.8 2.4a8.15 8.15 0 0 1 2.4 5.8c0 4.52-3.68 8.2-8.16 8.2Zm4.5-6.14c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.12.16 1.73 2.64 4.19 3.7.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+        </a>
         <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="text-ink-500 hover:text-accent-600">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 12s0-3.2-.4-4.7a2.9 2.9 0 0 0-2-2C17.9 5 12 5 12 5s-5.9 0-7.6.3a2.9 2.9 0 0 0-2 2C2 8.8 2 12 2 12s0 3.2.4 4.7a2.9 2.9 0 0 0 2 2C6.1 19 12 19 12 19s5.9 0 7.6-.3a2.9 2.9 0 0 0 2-2C22 15.2 22 12 22 12Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="m10 9.5 5 2.5-5 2.5v-5Z" fill="currentColor"/></svg>
         </a>

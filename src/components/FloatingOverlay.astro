@@ -9,6 +9,15 @@ interface Props {
   hAlign?: "left" | "center" | "right";
   vAlign?: "top" | "center" | "bottom";
   overlay?: boolean;
+  /**
+   * "full"  — dark gradient across the whole media (default; good for a single
+   *           static banner image where nothing behind the text needs to read).
+   * "side"  — gradient confined to the hAlign side only, so the rest of the
+   *           media (a playing video, most often) stays fully visible instead
+   *           of being dimmed by a full-bleed scrim.
+   * "none"  — no scrim at all.
+   */
+  scrim?: "full" | "side" | "none";
   padding?: string;
   contentClass?: string;
 }
@@ -17,6 +26,7 @@ const {
   hAlign = "center",
   vAlign = "bottom",
   overlay = true,
+  scrim = "full",
   padding = "p-8 sm:p-12 lg:p-16",
   contentClass = "",
 } = Astro.props;
@@ -24,13 +34,22 @@ const {
 const justify = { left: "justify-start", center: "justify-center", right: "justify-end" }[hAlign];
 const items = { top: "items-start", center: "items-center", bottom: "items-end" }[vAlign];
 const textAlign = { left: "text-left", center: "text-center", right: "text-right" }[hAlign];
+
+const scrimClass = {
+  full: "bg-gradient-to-t from-ink-900/80 via-ink-900/30 to-ink-900/0",
+  side:
+    hAlign === "right"
+      ? "bg-gradient-to-l from-ink-900/75 from-0% via-ink-900/35 via-40% to-transparent to-70%"
+      : "bg-gradient-to-r from-ink-900/75 from-0% via-ink-900/35 via-40% to-transparent to-70%",
+  none: "",
+}[scrim];
 ---
 
 <div class="relative h-full w-full overflow-hidden">
   <slot name="media" />
 
-  {overlay && (
-    <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-900/80 via-ink-900/30 to-ink-900/0" />
+  {overlay && scrimClass && (
+    <div class={`pointer-events-none absolute inset-0 ${scrimClass}`} />
   )}
 
   <div class={`relative flex h-full w-full ${items} ${justify} ${padding}`}>

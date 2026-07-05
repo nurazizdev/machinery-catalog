@@ -77,11 +77,23 @@
   }
 
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-md bg-accent-600 px-6 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-accent-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-600;
+    background-image: linear-gradient(135deg, var(--color-accent-600), var(--color-leaf-600));
+    background-size: 160% 160%;
+    background-position: 0% 50%;
+    @apply relative inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md transition-[background-position,box-shadow,transform] duration-300 ease-out hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-600 active:translate-y-0;
+  }
+  .btn-primary:hover {
+    background-position: 100% 50%;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 rounded-md border border-ink-200 bg-white px-6 py-3 text-sm font-semibold text-ink-800 transition-colors duration-200 hover:border-accent-600 hover:text-accent-600;
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink-200/80 bg-white/70 px-6 py-3 text-sm font-semibold text-ink-800 backdrop-blur-sm transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-accent-600 hover:bg-white hover:text-accent-600 hover:shadow-md;
+  }
+
+  /* Frosted/transparent button for use over photos or video, where a solid
+     button would visually compete with the media behind it. */
+  .btn-glass {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/40 bg-white/10 px-6 py-3 text-sm font-semibold text-white shadow-lg backdrop-blur-md transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-white/70 hover:bg-white/20;
   }
 
   .card {
@@ -95,7 +107,8 @@
   }
 
   .section-eyebrow {
-    @apply inline-block rounded-full bg-accent-600 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-white;
+    background-image: linear-gradient(135deg, var(--color-accent-600), var(--color-leaf-600));
+    @apply inline-block rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-white shadow-sm;
   }
 
   /* Sticky header: shrinks + gains a background/shadow once the page scrolls */

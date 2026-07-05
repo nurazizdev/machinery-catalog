@@ -14,7 +14,7 @@ const translatePath = useTranslatedPath(lang);
   <Slideshow navigation="both" autoplay={true} autoplayDelay={5500} effect="fade" class="h-[560px] sm:h-[620px] lg:h-[680px]">
     {heroSlides.map((slide, index) => (
       <div class="swiper-slide relative h-[560px] sm:h-[620px] lg:h-[680px]">
-        <FloatingOverlay hAlign="center" vAlign="bottom" padding="p-8 pb-16 sm:p-12 sm:pb-20 lg:pb-24">
+        <FloatingOverlay hAlign="left" vAlign="bottom" scrim="side" padding="p-8 pb-16 sm:p-12 sm:pb-20 lg:pb-24" contentClass="max-w-lg">
           <Fragment slot="media">
             {slide.video ? (
               <video
@@ -45,7 +45,7 @@ const translatePath = useTranslatedPath(lang);
               {slide.headline[lang]}
             </h1>
             <p class="mt-4 text-base text-white/85 sm:text-lg">{slide.subtext[lang]}</p>
-            <a href={translatePath(slide.ctaHref)} class="btn-primary mt-8">
+            <a href={translatePath(slide.ctaHref)} class="btn-glass mt-8">
               {slide.ctaLabel[lang]}
             </a>
           </Fragment>

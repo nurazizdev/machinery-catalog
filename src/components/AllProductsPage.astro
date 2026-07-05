@@ -14,7 +14,9 @@ const products = await getCollection(lang === "ru" ? "products-ru" : "products-u
 <Section scheme="default">
   <div class="container-page">
     <div class="mx-auto max-w-2xl text-center">
-      <h1 class="font-heading text-3xl font-extrabold text-ink-900 sm:text-4xl" data-reveal>{t("nav.allProducts")}</h1>
+      <span class="section-eyebrow" data-reveal>{t("nav.products")}</span>
+      <h1 class="mt-4 font-heading text-3xl font-extrabold text-ink-900 sm:text-4xl" data-reveal>{t("nav.allProducts")}</h1>
+      <div class="mx-auto mt-5 h-1 w-16 rounded-full bg-gradient-to-r from-accent-600 to-leaf-600" data-reveal></div>
     </div>
 
     <div id="all-products-grid" class="mt-12 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" data-reveal-group>

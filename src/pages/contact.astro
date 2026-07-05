@@ -7,6 +7,8 @@ const PHONES = [
   { display: "+998 93 389 11 22", href: "tel:+998933891122" },
 ];
 const TELEGRAM_URL = "https://t.me/radians_uz";
+const ADDRESS = "Toshkent shahri, Shayxontohur tumani, Ibn Sino mavzasi 18-uy";
+const MAP_EMBED_SRC = `https://maps.google.com/maps?q=${encodeURIComponent(`${ADDRESS}, Toshkent, O‘zbekiston`)}&z=15&output=embed`;
 ---
 
 <Layout title="Aloqa" description="RADIANS bilan bog‘lanish — telefon, email, Telegram va manzil ma’lumotlari.">
@@ -33,9 +35,19 @@ const TELEGRAM_URL = "https://t.me/radians_uz";
             </li>
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-ink-400">Manzil</p>
-              <p class="mt-1 font-semibold">Toshkent shahri, Shayxontohur tumani, Ibn Sino mavzasi 18-uy</p>
+              <p class="mt-1 font-semibold">{ADDRESS}</p>
             </li>
           </ul>
+
+          <div class="mt-6 overflow-hidden rounded-lg border border-ink-100 shadow-card">
+            <iframe
+              src={MAP_EMBED_SRC}
+              class="h-72 w-full border-0 sm:h-80"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="RADIANS — manzil xaritada"
+            ></iframe>
+          </div>
         </div>
 
         <div data-reveal>
