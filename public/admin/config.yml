@@ -19,13 +19,29 @@ collections:
     create: true
     delete: true
     slug: "{{slug}}"
+    identifier_field: name
+    summary: "{{name}} — {{category}}"
+    sortable_fields: [name, category, featured]
+    view_groups:
+      - field: category
+    view_filters:
+      - { label: "Ishlab chiqarish liniyasi", field: category, pattern: "production-line" }
+      - { label: "Qadoqlash mashinasi", field: category, pattern: "packing-machine" }
+      - { label: "To‘ldirish mashinasi", field: category, pattern: "filling-machine" }
+      - { label: "Qopqoqlash mashinasi", field: category, pattern: "capping-machine" }
+      - { label: "Etiketkalash mashinasi", field: category, pattern: "labeling-machine" }
+      - { label: "Muhrlash mashinasi", field: category, pattern: "sealing-machine" }
+      - { label: "Bosma mashinasi", field: category, pattern: "printing-machine" }
+      - { label: "Oziq-ovqat sanoati", field: category, pattern: "food-industry" }
+      - { label: "Tavsiya etilgan", field: featured, pattern: true }
     media_folder: "../../../assets/products"
     public_folder: "../../../assets/products"
     fields:
-      - { label: "Nomi", name: "name", widget: "string" }
+      - { label: "Nomi", name: "name", widget: "string", hint: "Mahsulot nomi — mahsulot kartochkalari va sahifa sarlavhasida shu ko‘rinadi." }
       - label: "Kategoriya"
         name: "category"
         widget: "select"
+        hint: "Bu tanlov mahsulotning qaysi menyu bo‘limida chiqishini belgilaydi — saqlab, nashr etganingizdan so‘ng sayt (bir necha daqiqada) avtomatik yangilanadi."
         options:
           - { label: "Ishlab chiqarish liniyasi", value: "production-line" }
           - { label: "Qadoqlash mashinasi", value: "packing-machine" }
@@ -35,20 +51,20 @@ collections:
           - { label: "Muhrlash mashinasi", value: "sealing-machine" }
           - { label: "Bosma mashinasi", value: "printing-machine" }
           - { label: "Oziq-ovqat sanoati", value: "food-industry" }
-      - { label: "Qisqa tavsif", name: "shortDescription", widget: "text" }
-      - { label: "Asosiy rasm", name: "mainImage", widget: "image" }
+      - { label: "Tavsiya etilgan (bosh sahifada)", name: "featured", widget: "boolean", default: false }
+      - { label: "Qisqa tavsif", name: "shortDescription", widget: "text", hint: "1 gapli qisqa tavsif — mahsulot kartochkasida ko‘rinadi." }
+      - { label: "Asosiy rasm", name: "mainImage", widget: "image", hint: "Mahsulot ro‘yxati va kartochkalarida ko‘rinadigan asosiy foto. Mavjud mahsulotda ham shu maydonga yangi rasm yuklab, eskisini almashtirishingiz mumkin." }
       - label: "Galereya rasmlari"
         name: "galleryImages"
         widget: "list"
+        hint: "Kamida 1 ta rasm shart. Mahsulot sahifasidagi rasm galereyasi shu tartibda chiqadi."
         field: { label: "Rasm", name: "image", widget: "image" }
-      - { label: "Video (YouTube havolasi)", name: "demoVideo", widget: "string", required: false }
       - label: "Texnik xususiyatlari"
         name: "specs"
         widget: "list"
         fields:
           - { label: "Nomi", name: "label", widget: "string" }
           - { label: "Qiymati", name: "value", widget: "string" }
-      - { label: "Texnik varaq (PDF yo‘li)", name: "datasheetPdf", widget: "string", required: false }
       - label: "Sohalar"
         name: "industries"
         widget: "select"
@@ -59,8 +75,9 @@ collections:
           - { label: "Oziq-ovqat va ichimliklar", value: "food-beverage" }
           - { label: "Kosmetika", value: "cosmetic" }
           - { label: "Kimyo sanoati", value: "chemical" }
-      - { label: "Tavsiya etilgan (bosh sahifada)", name: "featured", widget: "boolean", default: false }
       - { label: "To‘liq tavsif", name: "body", widget: "markdown" }
+      - { label: "Video (YouTube havolasi)", name: "demoVideo", widget: "string", required: false, hint: "Ixtiyoriy — video bo‘lmasa bo‘sh qoldiring." }
+      - { label: "Texnik varaq (PDF yo‘li)", name: "datasheetPdf", widget: "string", required: false, hint: "Ixtiyoriy — video bo‘lmasa bo‘sh qoldiring. PDF faylni saytning public/datasheets/ papkasiga qo‘lda joylashtirib, shu yerga uning yo‘lini yozing (masalan /datasheets/model.pdf)." }
 
   - name: "products_ru"
     label: "Оборудование (RU)"
@@ -69,13 +86,29 @@ collections:
     create: true
     delete: true
     slug: "{{slug}}"
+    identifier_field: name
+    summary: "{{name}} — {{category}}"
+    sortable_fields: [name, category, featured]
+    view_groups:
+      - field: category
+    view_filters:
+      - { label: "Производственная линия", field: category, pattern: "production-line" }
+      - { label: "Упаковочное оборудование", field: category, pattern: "packing-machine" }
+      - { label: "Розливное оборудование", field: category, pattern: "filling-machine" }
+      - { label: "Укупорочное оборудование", field: category, pattern: "capping-machine" }
+      - { label: "Этикетировочное оборудование", field: category, pattern: "labeling-machine" }
+      - { label: "Оборудование для запечатывания", field: category, pattern: "sealing-machine" }
+      - { label: "Маркировочное оборудование", field: category, pattern: "printing-machine" }
+      - { label: "Пищевая промышленность", field: category, pattern: "food-industry" }
+      - { label: "Рекомендуемое", field: featured, pattern: true }
     media_folder: "../../../assets/products"
     public_folder: "../../../assets/products"
     fields:
-      - { label: "Название", name: "name", widget: "string" }
+      - { label: "Название", name: "name", widget: "string", hint: "Название товара — отображается в карточках и на странице." }
       - label: "Категория"
         name: "category"
         widget: "select"
+        hint: "Этот выбор определяет, в каком разделе меню появится товар — сайт обновится автоматически через пару минут после публикации."
         options:
           - { label: "Производственная линия", value: "production-line" }
           - { label: "Упаковочное оборудование", value: "packing-machine" }
@@ -85,20 +118,20 @@ collections:
           - { label: "Оборудование для запечатывания", value: "sealing-machine" }
           - { label: "Маркировочное оборудование", value: "printing-machine" }
           - { label: "Пищевая промышленность", value: "food-industry" }
-      - { label: "Краткое описание", name: "shortDescription", widget: "text" }
-      - { label: "Главное фото", name: "mainImage", widget: "image" }
+      - { label: "Рекомендуемое (на главной)", name: "featured", widget: "boolean", default: false }
+      - { label: "Краткое описание", name: "shortDescription", widget: "text", hint: "Краткое описание в одно предложение — видно в карточке товара." }
+      - { label: "Главное фото", name: "mainImage", widget: "image", hint: "Основное фото, видно в списках и карточках. Чтобы заменить фото у существующего товара, загрузите новое изображение в это же поле." }
       - label: "Фотогалерея"
         name: "galleryImages"
         widget: "list"
+        hint: "Минимум 1 фото обязательно. Порядок фото в галерее товара соответствует этому списку."
         field: { label: "Фото", name: "image", widget: "image" }
-      - { label: "Видео (ссылка YouTube)", name: "demoVideo", widget: "string", required: false }
       - label: "Технические характеристики"
         name: "specs"
         widget: "list"
         fields:
           - { label: "Параметр", name: "label", widget: "string" }
           - { label: "Значение", name: "value", widget: "string" }
-      - { label: "Тех. паспорт (путь к PDF)", name: "datasheetPdf", widget: "string", required: false }
       - label: "Отрасли"
         name: "industries"
         widget: "select"
@@ -109,8 +142,9 @@ collections:
           - { label: "Пищевая промышленность и напитки", value: "food-beverage" }
           - { label: "Косметика", value: "cosmetic" }
           - { label: "Химическая промышленность", value: "chemical" }
-      - { label: "Рекомендуемое (на главной)", name: "featured", widget: "boolean", default: false }
       - { label: "Полное описание", name: "body", widget: "markdown" }
+      - { label: "Видео (ссылка YouTube)", name: "demoVideo", widget: "string", required: false, hint: "Необязательно — оставьте пустым, если видео нет." }
+      - { label: "Тех. паспорт (путь к PDF)", name: "datasheetPdf", widget: "string", required: false, hint: "Необязательно — оставьте пустым, если файла нет. Загрузите PDF вручную в папку public/datasheets/ сайта и укажите здесь путь к нему (например /datasheets/model.pdf)." }
 
   - name: "collaborators"
     label: "Hamkorlar / Партнёры"
@@ -119,8 +153,10 @@ collections:
     create: true
     delete: true
     slug: "{{slug}}"
+    identifier_field: name
+    summary: "{{name}}"
     media_folder: "/uploads/collaborators"
     public_folder: "/uploads/collaborators"
     fields:
       - { label: "Nomi / Название", name: "name", widget: "string" }
-      - { label: "Logo", name: "logo", widget: "image" }
+      - { label: "Logo", name: "logo", widget: "image", hint: "Fon shaffof (PNG) logo tavsiya etiladi." }

@@ -8,6 +8,12 @@ import { glob } from "astro/loaders";
  * Spec labels are written directly in each file's language — no separate translation
  * lookup needed since the file itself is already locale-scoped.
  */
+// The admin CMS writes blank optional string fields as "" rather than omitting
+// them, which breaks `.url().optional()` (an empty string isn't a valid URL,
+// but isn't "absent" either) — this normalizes "" to undefined before validation
+// so leaving an optional field blank in the CMS never fails the content build.
+const blankToUndefined = (value: unknown) => (value === "" ? undefined : value);
+
 const productSchema = ({ image }: { image: () => z.ZodType<ImageMetadata> }) =>
   z.object({
     name: z.string(),
@@ -15,14 +21,14 @@ const productSchema = ({ image }: { image: () => z.ZodType<ImageMetadata> }) =>
     shortDescription: z.string(),
     mainImage: image(),
     galleryImages: z.array(image()).min(1),
-    demoVideo: z.string().url().optional(), // YouTube URL, shown as the first gallery item when present
+    demoVideo: z.preprocess(blankToUndefined, z.string().url().optional()), // YouTube URL, shown as the first gallery item when present
     specs: z.array(
       z.object({
         label: z.string(),
         value: z.string(),
       })
     ),
-    datasheetPdf: z.string().optional(), // path under /public, e.g. "/datasheets/model.pdf"
+    datasheetPdf: z.preprocess(blankToUndefined, z.string().optional()), // path under /public, e.g. "/datasheets/model.pdf"
     industries: z.array(z.string()).default([]), // slugs from src/data/industries.ts
     featured: z.boolean().default(false),
   });

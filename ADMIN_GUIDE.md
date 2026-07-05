@@ -69,6 +69,17 @@ Click the product in the collection list, make your changes, and hit **Save** �
 (usually the "…" or trash icon near Save). Remember to delete **both** the UZ and RU
 versions so the two stay in sync.
 
+**Changing a product's photo:** open the existing product and upload a new image into
+the same **Asosiy rasm** (main photo) or **Galereya rasmlari** (gallery) field — it
+replaces the old one. This works for any of the products already in the catalog, not
+just new ones.
+
+Deleting a product removes its entry file but does **not** delete the photo it used
+from the repository — Sveltia doesn't clean up media on delete. This is harmless (an
+unused image just sits in the repo taking a little space) but if you want to tidy it up,
+you can delete the leftover file from GitHub directly under
+`src/assets/products/`.
+
 ## Managing partner logos
 
 Go to **"Hamkorlar / Партнёры"** in the sidebar. Each entry is just a name + logo image.
