@@ -111,12 +111,40 @@
     @apply inline-block rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-white shadow-sm;
   }
 
-  /* Sticky header: shrinks + gains a background/shadow once the page scrolls */
+  /* Sticky header: shrinks + gains a soft glass background/shadow once the page scrolls */
   .site-header {
-    @apply sticky top-0 z-50 w-full border-b border-transparent bg-white transition-[border-color,box-shadow] duration-300;
+    @apply sticky top-0 z-50 w-full border-b border-transparent bg-white transition-[border-color,box-shadow,background-color,backdrop-filter] duration-300;
   }
   .site-header.is-scrolled {
-    @apply border-ink-100 shadow-sm;
+    @apply border-ink-100 bg-white/85 shadow-card backdrop-blur-md;
+  }
+
+  /* Desktop nav links: a soft pill background lifts in on hover/focus (and
+     stays lit while its dropdown is open), so the top nav reads as a set of
+     buttons rather than bare text. Negative margin keeps the larger hit box
+     from shifting the visible layout. */
+  .nav-link {
+    @apply relative rounded-full px-3 py-1.5 transition-all duration-200 ease-out;
+  }
+  .nav-link:hover,
+  .nav-link:focus-visible,
+  .group\/nav.is-open .nav-link,
+  .group\/about.is-open .nav-link {
+    @apply -translate-y-0.5 bg-accent-50 text-accent-600 shadow-sm;
+  }
+
+  /* Header icon buttons (social, phone, search, menu): a soft circular hover
+     chip instead of a bare color change, so the toolbar feels more tactile. */
+  .icon-chip {
+    @apply relative transition-transform duration-200 ease-out hover:-translate-y-0.5;
+  }
+  .icon-chip::before {
+    content: "";
+    @apply absolute -inset-2 -z-10 scale-75 rounded-full bg-accent-50 opacity-0 transition-[transform,opacity] duration-200 ease-out;
+  }
+  .icon-chip:hover::before,
+  .icon-chip:focus-visible::before {
+    @apply scale-100 opacity-100;
   }
   .site-header-inner {
     @apply transition-[padding] duration-300;

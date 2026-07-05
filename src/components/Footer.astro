@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import { getPopulatedCategories } from "../data/categories";
 import { getLangFromUrl, useTranslations, useTranslatedPath } from "../i18n/utils";
+import { ADDRESS, MAPS_SHORT_URL } from "../data/location";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -17,7 +18,6 @@ const PHONES = [
   { display: "+998 93 389 11 22", href: "tel:+998933891122" },
 ];
 const EMAIL = "radiansuz@mail.ru";
-const ADDRESS = { uz: "Toshkent, Shayxontohur tumani", ru: "Ташкент, Шайхантахурский район" };
 const YOUTUBE_URL = "https://www.youtube.com/@RADIANSUZ";
 const INSTAGRAM_URL = "https://www.instagram.com/radians.uz/";
 const TELEGRAM_URL = "https://t.me/radians_uz";
@@ -46,7 +46,20 @@ const infoLinks = [
         <li>
           <a href={`mailto:${EMAIL}`} class="transition-colors hover:text-white">{EMAIL}</a>
         </li>
-        <li class="text-accent-200">{ADDRESS[lang]}</li>
+        <li>
+          <a
+            href={MAPS_SHORT_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-start gap-1.5 text-accent-200 transition-colors hover:text-white"
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="mt-0.5 shrink-0">
+              <path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+              <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+            <span class="underline decoration-accent-700 underline-offset-2 hover:decoration-white">{ADDRESS[lang]}</span>
+          </a>
+        </li>
       </ul>
     </div>
 

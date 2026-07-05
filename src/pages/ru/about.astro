@@ -1,13 +1,13 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import Section from "../../components/Section.astro";
+import { ADDRESS, MAPS_SHORT_URL } from "../../data/location";
 
 const PHONES = [
   { display: "+998 93 590 11 22", href: "tel:+998935901122" },
   { display: "+998 93 389 11 22", href: "tel:+998933891122" },
 ];
 const EMAIL = "radiansuz@mail.ru";
-const ADDRESS = "г. Ташкент, Шайхантахурский район, массив Ибн Сино, дом 18";
 
 const services = [
   "Доставка оборудования – быстрая и безопасная доставка по всему Узбекистану.",
@@ -87,7 +87,14 @@ const whyUs = [
           </span>
           <div>
             <p class="text-xs font-semibold uppercase tracking-wide text-ink-400">Адрес</p>
-            <p class="mt-1 font-semibold text-ink-800">{ADDRESS}</p>
+            <a
+              href={MAPS_SHORT_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-1 block font-semibold text-ink-800 hover:text-accent-600"
+            >
+              {ADDRESS.ru}
+            </a>
           </div>
         </li>
         <li class="card flex flex-col gap-3 p-5">
