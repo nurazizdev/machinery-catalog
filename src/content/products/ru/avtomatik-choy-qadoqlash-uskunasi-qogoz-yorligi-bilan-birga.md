@@ -1,0 +1,40 @@
+---
+name: "Автомат для упаковки чая (с бумажным ярлыком)"
+category: "packing-machine"
+shortDescription: "Автомат для упаковки чая (с бумажным ярлыком) — специализированный автомат для фасовки чая и других настойных продуктов в фильтр-пакеты."
+mainImage: "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
+galleryImages:
+  - "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
+specs:
+  - label: "Модель"
+    value: "TPQ-150"
+  - label: "Напряжение"
+    value: "220 В 50/60 Гц"
+  - label: "Потребляемая мощность"
+    value: "2,4 кВт"
+  - label: "Тип упаковки"
+    value: "3 tomonlama"
+  - label: "Материал оборудования"
+    value: "Zanglamas metal"
+  - label: "Скорость упаковки"
+    value: "5-30 уп. / min"
+  - label: "Длина упаковки"
+    value: "50-75 мм"
+  - label: "Ширина упаковки"
+    value: "45-75 мм"
+  - label: "Размер бумажной этикетки"
+    value: "Eni 25 мм Uzunligi: 18-22 мм"
+  - label: "Длина нити"
+    value: "Макс. 155 мм"
+  - label: "Ширина рулона"
+    value: "Макс. 150 мм"
+  - label: "Объём упаковки"
+    value: "1-15 г"
+  - label: "Масса оборудования"
+    value: "450 кг"
+  - label: "Размеры оборудования"
+    value: "1160*960*2130 мм"
+featured: false
+---
+
+Автомат дозирует чай или другой мелкодисперсный продукт в фильтровальную бумагу, формирует пакетик и при необходимости комплектует его нитью, ярлыком и внешней обёрткой. Предназначен для чайных фабрик и небольших производств.

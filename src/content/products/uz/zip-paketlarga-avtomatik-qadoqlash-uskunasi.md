@@ -1,0 +1,40 @@
+---
+name: "ZIP paketlarga avtomatik qadoqlash uskunasi"
+category: "packing-machine"
+shortDescription: "ZIP paketlarga avtomatik qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
+mainImage: "../../../assets/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
+galleryImages:
+  - "../../../assets/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
+specs:
+  - label: "Model"
+    value: "ZP-8R"
+  - label: "Kuchlanish"
+    value: "220 V / 380 V 50/60 Hz"
+  - label: "Quvvat sarfi"
+    value: "4 kw"
+  - label: "Qadoq turi"
+    value: "Zip lock paket"
+  - label: "Uskuna materiali"
+    value: "Zanglamas metal"
+  - label: "Stansiyalar soni"
+    value: "8 ta"
+  - label: "Qadoqlash tezligi"
+    value: "30-50 dona / min"
+  - label: "Qadoq uzunligi"
+    value: "100-350 mm"
+  - label: "Qadoq eni"
+    value: "60-200 mm"
+  - label: "O’lchash hajmi"
+    value: "10-1000 gr"
+  - label: "Qadoq og’zini ochish"
+    value: "Avtomatik tarzda"
+  - label: "Anilik"
+    value: "± 1%"
+  - label: "Zaruriy havo bosimi"
+    value: "0.4-0.8 MPA"
+  - label: "Uskuna og’irligi"
+    value: "950 kg"
+featured: false
+---
+
+Uskuna texnik jadvalda keltirilgan parametrlarga mos ravishda mahsulotni qadoqlash jarayonini avtomatlashtiradi. Aniq qo‘llanilish sohasi va sozlamalar mijozning ishlab chiqarish talabiga qarab belgilanadi.

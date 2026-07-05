@@ -8,7 +8,7 @@ export const defaultLang = "uz";
 export const ui = {
   uz: {
     "nav.home": "Bosh sahifa",
-    "nav.products": "Mahsulotlar",
+    "nav.products": "Uskunalar",
     "nav.allProducts": "Barcha mahsulotlar",
     "nav.applications": "Qo‘llanilishi",
     "nav.about": "Kompaniya haqida",
@@ -17,17 +17,12 @@ export const ui = {
     "nav.aboutUs": "Biz haqimizda",
     "nav.faq": "Savol-javob",
     "nav.search": "Qidiruv",
+    "nav.searchPlaceholder": "Uskuna nomi, kategoriya...",
+    "search.noResults": "Hech narsa topilmadi.",
     "nav.callUs": "Bizga qo‘ng‘iroq qiling",
     "category.empty": "Bu toifada hozircha mahsulot yo‘q. Tez orada qo‘shiladi.",
 
     "product.specs": "Texnik xususiyatlari",
-    "quote.title": "Narx so‘rash",
-    "quote.name": "Ismingiz",
-    "quote.email": "Email",
-    "quote.phone": "Telefon raqami",
-    "quote.message": "Xabar",
-    "quote.submit": "Yuborish",
-    "quote.close": "Yopish",
 
     "cta.requestQuote": "Narx so‘rash",
     "cta.viewDetails": "Batafsil",
@@ -107,17 +102,12 @@ export const ui = {
     "nav.aboutUs": "О нас",
     "nav.faq": "Вопросы и ответы",
     "nav.search": "Поиск",
+    "nav.searchPlaceholder": "Название оборудования, категория...",
+    "search.noResults": "Ничего не найдено.",
     "nav.callUs": "Позвоните нам",
     "category.empty": "В этой категории пока нет товаров. Скоро появятся.",
 
     "product.specs": "Технические характеристики",
-    "quote.title": "Запросить цену",
-    "quote.name": "Ваше имя",
-    "quote.email": "Email",
-    "quote.phone": "Номер телефона",
-    "quote.message": "Сообщение",
-    "quote.submit": "Отправить",
-    "quote.close": "Закрыть",
 
     "cta.requestQuote": "Запросить цену",
     "cta.viewDetails": "Подробнее",

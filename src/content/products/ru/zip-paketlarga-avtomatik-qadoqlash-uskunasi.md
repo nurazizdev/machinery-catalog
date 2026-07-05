@@ -1,0 +1,40 @@
+---
+name: "Автомат для упаковки в пакеты с zip-замком"
+category: "packing-machine"
+shortDescription: "Автомат для упаковки в пакеты с zip-замком — автоматическое оборудование для специализированных задач упаковки."
+mainImage: "../../../assets/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
+galleryImages:
+  - "../../../assets/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
+specs:
+  - label: "Модель"
+    value: "ZP-8R"
+  - label: "Напряжение"
+    value: "220 В / 380 В 50/60 Гц"
+  - label: "Потребляемая мощность"
+    value: "4 кВт"
+  - label: "Тип упаковки"
+    value: "Zip lock paket"
+  - label: "Материал оборудования"
+    value: "Zanglamas metal"
+  - label: "Количество станций"
+    value: "8 шт"
+  - label: "Скорость упаковки"
+    value: "30-50 шт/мин"
+  - label: "Длина упаковки"
+    value: "100-350 мм"
+  - label: "Ширина упаковки"
+    value: "60-200 мм"
+  - label: "Объём измерения"
+    value: "10-1000 г"
+  - label: "Раскрытие горловины пакета"
+    value: "Avtomatik tarzda"
+  - label: "Точность"
+    value: "± 1%"
+  - label: "Требуемое давление воздуха"
+    value: "0.4-0.8 MPA"
+  - label: "Масса оборудования"
+    value: "950 кг"
+featured: false
+---
+
+Оборудование автоматизирует процесс упаковки в соответствии с параметрами, указанными в таблице технических характеристик. Точная область применения и настройки определяются требованиями производства заказчика.

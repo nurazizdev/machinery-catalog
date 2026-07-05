@@ -1,17 +1,26 @@
 ---
-import { categories } from "../data/categories";
+import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
+import { getPopulatedCategories } from "../data/categories";
 import { getLangFromUrl, useTranslations, useTranslatedPath, getLocalizedPath, languages } from "../i18n/utils";
 import AnnouncementBar from "./AnnouncementBar.astro";
+import logo from "../assets/logo.jpg";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
 
-const PHONE_DISPLAY = "+998 93 389 11 22";
-const PHONE_HREF = "tel:+998933891122";
+const allProducts = await getCollection(lang === "ru" ? "products-ru" : "products-uz");
+const categories = getPopulatedCategories(allProducts);
+
+const PHONES = [
+  { display: "+998 93 590 11 22", href: "tel:+998935901122" },
+  { display: "+998 93 389 11 22", href: "tel:+998933891122" },
+];
 const YOUTUBE_URL = "https://www.youtube.com/@RADIANSUZ";
 const INSTAGRAM_URL = "https://www.instagram.com/radians.uz/";
 const TELEGRAM_URL = "https://t.me/radians_uz";
+const TELEGRAM_QUOTE_URL = "https://t.me/Encyclopedist";
 
 const aboutLinks = [
   { href: translatePath("/about"), label: t("nav.aboutUs") },
@@ -24,26 +33,55 @@ const aboutLinks = [
   <AnnouncementBar />
 
   <div class="header-row border-b border-ink-100 bg-white">
-    <div class="container-page site-header-inner">
-      <a href={translatePath("/")} class="font-heading text-xl font-extrabold tracking-tight text-ink-900 sm:text-2xl">
-        RADIANS
-      </a>
+    <div class="container-page site-header-inner grid grid-cols-[1fr_auto_1fr] items-center gap-4 py-3 sm:py-4">
+      <!-- Left: phone block (2.1) -->
+      <div class="hidden flex-col gap-1 sm:flex">
+        {PHONES.map((phone) => (
+          <a
+            href={phone.href}
+            class="flex items-center gap-1.5 text-sm font-bold text-accent-600 transition-colors hover:text-accent-700"
+            aria-label={t("nav.callUs")}
+          >
+            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="shrink-0">
+              <path
+                d="M4.2 2.8h2.9l1.3 3.9-1.9 1.6a10 10 0 0 0 5.2 5.2l1.6-1.9 3.9 1.3v2.9a1.4 1.4 0 0 1-1.5 1.4A14.7 14.7 0 0 1 2.8 4.3a1.4 1.4 0 0 1 1.4-1.5Z"
+                stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"
+              />
+            </svg>
+            {phone.display}
+          </a>
+        ))}
+      </div>
 
-      <a
-        href={PHONE_HREF}
-        class="hidden items-center gap-2 text-base font-bold text-accent-600 transition-colors hover:text-accent-700 sm:flex sm:text-lg"
-        aria-label={t("nav.callUs")}
-      >
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="shrink-0">
-          <path
-            d="M4.2 2.8h2.9l1.3 3.9-1.9 1.6a10 10 0 0 0 5.2 5.2l1.6-1.9 3.9 1.3v2.9a1.4 1.4 0 0 1-1.5 1.4A14.7 14.7 0 0 1 2.8 4.3a1.4 1.4 0 0 1 1.4-1.5Z"
-            stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"
-          />
-        </svg>
-        {PHONE_DISPLAY}
-      </a>
+      <!-- Center: logo + socials (2.2, 2.3) -->
+      <div class="col-start-2 flex flex-col items-center gap-2">
+        <a href={translatePath("/")} class="flex items-center">
+          <Image src={logo} alt="RADIANS" height={96} class="h-9 w-auto object-contain sm:h-11" />
+        </a>
+        <div class="hidden items-center gap-4 sm:flex">
+          <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="text-ink-500 transition-colors hover:text-accent-600">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M22 12s0-3.2-.4-4.7a2.9 2.9 0 0 0-2-2C17.9 5 12 5 12 5s-5.9 0-7.6.3a2.9 2.9 0 0 0-2 2C2 8.8 2 12 2 12s0 3.2.4 4.7a2.9 2.9 0 0 0 2 2C6.1 19 12 19 12 19s5.9 0 7.6-.3a2.9 2.9 0 0 0 2-2C22 15.2 22 12 22 12Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="m10 9.5 5 2.5-5 2.5v-5Z" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-ink-500 transition-colors hover:text-accent-600">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="17.2" cy="6.8" r="1" fill="currentColor"/>
+            </svg>
+          </a>
+          <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="text-ink-500 transition-colors hover:text-accent-600">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 4 3 11.5l6 2m12-9.5-2.2 15L9 14m12-9.5L9 14m0 0-.5 5.5L12 15.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
 
-      <div class="flex items-center gap-4">
+      <!-- Right: search + mobile toggle -->
+      <div class="col-start-3 flex items-center justify-end gap-4">
         <input type="checkbox" id="search-toggle" class="peer/search hidden" />
         <label
           for="search-toggle"
@@ -55,27 +93,6 @@ const aboutLinks = [
             <path d="M13.2 13.2 17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
           </svg>
         </label>
-
-        <div class="hidden items-center gap-3 sm:flex">
-          <a href={YOUTUBE_URL} target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="text-ink-500 transition-colors hover:text-accent-600">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M22 12s0-3.2-.4-4.7a2.9 2.9 0 0 0-2-2C17.9 5 12 5 12 5s-5.9 0-7.6.3a2.9 2.9 0 0 0-2 2C2 8.8 2 12 2 12s0 3.2.4 4.7a2.9 2.9 0 0 0 2 2C6.1 19 12 19 12 19s5.9 0 7.6-.3a2.9 2.9 0 0 0 2-2C22 15.2 22 12 22 12Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
-              <path d="m10 9.5 5 2.5-5 2.5v-5Z" fill="currentColor"/>
-            </svg>
-          </a>
-          <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-ink-500 transition-colors hover:text-accent-600">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.4"/>
-              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4"/>
-              <circle cx="17.2" cy="6.8" r="1" fill="currentColor"/>
-            </svg>
-          </a>
-          <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="text-ink-500 transition-colors hover:text-accent-600">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M21 4 3 11.5l6 2m12-9.5-2.2 15L9 14m12-9.5L9 14m0 0-.5 5.5L12 15.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-        </div>
 
         <input type="checkbox" id="mobile-menu-toggle" class="peer/mobile hidden" />
         <label
@@ -92,28 +109,37 @@ const aboutLinks = [
 
     <div class="search-panel">
       <div class="container-page overflow-hidden py-4">
-        <form action={translatePath("/products")} method="GET" class="flex items-center gap-3">
-          <input
-            type="search"
-            name="q"
-            placeholder={t("nav.search")}
-            class="w-full rounded-md border border-ink-200 px-4 py-2.5 text-sm focus:border-accent-500 focus:outline-none"
-          />
-          <button type="submit" class="btn-primary shrink-0">{t("nav.search")}</button>
+        <form action={translatePath("/products")} method="GET" data-search-form data-no-results={t("search.noResults")}>
+          <div class="flex items-center gap-3">
+            <input
+              type="search"
+              name="q"
+              autocomplete="off"
+              placeholder={t("nav.searchPlaceholder")}
+              class="w-full rounded-md border border-ink-200 px-4 py-2.5 text-sm focus:border-accent-500 focus:outline-none"
+            />
+            <button type="submit" class="btn-primary shrink-0">{t("nav.search")}</button>
+          </div>
+          <div data-search-results class="mt-2 hidden max-h-96 overflow-y-auto rounded-lg border border-ink-100 bg-white shadow-card-hover"></div>
         </form>
       </div>
     </div>
 
-    <a
-      href={PHONE_HREF}
-      class="flex items-center justify-center gap-2 border-t border-ink-100 bg-accent-50 py-2 text-sm font-bold text-accent-700 sm:hidden"
-      aria-label={t("nav.callUs")}
-    >
-      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-        <path d="M4.2 2.8h2.9l1.3 3.9-1.9 1.6a10 10 0 0 0 5.2 5.2l1.6-1.9 3.9 1.3v2.9a1.4 1.4 0 0 1-1.5 1.4A14.7 14.7 0 0 1 2.8 4.3a1.4 1.4 0 0 1 1.4-1.5Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      {PHONE_DISPLAY}
-    </a>
+    <!-- Mobile call bar: 2 numbers -->
+    <div class="flex flex-col items-center gap-1 border-t border-ink-100 bg-accent-50 py-2 sm:hidden">
+      {PHONES.map((phone) => (
+        <a
+          href={phone.href}
+          class="flex items-center gap-2 text-sm font-bold text-accent-700"
+          aria-label={t("nav.callUs")}
+        >
+          <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4.2 2.8h2.9l1.3 3.9-1.9 1.6a10 10 0 0 0 5.2 5.2l1.6-1.9 3.9 1.3v2.9a1.4 1.4 0 0 1-1.5 1.4A14.7 14.7 0 0 1 2.8 4.3a1.4 1.4 0 0 1 1.4-1.5Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          {phone.display}
+        </a>
+      ))}
+    </div>
   </div>
 
   <nav class="relative hidden bg-white lg:block" aria-label="Main">
@@ -122,11 +148,13 @@ const aboutLinks = [
         {t("nav.home")}
       </a>
 
-      <div class="group/nav">
+      <div class="group/nav" data-menu-group>
         <button
           type="button"
           class="flex items-center gap-1 text-sm font-medium text-ink-700 transition-colors hover:text-accent-600"
           aria-haspopup="true"
+          aria-expanded="false"
+          data-menu-trigger
         >
           {t("nav.products")}
           <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" class="mt-0.5 transition-transform duration-200 group-hover/nav:rotate-180">
@@ -175,11 +203,13 @@ const aboutLinks = [
         {t("nav.applications")}
       </a>
 
-      <div class="group/about relative" data-about-menu>
+      <div class="group/about relative" data-menu-group>
         <button
           type="button"
           class="flex items-center gap-1 text-sm font-medium text-ink-700 transition-colors hover:text-accent-600"
           aria-haspopup="true"
+          aria-expanded="false"
+          data-menu-trigger
         >
           {t("nav.about")}
           <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true" class="mt-0.5 transition-transform duration-200 group-hover/about:rotate-180">
@@ -216,7 +246,7 @@ const aboutLinks = [
             </>
           ))}
         </div>
-        <a href={translatePath("/contact")} class="btn-primary">
+        <a href={TELEGRAM_QUOTE_URL} target="_blank" rel="noopener noreferrer" class="btn-primary">
           {t("cta.requestQuote")}
         </a>
       </div>
@@ -312,7 +342,7 @@ const aboutLinks = [
         </div>
       </div>
 
-      <a href={translatePath("/contact")} class="btn-primary mt-4 w-full">
+      <a href={TELEGRAM_QUOTE_URL} target="_blank" rel="noopener noreferrer" class="btn-primary mt-4 w-full">
         {t("cta.requestQuote")}
       </a>
     </nav>
@@ -320,6 +350,8 @@ const aboutLinks = [
 </header>
 
 <script>
+  import "../scripts/search.ts";
+
   const header = document.querySelector<HTMLElement>("[data-header]");
   if (header) {
     const toggleScrolled = () => {
@@ -340,8 +372,38 @@ const aboutLinks = [
   document.addEventListener("click", (e) => {
     if (!searchToggle?.checked) return;
     const target = e.target as HTMLElement;
+    if (target === searchToggle) return;
     if (!target.closest(".search-panel") && !target.closest("label[for='search-toggle']")) {
       searchToggle.checked = false;
+    }
+  });
+
+  // Mega-menu / about dropdowns: :hover and :focus-within alone don't fire
+  // reliably on every browser (e.g. Safari doesn't focus a <button> on click),
+  // so a real click toggle is needed as a fallback on top of the CSS-only version.
+  const menuGroups = document.querySelectorAll<HTMLElement>("[data-menu-group]");
+  menuGroups.forEach((group) => {
+    const trigger = group.querySelector<HTMLElement>("[data-menu-trigger]");
+    trigger?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const isOpen = group.classList.contains("is-open");
+      menuGroups.forEach((g) => {
+        g.classList.remove("is-open");
+        g.querySelector("[data-menu-trigger]")?.setAttribute("aria-expanded", "false");
+      });
+      if (!isOpen) {
+        group.classList.add("is-open");
+        trigger.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
+  document.addEventListener("click", (e) => {
+    const target = e.target as HTMLElement;
+    if (!target.closest("[data-menu-group]")) {
+      menuGroups.forEach((g) => {
+        g.classList.remove("is-open");
+        g.querySelector("[data-menu-trigger]")?.setAttribute("aria-expanded", "false");
+      });
     }
   });
 </script>

@@ -2,8 +2,10 @@
 import Layout from "../layouts/Layout.astro";
 import Section from "../components/Section.astro";
 
-const PHONE_DISPLAY = "+998 93 389 11 22";
-const PHONE_HREF = "tel:+998933891122";
+const PHONES = [
+  { display: "+998 93 590 11 22", href: "tel:+998935901122" },
+  { display: "+998 93 389 11 22", href: "tel:+998933891122" },
+];
 const TELEGRAM_URL = "https://t.me/radians_uz";
 ---
 
@@ -17,11 +19,13 @@ const TELEGRAM_URL = "https://t.me/radians_uz";
           <ul class="space-y-4 text-ink-700">
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-ink-400">Telefon</p>
-              <a href={PHONE_HREF} class="mt-1 block text-lg font-bold text-accent-600 hover:text-accent-700">{PHONE_DISPLAY}</a>
+              {PHONES.map((phone) => (
+                <a href={phone.href} class="mt-1 block text-lg font-bold text-accent-600 hover:text-accent-700">{phone.display}</a>
+              ))}
             </li>
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-ink-400">Email</p>
-              <a href="mailto:info@radians.uz" class="mt-1 block font-semibold hover:text-accent-600">info@radians.uz</a>
+              <a href="mailto:radiansuz@mail.ru" class="mt-1 block font-semibold hover:text-accent-600">radiansuz@mail.ru</a>
             </li>
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-ink-400">Telegram</p>
@@ -29,7 +33,7 @@ const TELEGRAM_URL = "https://t.me/radians_uz";
             </li>
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-ink-400">Manzil</p>
-              <p class="mt-1 font-semibold">Toshkent, O‘zbekiston</p>
+              <p class="mt-1 font-semibold">Toshkent shahri, Shayxontohur tumani, Ibn Sino mavzasi 18-uy</p>
             </li>
           </ul>
         </div>

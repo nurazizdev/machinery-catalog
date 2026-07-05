@@ -22,7 +22,31 @@
       "Bash(node scroll-test.js C:/Users/ungbo/AppData/Local/Temp/claude/E--Github-machinery-catalog/4782faba-a3c6-45ea-86de-00a7b8a91ee8/scratchpad/shots/home-scrolled.png)",
       "Bash(node faq-debug.js)",
       "Bash(curl -s \"http://localhost:4321/src/styles/global.css\")",
-      "Bash(grep -o \".\\\\{0,80\\\\}0fr.\\\\{0,80\\\\}\")"
+      "Bash(grep -o \".\\\\{0,80\\\\}0fr.\\\\{0,80\\\\}\")",
+      "Bash(mv parse.js parse.cjs)",
+      "Bash(node parse.cjs)",
+      "Bash(node -e ' *)",
+      "Artifact",
+      "Bash(node *)",
+      "Bash(grep '\\\\${name}')",
+      "Bash(rm \"E:/Github/machinery-catalog/src/pages/dev/primitives-test.astro\")",
+      "Bash(rmdir \"E:/Github/machinery-catalog/src/pages/dev\")",
+      "Bash(timeout 30 bash -c 'until curl -sf http://localhost:4321 >/dev/null; do sleep 1; done')",
+      "Bash(npx --yes playwright --version)",
+      "WebSearch",
+      "Bash(cat astro.config.mjs)",
+      "Bash(cat astro.config.ts)",
+      "Bash(mkdir -p public/uploads/collaborators src/content/collaborators)",
+      "Bash(cp src/assets/collaborators/*.svg public/uploads/collaborators/)",
+      "Bash(rm src/data/collaborators.ts)",
+      "Bash(rm -rf src/assets/collaborators)",
+      "Bash(curl -sI http://localhost:4321/admin/index.html)",
+      "Bash(curl -sI http://localhost:4321/admin/)",
+      "Bash(curl -sI http://localhost:4321/admin/config.yml)",
+      "Bash(npx serve *)",
+      "Bash(curl -sI http://localhost:4322/admin/)",
+      "Bash(curl -sI http://localhost:4322/admin)",
+      "Bash(kill %1)"
     ]
   }
 }

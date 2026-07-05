@@ -26,26 +26,25 @@ export const categories: Category[] = [
       ru: "Полностью автоматизированные производственные линии «под ключ».",
     },
     subtypes: [
-      { slug: "liquid-filling-line", name: { uz: "Suyuqlik to‘ldirish liniyasi", ru: "Линия розлива жидкости" } },
-      { slug: "powder-filling-line", name: { uz: "Kukun to‘ldirish liniyasi", ru: "Линия розлива порошка" } },
       { slug: "cosmetic-production-line", name: { uz: "Kosmetika ishlab chiqarish liniyasi", ru: "Линия производства косметики" } },
       { slug: "beverage-production-line", name: { uz: "Ichimlik ishlab chiqarish liniyasi", ru: "Линия производства напитков" } },
-      { slug: "turnkey-packaging-line", name: { uz: "To‘liq qadoqlash liniyasi", ru: "Комплексная линия упаковки" } },
     ],
   },
   {
     slug: "packing-machine",
     name: { uz: "Qadoqlash mashinasi", ru: "Упаковочное оборудование" },
     description: {
-      uz: "Karton, o‘rash va guruhli qadoqlash uchun avtomatik uskunalar.",
-      ru: "Автоматическое оборудование для картонной, групповой и термоусадочной упаковки.",
+      uz: "Vertikal va gorizontal avtomatik qadoqlash, stik-paket, ko‘ptarozili va choy qadoqlash uskunalari.",
+      ru: "Автоматы вертикальной и горизонтальной упаковки, стик-пак, многоголовочные весовые и чайные линии.",
     },
     subtypes: [
-      { slug: "carton-packing", name: { uz: "Karton qadoqlash", ru: "Картонная упаковка" } },
-      { slug: "shrink-wrapping", name: { uz: "Termoo‘rash", ru: "Термоусадочная упаковка" } },
-      { slug: "cartoning-machine", name: { uz: "Karton qutilash mashinasi", ru: "Картонажная машина" } },
-      { slug: "case-packer", name: { uz: "Quti qadoqlagich", ru: "Кейс-пакер" } },
-      { slug: "wrapping-machine", name: { uz: "O‘rash mashinasi", ru: "Обёрточная машина" } },
+      { slug: "vertical-form-fill-seal", name: { uz: "Vertikal qadoqlash (VFFS)", ru: "Вертикальная упаковка (VFFS)" } },
+      { slug: "horizontal-form-fill-seal", name: { uz: "Gorizontal qadoqlash (HFFS)", ru: "Горизонтальная упаковка (HFFS)" } },
+      { slug: "stickpack-packing", name: { uz: "Stik-paket qadoqlash", ru: "Упаковка в стик-пакеты" } },
+      { slug: "multihead-weigher-packing", name: { uz: "Ko‘ptarozili qadoqlash", ru: "Многоголовочная весовая упаковка" } },
+      { slug: "tea-bag-packing", name: { uz: "Choy qadoqlash", ru: "Упаковка чая" } },
+      { slug: "capsule-packing", name: { uz: "Kapsula qadoqlash", ru: "Упаковка в капсулы" } },
+      { slug: "specialty-packing", name: { uz: "Maxsus qadoqlash", ru: "Специальная упаковка" } },
     ],
   },
   {
@@ -75,6 +74,9 @@ export const categories: Category[] = [
       { slug: "press-on-capping", name: { uz: "Bosib o‘rnatish", ru: "Прессовая укупорка" } },
       { slug: "ropp-capping", name: { uz: "ROPP qopqoqlash", ru: "ROPP укупорка" } },
       { slug: "snap-capping", name: { uz: "Bosma (snap) qopqoq", ru: "Укупорка защёлкой" } },
+      { slug: "rotary-capping", name: { uz: "Aylanma qopqoqlash", ru: "Роторная укупорка" } },
+      { slug: "cap-feeding-closing", name: { uz: "Qopqoq yetkazish va yopish", ru: "Подача и закрытие крышек" } },
+      { slug: "metal-lid-seaming", name: { uz: "Metall qopqoq zichlash", ru: "Закатка металлических крышек" } },
     ],
   },
   {
@@ -126,15 +128,20 @@ export const categories: Category[] = [
       uz: "Oziq-ovqat sanoatiga mos, gigiena talablariga javob beradigan maxsus uskunalar.",
       ru: "Специализированное оборудование для пищевой промышленности, отвечающее санитарным нормам.",
     },
-    subtypes: [
-      { slug: "sauce-filling", name: { uz: "Sous to‘ldirish", ru: "Розлив соусов" } },
-      { slug: "snack-packing", name: { uz: "Snek qadoqlash", ru: "Упаковка снеков" } },
-      { slug: "dairy-filling", name: { uz: "Sut mahsulotlarini to‘ldirish", ru: "Розлив молочной продукции" } },
-      { slug: "bakery-packing", name: { uz: "Non mahsulotlarini qadoqlash", ru: "Упаковка хлебобулочных изделий" } },
-    ],
+    subtypes: [],
   },
 ];
 
 export function getCategory(slug: string): Category | undefined {
   return categories.find((c) => c.slug === slug);
+}
+
+/**
+ * Only categories that currently have at least one real product — used to
+ * keep nav/footer links from pointing at thin "no products yet" pages while
+ * stock is still limited to Packing/Filling/Capping.
+ */
+export function getPopulatedCategories(products: { data: { category: string } }[]): Category[] {
+  const populatedSlugs = new Set(products.map((p) => p.data.category));
+  return categories.filter((c) => populatedSlugs.has(c.slug));
 }

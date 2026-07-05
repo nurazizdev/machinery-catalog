@@ -1,23 +1,26 @@
 ---
 /**
- * Alternating-background section wrapper (Part 2.2). Homepage sections pass
- * scheme="default" | "alt" in sequence to create the white/light-gray rhythm
- * down the page — purely visual separation, not tied to content type.
+ * Alternating-background section wrapper. Homepage sections pass
+ * scheme="default" | "alt" | "leaf" in sequence to create a white/blue-tint/
+ * green-tint rhythm down the page — purely visual separation, not tied to
+ * content type.
  */
 interface Props {
-  scheme?: "default" | "alt";
+  scheme?: "default" | "alt" | "leaf";
   class?: string;
   id?: string;
 }
 
 const { scheme = "default", class: className = "", id } = Astro.props;
+
+const schemeClass = { default: "bg-white", alt: "bg-accent-50", leaf: "bg-leaf-50" }[scheme];
 ---
 
 <section
   id={id}
   class:list={[
     "py-20 sm:py-24 lg:py-28",
-    scheme === "alt" ? "bg-ink-50" : "bg-white",
+    schemeClass,
     className,
   ]}
 >

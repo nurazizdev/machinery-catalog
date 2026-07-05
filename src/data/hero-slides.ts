@@ -1,8 +1,8 @@
 import type { ImageMetadata } from "astro";
-import slide1 from "../assets/products/photo_2026-02-25_11-19-55.jpg";
-import slide2 from "../assets/products/photo_2026-02-26_17-12-39.jpg";
-import slide3 from "../assets/products/photo_2026-02-27_17-36-11.jpg";
-import slide4 from "../assets/products/photo_2026-03-26_16-07-20.jpg";
+import slide1 from "../assets/products/gorizontal-qadoqlash-uskunasi-450-model.png";
+import slide2 from "../assets/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-bunkersiz-lfm-10.jpg";
+import slide3 from "../assets/products/qopqoq-yopish-uskunasi-yuqori-tezlikli.jpg";
+import slide4 from "../assets/products/avtomatik-vertical-qadoqlash-uskunasi-chashkali.png";
 import mainVideo from "../assets/product-videos/main-video.mp4";
 import secondVideo from "../assets/product-videos/video_2026-02-25_11-42-19.mp4";
 

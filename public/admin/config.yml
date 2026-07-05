@@ -1,0 +1,126 @@
+backend:
+  name: github
+  repo: nurazizdev/machinery-catalog
+  branch: main
+
+# Sveltia shows a "Sign in with personal access token" link on the login
+# screen automatically for the github backend — no OAuth app needed for a
+# single admin. See ADMIN_GUIDE.md in the repo root for how to create one.
+
+site_url: https://radians-catalog.example.com
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "products_uz"
+    label: "Uskunalar (UZ)"
+    label_singular: "Uskuna"
+    folder: "src/content/products/uz"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    media_folder: "../../../assets/products"
+    public_folder: "../../../assets/products"
+    fields:
+      - { label: "Nomi", name: "name", widget: "string" }
+      - label: "Kategoriya"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "Ishlab chiqarish liniyasi", value: "production-line" }
+          - { label: "Qadoqlash mashinasi", value: "packing-machine" }
+          - { label: "To‘ldirish mashinasi", value: "filling-machine" }
+          - { label: "Qopqoqlash mashinasi", value: "capping-machine" }
+          - { label: "Etiketkalash mashinasi", value: "labeling-machine" }
+          - { label: "Muhrlash mashinasi", value: "sealing-machine" }
+          - { label: "Bosma mashinasi", value: "printing-machine" }
+          - { label: "Oziq-ovqat sanoati", value: "food-industry" }
+      - { label: "Qisqa tavsif", name: "shortDescription", widget: "text" }
+      - { label: "Asosiy rasm", name: "mainImage", widget: "image" }
+      - label: "Galereya rasmlari"
+        name: "galleryImages"
+        widget: "list"
+        field: { label: "Rasm", name: "image", widget: "image" }
+      - { label: "Video (YouTube havolasi)", name: "demoVideo", widget: "string", required: false }
+      - label: "Texnik xususiyatlari"
+        name: "specs"
+        widget: "list"
+        fields:
+          - { label: "Nomi", name: "label", widget: "string" }
+          - { label: "Qiymati", name: "value", widget: "string" }
+      - { label: "Texnik varaq (PDF yo‘li)", name: "datasheetPdf", widget: "string", required: false }
+      - label: "Sohalar"
+        name: "industries"
+        widget: "select"
+        multiple: true
+        required: false
+        options:
+          - { label: "Farmatsevtika", value: "pharmaceutical" }
+          - { label: "Oziq-ovqat va ichimliklar", value: "food-beverage" }
+          - { label: "Kosmetika", value: "cosmetic" }
+          - { label: "Kimyo sanoati", value: "chemical" }
+      - { label: "Tavsiya etilgan (bosh sahifada)", name: "featured", widget: "boolean", default: false }
+      - { label: "To‘liq tavsif", name: "body", widget: "markdown" }
+
+  - name: "products_ru"
+    label: "Оборудование (RU)"
+    label_singular: "Оборудование"
+    folder: "src/content/products/ru"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    media_folder: "../../../assets/products"
+    public_folder: "../../../assets/products"
+    fields:
+      - { label: "Название", name: "name", widget: "string" }
+      - label: "Категория"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "Производственная линия", value: "production-line" }
+          - { label: "Упаковочное оборудование", value: "packing-machine" }
+          - { label: "Розливное оборудование", value: "filling-machine" }
+          - { label: "Укупорочное оборудование", value: "capping-machine" }
+          - { label: "Этикетировочное оборудование", value: "labeling-machine" }
+          - { label: "Оборудование для запечатывания", value: "sealing-machine" }
+          - { label: "Маркировочное оборудование", value: "printing-machine" }
+          - { label: "Пищевая промышленность", value: "food-industry" }
+      - { label: "Краткое описание", name: "shortDescription", widget: "text" }
+      - { label: "Главное фото", name: "mainImage", widget: "image" }
+      - label: "Фотогалерея"
+        name: "galleryImages"
+        widget: "list"
+        field: { label: "Фото", name: "image", widget: "image" }
+      - { label: "Видео (ссылка YouTube)", name: "demoVideo", widget: "string", required: false }
+      - label: "Технические характеристики"
+        name: "specs"
+        widget: "list"
+        fields:
+          - { label: "Параметр", name: "label", widget: "string" }
+          - { label: "Значение", name: "value", widget: "string" }
+      - { label: "Тех. паспорт (путь к PDF)", name: "datasheetPdf", widget: "string", required: false }
+      - label: "Отрасли"
+        name: "industries"
+        widget: "select"
+        multiple: true
+        required: false
+        options:
+          - { label: "Фармацевтика", value: "pharmaceutical" }
+          - { label: "Пищевая промышленность и напитки", value: "food-beverage" }
+          - { label: "Косметика", value: "cosmetic" }
+          - { label: "Химическая промышленность", value: "chemical" }
+      - { label: "Рекомендуемое (на главной)", name: "featured", widget: "boolean", default: false }
+      - { label: "Полное описание", name: "body", widget: "markdown" }
+
+  - name: "collaborators"
+    label: "Hamkorlar / Партнёры"
+    label_singular: "Hamkor"
+    folder: "src/content/collaborators"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    media_folder: "/uploads/collaborators"
+    public_folder: "/uploads/collaborators"
+    fields:
+      - { label: "Nomi / Название", name: "name", widget: "string" }
+      - { label: "Logo", name: "logo", widget: "image" }

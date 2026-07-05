@@ -14,6 +14,11 @@ const products = await getCollection(lang === "ru" ? "products-ru" : "products-u
 function representativeImage(categorySlug: string) {
   return products.find((p) => p.data.category === categorySlug)?.data.mainImage;
 }
+
+// Only show categories that already have real products — an icon tile with no
+// photo behind it looks like a broken/missing image, so empty categories stay
+// in the mega-menu (for future stock) but drop out of this homepage grid.
+const populatedCategories = categories.filter((c) => representativeImage(c.slug));
 ---
 
 <Section scheme="alt">
@@ -26,35 +31,24 @@ function representativeImage(categorySlug: string) {
       <p class="mt-4 text-ink-500" data-reveal>{t("categories.subheading")}</p>
     </div>
 
-    <div class="mt-12 grid grid-cols-2 gap-5 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-8" data-reveal-group>
-      {categories.map((category) => {
-        const image = representativeImage(category.slug);
-        return (
-          <a href={translatePath(`/products/category/${category.slug}`)} class="group block text-center">
-            <div class="aspect-square overflow-hidden rounded-lg bg-accent-50">
-              {image ? (
-                <Image
-                  src={image}
-                  alt={category.name[lang]}
-                  width={320}
-                  height={320}
-                  loading="lazy"
-                  class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
-                />
-              ) : (
-                <div class="flex h-full w-full items-center justify-center text-accent-300">
-                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path d="M4 7l8-4 8 4-8 4-8-4Zm0 0v10l8 4m0-14v14m8-14v10l-8 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </div>
-              )}
-            </div>
-            <p class="mt-3 text-sm font-semibold text-ink-800 transition-colors group-hover:text-accent-600">
-              {category.name[lang]}
-            </p>
-          </a>
-        );
-      })}
+    <div class="mt-12 grid grid-cols-2 gap-5 sm:grid-cols-3 md:grid-cols-4" data-reveal-group>
+      {populatedCategories.map((category) => (
+        <a href={translatePath(`/products/category/${category.slug}`)} class="group block text-center">
+          <div class="aspect-square overflow-hidden rounded-lg bg-white shadow-card">
+            <Image
+              src={representativeImage(category.slug)!}
+              alt={category.name[lang]}
+              width={320}
+              height={320}
+              loading="lazy"
+              class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+            />
+          </div>
+          <p class="mt-3 text-sm font-semibold text-ink-800 transition-colors group-hover:text-accent-600">
+            {category.name[lang]}
+          </p>
+        </a>
+      ))}
     </div>
   </div>
 </Section>

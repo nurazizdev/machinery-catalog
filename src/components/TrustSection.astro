@@ -39,9 +39,9 @@ const items = [
     </div>
 
     <div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4" data-reveal-group>
-      {items.map((item) => (
+      {items.map((item, i) => (
         <div class="text-center">
-          <div class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-white text-accent-600 shadow-card">
+          <div class:list={["mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-white shadow-card", i % 2 === 0 ? "text-accent-600" : "text-leaf-600"]}>
             <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d={item.icon} stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
             </svg>

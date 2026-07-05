@@ -5,23 +5,38 @@
 
 /*
   RADIANS design tokens.
-  Accent scale is generated around the brand blue #1B4B8F (accent-600).
+  Accent scale is generated around the brand blue #006098 (accent-600),
+  pixel-sampled from the RADIANS logo (src/assets/logo.jpg).
+  Leaf scale is generated around the logo's secondary green #60B818 —
+  used sparingly (icon fills, badges, dividers), never as body text on
+  white: it only clears ~2.5:1 contrast there.
   Swap these values to re-theme the whole site.
 */
 @theme {
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
   --font-heading: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
 
-  --color-accent-50: #eef3fa;
-  --color-accent-100: #d9e4f4;
-  --color-accent-200: #b3c9e9;
-  --color-accent-300: #8dadde;
-  --color-accent-400: #4e7cc4;
-  --color-accent-500: #23579e;
-  --color-accent-600: #1b4b8f;
-  --color-accent-700: #163e77;
-  --color-accent-800: #12315f;
-  --color-accent-900: #0d2447;
+  --color-accent-50: #ecf3f7;
+  --color-accent-100: #d4e4ee;
+  --color-accent-200: #aacadd;
+  --color-accent-300: #80b0cc;
+  --color-accent-400: #3984af;
+  --color-accent-500: #09669c;
+  --color-accent-600: #006098;
+  --color-accent-700: #004e7c;
+  --color-accent-800: #004065;
+  --color-accent-900: #002e49;
+
+  --color-leaf-50: #f3faee;
+  --color-leaf-100: #e4f3d8;
+  --color-leaf-200: #cae7b2;
+  --color-leaf-300: #b0dc8c;
+  --color-leaf-400: #84c84c;
+  --color-leaf-500: #66ba20;
+  --color-leaf-600: #60b818;
+  --color-leaf-700: #4e9614;
+  --color-leaf-800: #407b10;
+  --color-leaf-900: #2e590c;
 
   --color-ink-50: #f7f8f9;
   --color-ink-100: #eceef0;
@@ -80,7 +95,7 @@
   }
 
   .section-eyebrow {
-    @apply text-xs font-semibold uppercase tracking-[0.14em] text-accent-600;
+    @apply inline-block rounded-full bg-accent-600 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-white;
   }
 
   /* Sticky header: shrinks + gains a background/shadow once the page scrolls */
@@ -91,10 +106,10 @@
     @apply border-ink-100 shadow-sm;
   }
   .site-header-inner {
-    @apply flex items-center justify-between gap-6 py-5 transition-[padding] duration-300;
+    @apply transition-[padding] duration-300;
   }
   .site-header.is-scrolled .site-header-inner {
-    @apply py-3;
+    @apply !py-3;
   }
 
   /* Mega-menu: full-bleed panel (positions against the <nav>, not the trigger),
@@ -103,7 +118,8 @@
     @apply invisible absolute inset-x-0 top-full z-40 grid grid-rows-[minmax(0,0fr)] opacity-0 transition-[grid-template-rows,opacity,visibility] duration-300 ease-out;
   }
   .group\/nav:hover .mega-menu-panel,
-  .group\/nav:focus-within .mega-menu-panel {
+  .group\/nav:focus-within .mega-menu-panel,
+  .group\/nav.is-open .mega-menu-panel {
     @apply visible grid-rows-[minmax(0,1fr)] opacity-100;
   }
   .mega-menu-panel > div {
@@ -115,7 +131,8 @@
     @apply invisible absolute left-0 top-full z-40 grid grid-rows-[minmax(0,0fr)] opacity-0 transition-[grid-template-rows,opacity,visibility] duration-300 ease-out;
   }
   .group\/about:hover .about-menu-panel,
-  .group\/about:focus-within .about-menu-panel {
+  .group\/about:focus-within .about-menu-panel,
+  .group\/about.is-open .about-menu-panel {
     @apply visible grid-rows-[minmax(0,1fr)] opacity-100;
   }
   .about-menu-panel > div {
@@ -174,14 +191,6 @@
   }
   .faq-item:has(input:checked) .faq-chevron {
     @apply rotate-180 text-accent-600;
-  }
-
-  /* Request-a-quote modal (native <dialog>) */
-  .quote-modal {
-    @apply w-[min(90vw,480px)] rounded-xl border-0 p-0 shadow-card-hover;
-  }
-  .quote-modal::backdrop {
-    @apply bg-ink-900/60;
   }
 
   /* Product card image crossfade. Gated to real-hover/fine-pointer devices only,

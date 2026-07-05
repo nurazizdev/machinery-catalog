@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import Section from "./Section.astro";
 import ProductCard from "./ProductCard.astro";
 import { getLangFromUrl, useTranslations } from "../i18n/utils";
+import { getCategory } from "../data/categories";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -18,7 +19,12 @@ const products = await getCollection(lang === "ru" ? "products-ru" : "products-u
 
     <div id="all-products-grid" class="mt-12 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5" data-reveal-group>
       {products.map((product) => (
-        <div class="product-grid-item" data-name={product.data.name.toLowerCase()}>
+        <div
+          class="product-grid-item"
+          data-name={product.data.name.toLowerCase()}
+          data-description={product.data.shortDescription.toLowerCase()}
+          data-category={(getCategory(product.data.category)?.name[lang] ?? "").toLowerCase()}
+        >
           <ProductCard product={product} />
         </div>
       ))}
@@ -34,7 +40,10 @@ const products = await getCollection(lang === "ru" ? "products-ru" : "products-u
     const items = document.querySelectorAll<HTMLElement>(".product-grid-item");
     let visibleCount = 0;
     items.forEach((item) => {
-      const matches = item.dataset.name?.includes(q);
+      const matches =
+        item.dataset.name?.includes(q) ||
+        item.dataset.description?.includes(q) ||
+        item.dataset.category?.includes(q);
       item.style.display = matches ? "" : "none";
       if (matches) visibleCount++;
     });

@@ -1,10 +1,11 @@
 ---
+import { getCollection } from "astro:content";
 import Section from "./Section.astro";
-import { collaborators } from "../data/collaborators";
 import { getLangFromUrl, useTranslations } from "../i18n/utils";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
+const collaborators = await getCollection("collaborators");
 ---
 
 <Section scheme="default">
@@ -20,8 +21,8 @@ const t = useTranslations(lang);
       {collaborators.map((partner) => (
         <div class="flex items-center justify-center">
           <img
-            src={partner.logo}
-            alt={partner.name}
+            src={partner.data.logo}
+            alt={partner.data.name}
             class="h-10 w-auto grayscale transition-[filter] duration-300 ease-out hover:grayscale-0"
           />
         </div>

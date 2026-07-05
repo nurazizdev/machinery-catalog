@@ -37,7 +37,22 @@ const productsRu = defineCollection({
   schema: productSchema,
 });
 
+/**
+ * Partner/collaborator logos shown in the homepage strip. `logo` is a plain
+ * public URL (not the image() helper) because the admin CMS uploads new logos
+ * straight into public/uploads/collaborators — a real root-relative path,
+ * not a src/assets import — which keeps the CMS media picker simple.
+ */
+const collaborators = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/collaborators" }),
+  schema: z.object({
+    name: z.string(),
+    logo: z.string(),
+  }),
+});
+
 export const collections = {
   "products-uz": productsUz,
   "products-ru": productsRu,
+  collaborators,
 };

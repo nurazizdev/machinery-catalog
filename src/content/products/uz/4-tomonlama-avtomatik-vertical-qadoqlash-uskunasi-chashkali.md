@@ -1,0 +1,40 @@
+---
+name: "4 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali)"
+category: "packing-machine"
+shortDescription: "4 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali) — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
+mainImage: "../../../assets/products/4-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg"
+galleryImages:
+  - "../../../assets/products/4-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg"
+specs:
+  - label: "Model"
+    value: "RS-260-4"
+  - label: "Kuchlanish"
+    value: "220 V 50/60 Hz"
+  - label: "Quvvat sarfi"
+    value: "2,2 kw"
+  - label: "Qadoq turi"
+    value: "4 tomonlama payka"
+  - label: "Uskuna materiali"
+    value: "Zanglamas metal"
+  - label: "Qadoqlash tezligi"
+    value: "30-75 qadoq / minut"
+  - label: "Qadoq uzunligi"
+    value: "40-200 mm"
+  - label: "Qadoq kengligi"
+    value: "70-130 mm"
+  - label: "Rulon eni"
+    value: "Maks. 260 mm"
+  - label: "Qadoqlash hajmi"
+    value: "20-200 gr (mahsulot turiga qarab)"
+  - label: "Uskuna og’irligi"
+    value: "320 kg"
+  - label: "Uskuna o’lchamlari"
+    value: "1080*850*1750 mm"
+featured: false
+---
+
+Ushbu uskunadan oziq-ovqat, tibbiyot, maishiy kimyo mahulotlari jumaladan granulalar, shakar, semechka, choy, tuz, ziravorlar va boshqa kukunli va granulali mahsulotlarni qadoqlashda keng foydalaniladi.
+
+RS-260-4 modeli asosidagi ushbu uskuna plyonka rulonini avtomatik shakllantirib, mahsulotni o‘lchab quyadi va paketni uch yoki to‘rt tomondan muhrlab beradi. Oziq-ovqat, kimyo va boshqa sohalarda kukunli, donador va granula shaklidagi mahsulotlarni qadoqlash uchun ishlatiladi.
+
+Qadoqlash tezligi 30-75 qadoq / minut ni tashkil etadi, boshqaruv paneli orqali qadoq o‘lchami va vaznini moslash mumkin. Uskuna zanglamas metalldan tayyorlangan bo‘lib, gigiena talablariga javob beradi.
