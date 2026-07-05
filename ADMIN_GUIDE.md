@@ -71,14 +71,31 @@ versions so the two stay in sync.
 
 **Changing a product's photo:** open the existing product and upload a new image into
 the same **Asosiy rasm** (main photo) or **Galereya rasmlari** (gallery) field — it
-replaces the old one. This works for any of the products already in the catalog, not
-just new ones.
+replaces the old one. This works for any of the 76+ products already in the catalog,
+not just new ones.
+
+**Important:** the UZ and RU entries for the same product point at the *same* photo
+file. Uploading a new photo in one language's entry does **not** automatically update
+the other — you need to open the matching product under the other collection
+("Uskunalar (UZ)" ↔ "Оборудование (RU)") and upload the same new photo there too,
+otherwise the two language versions of the site will show different photos for the
+same product. The field hints in the admin panel repeat this reminder.
 
 Deleting a product removes its entry file but does **not** delete the photo it used
 from the repository — Sveltia doesn't clean up media on delete. This is harmless (an
 unused image just sits in the repo taking a little space) but if you want to tidy it up,
 you can delete the leftover file from GitHub directly under
 `src/assets/products/`.
+
+## Finding a product among 76+
+
+The product list is grouped by category by default, and you can also:
+
+- Press **Ctrl+K** (or **Cmd+K** on Mac) anywhere in the admin panel to search across
+  everything, or use the search box at the top of a collection's list to search by name.
+- Use the **filter** dropdown above the list to jump straight to one category (or to
+  just "Featured" products).
+- Click a column header to **sort** the list by name, category, or featured status.
 
 ## Managing partner logos
 
@@ -96,6 +113,15 @@ need to touch any code or run any command.
 test product, confirm it appears on the live site after a couple of minutes, then delete
 it from the admin panel and confirm it disappears too. That confirms your GitHub token
 and Netlify's auto-deploy are correctly wired together.
+
+## Live preview while editing
+
+Opening a product now shows a preview pane with the name, category, photo, gallery,
+specs, and description as you edit — useful for double-checking a photo looks right
+before publishing, especially with 76+ products that can look alike in a plain list.
+If the preview pane ever shows blank instead of the product details, it's just that
+pane failing — it doesn't affect saving or publishing, which always work off the actual
+form fields on the left.
 
 ## Known rough edge
 

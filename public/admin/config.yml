@@ -53,11 +53,11 @@ collections:
           - { label: "Oziq-ovqat sanoati", value: "food-industry" }
       - { label: "Tavsiya etilgan (bosh sahifada)", name: "featured", widget: "boolean", default: false }
       - { label: "Qisqa tavsif", name: "shortDescription", widget: "text", hint: "1 gapli qisqa tavsif — mahsulot kartochkasida ko‘rinadi." }
-      - { label: "Asosiy rasm", name: "mainImage", widget: "image", hint: "Mahsulot ro‘yxati va kartochkalarida ko‘rinadigan asosiy foto. Mavjud mahsulotda ham shu maydonga yangi rasm yuklab, eskisini almashtirishingiz mumkin." }
+      - { label: "Asosiy rasm", name: "mainImage", widget: "image", hint: "Mahsulot ro‘yxati va kartochkalarida ko‘rinadigan asosiy foto. Mavjud mahsulotda ham shu maydonga yangi rasm yuklab, eskisini almashtirishingiz mumkin. Diqqat: bu rasm RU versiyasi bilan bir xil fayl — almashtirsangiz, xuddi shu rasmni «Оборудование (RU)» bo‘limidagi shu mahsulotda ham yangilang, aks holda ikki til boshqa-boshqa foto ko‘rsatadi." }
       - label: "Galereya rasmlari"
         name: "galleryImages"
         widget: "list"
-        hint: "Kamida 1 ta rasm shart. Mahsulot sahifasidagi rasm galereyasi shu tartibda chiqadi."
+        hint: "Kamida 1 ta rasm shart. Mahsulot sahifasidagi rasm galereyasi shu tartibda chiqadi. Bu ham RU versiyasi bilan bir xil fayllardan foydalanadi — mos ravishda RU tomonda ham yangilang."
         field: { label: "Rasm", name: "image", widget: "image" }
       - label: "Texnik xususiyatlari"
         name: "specs"
@@ -120,11 +120,11 @@ collections:
           - { label: "Пищевая промышленность", value: "food-industry" }
       - { label: "Рекомендуемое (на главной)", name: "featured", widget: "boolean", default: false }
       - { label: "Краткое описание", name: "shortDescription", widget: "text", hint: "Краткое описание в одно предложение — видно в карточке товара." }
-      - { label: "Главное фото", name: "mainImage", widget: "image", hint: "Основное фото, видно в списках и карточках. Чтобы заменить фото у существующего товара, загрузите новое изображение в это же поле." }
+      - { label: "Главное фото", name: "mainImage", widget: "image", hint: "Основное фото, видно в списках и карточках. Чтобы заменить фото у существующего товара, загрузите новое изображение в это же поле. Внимание: это тот же файл, что и в UZ версии — если меняете фото, обновите его и в разделе «Uskunalar (UZ)» для этого же товара, иначе на двух языках будут разные фото." }
       - label: "Фотогалерея"
         name: "galleryImages"
         widget: "list"
-        hint: "Минимум 1 фото обязательно. Порядок фото в галерее товара соответствует этому списку."
+        hint: "Минимум 1 фото обязательно. Порядок фото в галерее товара соответствует этому списку. Использует те же файлы, что и UZ версия — обновите и там."
         field: { label: "Фото", name: "image", widget: "image" }
       - label: "Технические характеристики"
         name: "specs"
