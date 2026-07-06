@@ -95,6 +95,22 @@ const industries = defineCollection({
   }),
 });
 
+/**
+ * Optional dedicated banner photo per category (src/data/categories.ts holds
+ * the name/description/icon — those rarely change and stay in code; only the
+ * photo needs to be swappable without a code change). `slug` must match a
+ * category slug in categories.ts. Categories with no entry here fall back to
+ * a product photo, then to a plain gradient banner — see CategoryPage.astro.
+ */
+const categoryImages = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/category-images" }),
+  schema: ({ image }: { image: () => z.ZodType<ImageMetadata> }) =>
+    z.object({
+      slug: z.string(),
+      image: image(),
+    }),
+});
+
 export const collections = {
   "products-uz": productsUz,
   "products-ru": productsRu,
@@ -102,4 +118,5 @@ export const collections = {
   "hero-slides": heroSlides,
   faqs,
   industries,
+  "category-images": categoryImages,
 };

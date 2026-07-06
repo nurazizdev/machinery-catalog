@@ -181,6 +181,34 @@ collections:
       - { label: "Video (YouTube havolasi) / Видео (ссылка)", name: "demoVideo", widget: "string", i18n: duplicate, required: false, hint: "Ixtiyoriy / Необязательно." }
       - { label: "Texnik varaq (PDF yo‘li) / Тех. паспорт (путь к PDF)", name: "datasheetPdf", widget: "string", i18n: duplicate, required: false, hint: "Ixtiyoriy, masalan /datasheets/model.pdf / Необязательно, например /datasheets/model.pdf." }
 
+  - name: "category-images"
+    label: "Toifa banner rasmlari / Баннеры категорий"
+    label_singular: "Banner rasmi"
+    folder: "src/content/category-images"
+    create: true
+    delete: true
+    slug: "{{fields.slug}}"
+    identifier_field: slug
+    summary: "{{slug}}"
+    description: "Har bir toifa sahifasining yuqorisidagi fon rasmi shu yerdan boshqariladi. Bir toifa uchun faqat bitta yozuv bo‘lishi kerak / Фоновое изображение шапки каждой категории. На одну категорию — одна запись."
+    fields:
+      - label: "Toifa / Категория"
+        name: "slug"
+        widget: "select"
+        hint: "Qaysi toifa uchun ekanini tanlang / Выберите, для какой категории."
+        options:
+          - { label: "Vertikal qadoqlash uskunalari / Вертикальная упаковка", value: "vertical-packing" }
+          - { label: "Gorizontal qadoqlash uskunalari / Горизонтальная упаковка", value: "horizontal-packing" }
+          - { label: "Dozatorlar / Дозаторы", value: "filling-machine" }
+          - { label: "Qopqoq yopish uskunalari / Укупорочное оборудование", value: "capping-machine" }
+          - { label: "Etiketka uskunalari / Этикетировочное оборудование", value: "labeling-machine" }
+          - { label: "Vakuum qadoqlash uskunalari / Вакуумная упаковка", value: "vacuum-packing" }
+          - { label: "Termoqadoqlash uskunalari / Термоупаковка", value: "thermo-packing" }
+          - { label: "Chop etish uskunalari / Маркировочное оборудование", value: "printing-machine" }
+          - { label: "Liniyalar / Производственные линии", value: "production-line" }
+          - { label: "Boshqa uskunalar / Другое оборудование", value: "other-machine" }
+      - { label: "Fon rasmi / Фоновое изображение", name: "image", widget: "image", media_folder: "../../assets/category-images", public_folder: "../../assets/category-images", hint: "Katta va sifatli (kamida 1600px eni) rasm tanlang — bu banner butun ekran enida cho‘ziladi / Выберите большое качественное изображение (минимум 1600px по ширине) — баннер растягивается на всю ширину экрана." }
+
   - name: "hero-slides"
     label: "Bosh sahifa banneri / Баннер на главной"
     label_singular: "Banner"
