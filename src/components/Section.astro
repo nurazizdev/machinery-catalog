@@ -9,17 +9,21 @@ interface Props {
   scheme?: "default" | "alt" | "leaf";
   class?: string;
   id?: string;
+  /** Tighter vertical rhythm for content-dense pages (e.g. About) where the
+   * default homepage-marketing padding reads as too much dead space. */
+  compact?: boolean;
 }
 
-const { scheme = "default", class: className = "", id } = Astro.props;
+const { scheme = "default", class: className = "", id, compact = false } = Astro.props;
 
 const schemeClass = { default: "bg-white", alt: "bg-accent-50", leaf: "bg-leaf-50" }[scheme];
+const paddingClass = compact ? "py-10 sm:py-12 lg:py-14" : "py-20 sm:py-24 lg:py-28";
 ---
 
 <section
   id={id}
   class:list={[
-    "py-20 sm:py-24 lg:py-28",
+    paddingClass,
     schemeClass,
     className,
   ]}

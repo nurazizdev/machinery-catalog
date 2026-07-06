@@ -1,6 +1,6 @@
 ---
 name: "Avtomatik vertical qadoqlash uskunasi (chashkali)"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Avtomatik vertical qadoqlash uskunasi (chashkali) — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
 mainImage: "../../../assets/products/avtomatik-vertical-qadoqlash-uskunasi-chashkali-4.jpg"
 galleryImages:

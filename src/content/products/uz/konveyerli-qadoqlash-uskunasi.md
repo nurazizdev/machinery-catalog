@@ -1,6 +1,6 @@
 ---
 name: "Konveyerli qadoqlash uskunasi"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Konveyerli qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
 mainImage: "../../../assets/products/konveyerli-qadoqlash-uskunasi.jpg"
 galleryImages:

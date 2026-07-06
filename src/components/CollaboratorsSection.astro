@@ -17,13 +17,13 @@ const collaborators = await getCollection("collaborators");
       </h2>
     </div>
 
-    <div class="mt-12 grid grid-cols-2 items-center gap-8 sm:grid-cols-3 lg:grid-cols-5" data-reveal-group>
+    <div class="mt-12 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-4" data-reveal-group>
       {collaborators.map((partner) => (
-        <div class="flex items-center justify-center">
+        <div class="card flex h-28 items-center justify-center p-5">
           <img
             src={partner.data.logo}
             alt={partner.data.name}
-            class="h-10 w-auto grayscale transition-[filter] duration-300 ease-out hover:grayscale-0"
+            class="max-h-full w-auto max-w-full object-contain"
           />
         </div>
       ))}

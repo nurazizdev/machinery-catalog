@@ -1,6 +1,6 @@
 ---
 name: "Ko’ptarozili avtomatik qadoqlash uskunasi"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Ko’ptarozili avtomatik qadoqlash uskunasi — bir nechta tarozi boshchasi yordamida mahsulotni yuqori aniqlik bilan o‘lchab, qadoqlash liniyasiga uzatuvchi ko‘ptarozili dozalash uskunasi."
 mainImage: "../../../assets/products/koptarozili-avtomatik-qadoqlash-uskunasi-2.jpg"
 galleryImages:

@@ -1,6 +1,6 @@
 ---
 name: "Автомат «2 в 1»: экструдер и горизонтальная упаковка"
-category: "packing-machine"
+category: "production-line"
 shortDescription: "Автомат «2 в 1»: экструдер и горизонтальная упаковка — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
 mainImage: "../../../assets/products/ekstruder-va-gorizontal-qadoqlash-uskunasi-2-tasi-1-da.jpg"
 galleryImages:

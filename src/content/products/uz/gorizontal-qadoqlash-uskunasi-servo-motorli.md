@@ -1,6 +1,6 @@
 ---
 name: "Gorizontal qadoqlash uskunasi servo motorli"
-category: "packing-machine"
+category: "horizontal-packing"
 shortDescription: "Gorizontal qadoqlash uskunasi servo motorli — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
 mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-servo-motorli.jpg"
 galleryImages:

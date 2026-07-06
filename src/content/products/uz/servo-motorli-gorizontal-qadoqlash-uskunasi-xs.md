@@ -1,6 +1,6 @@
 ---
 name: "Servo motorli gorizontal qadoqlash uskunasi – XS"
-category: "packing-machine"
+category: "horizontal-packing"
 shortDescription: "Servo motorli gorizontal qadoqlash uskunasi – XS — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
 mainImage: "../../../assets/products/servo-motorli-gorizontal-qadoqlash-uskunasi-xs.jpg"
 galleryImages:

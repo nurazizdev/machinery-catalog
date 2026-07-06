@@ -1,6 +1,6 @@
 ---
 name: "Vibratsiyali avtomatik vertikal qadoqlash uskunasi"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Vibratsiyali avtomatik vertikal qadoqlash uskunasi — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
 mainImage: "../../../assets/products/vibratsiyali-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 galleryImages:

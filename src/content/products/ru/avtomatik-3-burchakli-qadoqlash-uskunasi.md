@@ -1,6 +1,6 @@
 ---
 name: "Автомат для упаковки в треугольные пакеты"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Автомат для упаковки в треугольные пакеты — вертикальный фасовочно-упаковочный автомат для дозирования, наполнения и герметичной запайки сыпучих продуктов (гранулы, порошки, крупы)."
 mainImage: "../../../assets/products/avtomatik-3-burchakli-qadoqlash-uskunasi.png"
 galleryImages:

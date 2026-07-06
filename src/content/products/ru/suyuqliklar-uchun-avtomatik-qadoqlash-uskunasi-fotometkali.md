@@ -1,6 +1,6 @@
 ---
 name: "Автомат для упаковки жидкостей (с фотометкой)"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Автомат для упаковки жидкостей (с фотометкой) — автоматическое оборудование для специализированных задач упаковки."
 mainImage: "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-fotometkali.jpg"
 galleryImages:

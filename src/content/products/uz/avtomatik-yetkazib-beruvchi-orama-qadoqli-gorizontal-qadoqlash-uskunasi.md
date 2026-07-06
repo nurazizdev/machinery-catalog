@@ -1,6 +1,6 @@
 ---
 name: "Avtomatik yetkazib beruvchi o’rama qadoqli gorizontal qadoqlash uskunasi"
-category: "packing-machine"
+category: "horizontal-packing"
 shortDescription: "Avtomatik yetkazib beruvchi o’rama qadoqli gorizontal qadoqlash uskunasi — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
 mainImage: "../../../assets/products/avtomatik-yetkazib-beruvchi-orama-qadoqli-gorizontal-qadoqlash-uskunasi.jpg"
 galleryImages:

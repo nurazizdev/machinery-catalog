@@ -1,6 +1,6 @@
 ---
 name: "Автомат для упаковки жидких продуктов"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Автомат для упаковки жидких продуктов — автоматическое оборудование для специализированных задач упаковки."
 mainImage: "../../../assets/products/suyuq-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

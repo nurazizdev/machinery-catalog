@@ -56,7 +56,17 @@
       "WebFetch(domain:sveltiacms.app)",
       "Bash(git add *)",
       "Bash(git commit -m ' *)",
-      "Bash(git push *)"
+      "Bash(git push *)",
+      "Bash(grep -v \"^\\\\.\\\\/\\\\.git\")",
+      "Bash(xargs grep \"^category:\")",
+      "Bash(python -c ' *)",
+      "Bash(bash \"C:\\\\Users\\\\ungbo\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\E--Github-machinery-catalog\\\\e19e1901-0936-49ab-b48d-e87e95960d5a\\\\scratchpad\\\\remap.sh\")",
+      "Bash(cp \"src/assets/partners/photo_2026-07-06_16-18-50.jpg\" \"public/uploads/collaborators/biorganic.jpg\")",
+      "Bash(cp \"src/assets/partners/photo_2026-07-06_16-18-55.jpg\" \"public/uploads/collaborators/biznes-bomond.jpg\")",
+      "Bash(cp \"src/assets/partners/photo_2026-07-06_16-18-57.jpg\" \"public/uploads/collaborators/historia-de-kubra.jpg\")",
+      "Bash(cp \"src/assets/partners/photo_2026-07-06_16-19-00.jpg\" \"public/uploads/collaborators/ifoda.jpg\")",
+      "Bash(cp \"src/assets/partners/photo_2026-07-06_16-19-02.jpg\" \"public/uploads/collaborators/shchedraya-ferma.jpg\")",
+      "WebFetch(domain:decapcms.org)"
     ]
   }
 }

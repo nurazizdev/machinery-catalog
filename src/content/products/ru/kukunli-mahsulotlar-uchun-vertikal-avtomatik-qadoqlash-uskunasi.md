@@ -1,6 +1,6 @@
 ---
 name: "Вертикальный автомат для упаковки порошковых продуктов"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Вертикальный автомат для упаковки порошковых продуктов — вертикальный фасовочно-упаковочный автомат для дозирования, наполнения и герметичной запайки сыпучих продуктов (гранулы, порошки, крупы)."
 mainImage: "../../../assets/products/kukunli-mahsulotlar-uchun-vertikal-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

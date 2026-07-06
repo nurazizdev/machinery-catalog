@@ -21,15 +21,17 @@ const whyUs = [
   "Оборудование напрямую от производителей",
   "Профессиональная консультация и подход",
   "Индивидуальные решения и оперативный сервис",
+  "8 лет опыта в сфере оборудования",
+  "500+ довольных клиентов",
 ];
 ---
 
 <Layout title="О компании" description="О компании RADIANS — надёжном партнёре по промышленному оборудованию.">
-  <Section scheme="default">
+  <Section scheme="default" compact>
     <div class="container-page max-w-3xl">
       <span class="section-eyebrow" data-reveal>RADIANS</span>
       <h1 class="mt-4 font-heading text-3xl font-extrabold text-ink-900 sm:text-4xl" data-reveal>О компании</h1>
-      <p class="mt-6 text-lg leading-relaxed text-ink-600" data-reveal>
+      <p class="mt-4 text-lg leading-relaxed text-ink-600" data-reveal>
         RADIANS – надёжная компания, поставляющая современное промышленное и производственное оборудование. Мы не
         ограничиваемся только предложением высококачественной продукции — мы предоставляем нашим клиентам полный
         комплекс услуг:
@@ -37,10 +39,10 @@ const whyUs = [
     </div>
   </Section>
 
-  <Section scheme="alt">
+  <Section scheme="alt" compact>
     <div class="container-page max-w-4xl">
       <h2 class="font-heading text-2xl font-bold text-ink-900" data-reveal>Наши услуги</h2>
-      <ul class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2" data-reveal-group>
+      <ul class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2" data-reveal-group>
         {services.map((item) => (
           <li class="card flex gap-4 p-5 text-ink-700">
             <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-leaf-50 text-leaf-600">
@@ -56,10 +58,10 @@ const whyUs = [
     </div>
   </Section>
 
-  <Section scheme="default">
+  <Section scheme="default" compact>
     <div class="container-page max-w-4xl">
       <h2 class="font-heading text-2xl font-bold text-ink-900" data-reveal>Почему именно мы?</h2>
-      <ul class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2" data-reveal-group>
+      <ul class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2" data-reveal-group>
         {whyUs.map((item) => (
           <li class="card flex gap-4 p-5 text-ink-700">
             <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent-50 text-accent-600">
@@ -74,10 +76,10 @@ const whyUs = [
     </div>
   </Section>
 
-  <Section scheme="leaf">
+  <Section scheme="leaf" compact>
     <div class="container-page max-w-4xl">
       <h2 class="font-heading text-2xl font-bold text-ink-900" data-reveal>Контактная информация</h2>
-      <ul class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-3" data-reveal-group>
+      <ul class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3" data-reveal-group>
         <li class="card flex flex-col gap-3 p-5">
           <span class="flex h-11 w-11 items-center justify-center rounded-full bg-accent-50 text-accent-600">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">

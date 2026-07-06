@@ -1,6 +1,6 @@
 ---
 name: "Горизонтальный упаковочный автомат с сервоприводом"
-category: "packing-machine"
+category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат с сервоприводом — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
 mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-servo-motorli.jpg"
 galleryImages:

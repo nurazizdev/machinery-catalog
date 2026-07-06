@@ -1,6 +1,6 @@
 ---
 name: "Suyuqliklar uchun avtomatik qadoqlash uskunasi (fotometkali)"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Suyuqliklar uchun avtomatik qadoqlash uskunasi (fotometkali) — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
 mainImage: "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-fotometkali.jpg"
 galleryImages:

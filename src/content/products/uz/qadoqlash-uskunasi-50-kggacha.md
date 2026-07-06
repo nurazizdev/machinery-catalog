@@ -1,6 +1,6 @@
 ---
 name: "Qadoqlash uskunasi 50 kggacha"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Qadoqlash uskunasi 50 kggacha — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
 mainImage: "../../../assets/products/qadoqlash-uskunasi-50-kggacha.png"
 galleryImages:

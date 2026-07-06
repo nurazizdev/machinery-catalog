@@ -1,6 +1,6 @@
 ---
 name: "Многорядный автомат для упаковки в стик-пакеты"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Многорядный автомат для упаковки в стик-пакеты — автомат для фасовки жидких, порошковых или пастообразных продуктов в узкие стик-пакеты."
 mainImage: "../../../assets/products/multiliniyali-stickpack-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

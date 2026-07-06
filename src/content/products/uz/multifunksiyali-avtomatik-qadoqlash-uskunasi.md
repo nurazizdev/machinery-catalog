@@ -1,6 +1,6 @@
 ---
 name: "Multifunksiyali avtomatik qadoqlash uskunasi"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Multifunksiyali avtomatik qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
 mainImage: "../../../assets/products/multifunksiyali-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

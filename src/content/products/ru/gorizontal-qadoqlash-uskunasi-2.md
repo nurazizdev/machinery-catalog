@@ -1,6 +1,6 @@
 ---
 name: "Горизонтальный упаковочный автомат"
-category: "packing-machine"
+category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
 mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-2.jpg"
 galleryImages:

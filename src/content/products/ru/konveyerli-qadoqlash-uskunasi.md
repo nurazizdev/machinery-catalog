@@ -1,6 +1,6 @@
 ---
 name: "Упаковочный автомат с конвейерной подачей"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Упаковочный автомат с конвейерной подачей — автоматическое оборудование для специализированных задач упаковки."
 mainImage: "../../../assets/products/konveyerli-qadoqlash-uskunasi.jpg"
 galleryImages:

@@ -1,6 +1,6 @@
 ---
 name: "Упаковочный автомат с многоголовочным весовым дозатором"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Упаковочный автомат с многоголовочным весовым дозатором — многоголовочный весовой дозатор, точно взвешивающий продукт и подающий его на упаковочную линию."
 mainImage: "../../../assets/products/koptarozili-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

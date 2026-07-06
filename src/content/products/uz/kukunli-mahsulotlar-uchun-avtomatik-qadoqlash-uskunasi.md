@@ -1,6 +1,6 @@
 ---
 name: "Kukunli mahsulotlar uchun avtomatik qadoqlash uskunasi"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Kukunli mahsulotlar uchun avtomatik qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
 mainImage: "../../../assets/products/kukunli-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

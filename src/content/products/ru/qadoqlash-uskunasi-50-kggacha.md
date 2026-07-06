@@ -1,6 +1,6 @@
 ---
 name: "Упаковочный автомат для мешков до 50 кг"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Упаковочный автомат для мешков до 50 кг — автоматическое оборудование для специализированных задач упаковки."
 mainImage: "../../../assets/products/qadoqlash-uskunasi-50-kggacha.png"
 galleryImages:

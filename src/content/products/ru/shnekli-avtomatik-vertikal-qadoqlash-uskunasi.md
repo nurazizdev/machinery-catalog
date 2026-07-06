@@ -1,6 +1,6 @@
 ---
 name: "Вертикальный упаковочный автомат со шнековым дозатором"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Вертикальный упаковочный автомат со шнековым дозатором — вертикальный фасовочно-упаковочный автомат для дозирования, наполнения и герметичной запайки сыпучих продуктов (гранулы, порошки, крупы)."
 mainImage: "../../../assets/products/shnekli-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 galleryImages:

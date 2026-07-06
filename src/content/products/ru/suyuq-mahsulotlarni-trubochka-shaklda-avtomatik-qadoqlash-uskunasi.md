@@ -1,6 +1,6 @@
 ---
 name: "Автомат для упаковки жидких продуктов в трубчатые пакеты"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Автомат для упаковки жидких продуктов в трубчатые пакеты — автомат для фасовки жидких, порошковых или пастообразных продуктов в узкие стик-пакеты."
 mainImage: "../../../assets/products/suyuq-mahsulotlarni-trubochka-shaklda-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

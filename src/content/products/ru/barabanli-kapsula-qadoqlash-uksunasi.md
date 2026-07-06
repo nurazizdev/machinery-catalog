@@ -1,6 +1,6 @@
 ---
 name: "Барабанный автомат для упаковки в капсулы"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Барабанный автомат для упаковки в капсулы — автомат для герметичной упаковки разовых доз (кофе, специи, химические составы) в капсулы или корзиночки."
 mainImage: "../../../assets/products/barabanli-kapsula-qadoqlash-uksunasi.jpg"
 galleryImages:

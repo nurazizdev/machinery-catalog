@@ -1,6 +1,6 @@
 ---
 name: "Горизонтальный упаковочный автомат — R"
-category: "packing-machine"
+category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат — R — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
 mainImage: "../../../assets/products/gorizontal-qadqolash-uskunasi-r.jpg"
 galleryImages:

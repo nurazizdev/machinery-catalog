@@ -1,6 +1,6 @@
 ---
 name: "Multiqatorli suyuqliklar (pasta) uchun avtomatik qadoqlash uskunasi"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Multiqatorli suyuqliklar (pasta) uchun avtomatik qadoqlash uskunasi — suyuq, kukun yoki pastasimon mahsulotlarni tor stik-paketlarga avtomatik qadoqlash uskunasi."
 mainImage: "../../../assets/products/multiqatorli-suyuqliklar-pasta-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

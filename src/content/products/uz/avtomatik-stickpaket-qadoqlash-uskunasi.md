@@ -1,6 +1,6 @@
 ---
 name: "Avtomatik stickpaket qadoqlash uskunasi"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Avtomatik stickpaket qadoqlash uskunasi — suyuq, kukun yoki pastasimon mahsulotlarni tor stik-paketlarga avtomatik qadoqlash uskunasi."
 mainImage: "../../../assets/products/avtomatik-stickpaket-qadoqlash-uskunasi.jpg"
 galleryImages:

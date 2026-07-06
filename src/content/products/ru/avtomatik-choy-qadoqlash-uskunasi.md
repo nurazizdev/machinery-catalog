@@ -1,6 +1,6 @@
 ---
 name: "Автомат для упаковки чая"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Автомат для упаковки чая — специализированный автомат для фасовки чая и других настойных продуктов в фильтр-пакеты."
 mainImage: "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi.png"
 galleryImages:

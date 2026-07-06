@@ -1,6 +1,6 @@
 ---
 name: "Shnekli vertikal avtomatik qadoqlash uskunasi"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Shnekli vertikal avtomatik qadoqlash uskunasi — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
 mainImage: "../../../assets/products/shnekli-vertikal-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

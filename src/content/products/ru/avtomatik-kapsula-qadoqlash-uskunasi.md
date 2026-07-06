@@ -1,6 +1,6 @@
 ---
 name: "Автомат для упаковки в капсулы"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Автомат для упаковки в капсулы — автомат для герметичной упаковки разовых доз (кофе, специи, химические составы) в капсулы или корзиночки."
 mainImage: "../../../assets/products/avtomatik-kapsula-qadoqlash-uskunasi.jpg"
 galleryImages:

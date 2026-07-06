@@ -1,6 +1,6 @@
 ---
 name: "ZIP paketlarga avtomatik qadoqlash uskunasi"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "ZIP paketlarga avtomatik qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
 mainImage: "../../../assets/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

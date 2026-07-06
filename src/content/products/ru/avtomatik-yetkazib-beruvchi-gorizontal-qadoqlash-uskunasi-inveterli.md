@@ -1,6 +1,6 @@
 ---
 name: "Горизонтальный упаковочный автомат с автоподачей (инверторный)"
-category: "packing-machine"
+category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат с автоподачей (инверторный) — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
 mainImage: "../../../assets/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-inveterli.jpg"
 galleryImages:

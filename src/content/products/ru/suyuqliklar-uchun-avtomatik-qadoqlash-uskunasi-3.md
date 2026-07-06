@@ -1,6 +1,6 @@
 ---
 name: "Автомат для упаковки жидкостей"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Автомат для упаковки жидкостей — автоматическое оборудование для специализированных задач упаковки."
 mainImage: "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-3.png"
 galleryImages:

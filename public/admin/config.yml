@@ -25,14 +25,16 @@ collections:
     view_groups:
       - field: category
     view_filters:
-      - { label: "Ishlab chiqarish liniyasi", field: category, pattern: "production-line" }
-      - { label: "Qadoqlash mashinasi", field: category, pattern: "packing-machine" }
-      - { label: "To‘ldirish mashinasi", field: category, pattern: "filling-machine" }
-      - { label: "Qopqoqlash mashinasi", field: category, pattern: "capping-machine" }
-      - { label: "Etiketkalash mashinasi", field: category, pattern: "labeling-machine" }
-      - { label: "Muhrlash mashinasi", field: category, pattern: "sealing-machine" }
-      - { label: "Bosma mashinasi", field: category, pattern: "printing-machine" }
-      - { label: "Oziq-ovqat sanoati", field: category, pattern: "food-industry" }
+      - { label: "Vertikal qadoqlash uskunalari", field: category, pattern: "vertical-packing" }
+      - { label: "Gorizontal qadoqlash uskunalari", field: category, pattern: "horizontal-packing" }
+      - { label: "Dozatorlar", field: category, pattern: "filling-machine" }
+      - { label: "Qopqoq yopish uskunalari", field: category, pattern: "capping-machine" }
+      - { label: "Etiketka uskunalari", field: category, pattern: "labeling-machine" }
+      - { label: "Vakuum qadoqlash uskunalari", field: category, pattern: "vacuum-packing" }
+      - { label: "Termoqadoqlash uskunalari", field: category, pattern: "thermo-packing" }
+      - { label: "Chop etish uskunalari", field: category, pattern: "printing-machine" }
+      - { label: "Liniyalar", field: category, pattern: "production-line" }
+      - { label: "Boshqa uskunalar", field: category, pattern: "other-machine" }
       - { label: "Tavsiya etilgan", field: featured, pattern: true }
     media_folder: "../../../assets/products"
     public_folder: "../../../assets/products"
@@ -43,14 +45,16 @@ collections:
         widget: "select"
         hint: "Bu tanlov mahsulotning qaysi menyu bo‘limida chiqishini belgilaydi — saqlab, nashr etganingizdan so‘ng sayt (bir necha daqiqada) avtomatik yangilanadi."
         options:
-          - { label: "Ishlab chiqarish liniyasi", value: "production-line" }
-          - { label: "Qadoqlash mashinasi", value: "packing-machine" }
-          - { label: "To‘ldirish mashinasi", value: "filling-machine" }
-          - { label: "Qopqoqlash mashinasi", value: "capping-machine" }
-          - { label: "Etiketkalash mashinasi", value: "labeling-machine" }
-          - { label: "Muhrlash mashinasi", value: "sealing-machine" }
-          - { label: "Bosma mashinasi", value: "printing-machine" }
-          - { label: "Oziq-ovqat sanoati", value: "food-industry" }
+          - { label: "Vertikal qadoqlash uskunalari", value: "vertical-packing" }
+          - { label: "Gorizontal qadoqlash uskunalari", value: "horizontal-packing" }
+          - { label: "Dozatorlar", value: "filling-machine" }
+          - { label: "Qopqoq yopish uskunalari", value: "capping-machine" }
+          - { label: "Etiketka uskunalari", value: "labeling-machine" }
+          - { label: "Vakuum qadoqlash uskunalari", value: "vacuum-packing" }
+          - { label: "Termoqadoqlash uskunalari", value: "thermo-packing" }
+          - { label: "Chop etish uskunalari", value: "printing-machine" }
+          - { label: "Liniyalar", value: "production-line" }
+          - { label: "Boshqa uskunalar", value: "other-machine" }
       - { label: "Tavsiya etilgan (bosh sahifada)", name: "featured", widget: "boolean", default: false }
       - { label: "Qisqa tavsif", name: "shortDescription", widget: "text", hint: "1 gapli qisqa tavsif — mahsulot kartochkasida ko‘rinadi." }
       - { label: "Asosiy rasm", name: "mainImage", widget: "image", hint: "Mahsulot ro‘yxati va kartochkalarida ko‘rinadigan asosiy foto. Mavjud mahsulotda ham shu maydonga yangi rasm yuklab, eskisini almashtirishingiz mumkin. Diqqat: bu rasm RU versiyasi bilan bir xil fayl — almashtirsangiz, xuddi shu rasmni «Оборудование (RU)» bo‘limidagi shu mahsulotda ham yangilang, aks holda ikki til boshqa-boshqa foto ko‘rsatadi." }
@@ -92,14 +96,16 @@ collections:
     view_groups:
       - field: category
     view_filters:
-      - { label: "Производственная линия", field: category, pattern: "production-line" }
-      - { label: "Упаковочное оборудование", field: category, pattern: "packing-machine" }
-      - { label: "Розливное оборудование", field: category, pattern: "filling-machine" }
+      - { label: "Вертикальная упаковка", field: category, pattern: "vertical-packing" }
+      - { label: "Горизонтальная упаковка", field: category, pattern: "horizontal-packing" }
+      - { label: "Дозаторы", field: category, pattern: "filling-machine" }
       - { label: "Укупорочное оборудование", field: category, pattern: "capping-machine" }
       - { label: "Этикетировочное оборудование", field: category, pattern: "labeling-machine" }
-      - { label: "Оборудование для запечатывания", field: category, pattern: "sealing-machine" }
+      - { label: "Вакуумная упаковка", field: category, pattern: "vacuum-packing" }
+      - { label: "Термоупаковка", field: category, pattern: "thermo-packing" }
       - { label: "Маркировочное оборудование", field: category, pattern: "printing-machine" }
-      - { label: "Пищевая промышленность", field: category, pattern: "food-industry" }
+      - { label: "Производственные линии", field: category, pattern: "production-line" }
+      - { label: "Другое оборудование", field: category, pattern: "other-machine" }
       - { label: "Рекомендуемое", field: featured, pattern: true }
     media_folder: "../../../assets/products"
     public_folder: "../../../assets/products"
@@ -110,14 +116,16 @@ collections:
         widget: "select"
         hint: "Этот выбор определяет, в каком разделе меню появится товар — сайт обновится автоматически через пару минут после публикации."
         options:
-          - { label: "Производственная линия", value: "production-line" }
-          - { label: "Упаковочное оборудование", value: "packing-machine" }
-          - { label: "Розливное оборудование", value: "filling-machine" }
+          - { label: "Вертикальная упаковка", value: "vertical-packing" }
+          - { label: "Горизонтальная упаковка", value: "horizontal-packing" }
+          - { label: "Дозаторы", value: "filling-machine" }
           - { label: "Укупорочное оборудование", value: "capping-machine" }
           - { label: "Этикетировочное оборудование", value: "labeling-machine" }
-          - { label: "Оборудование для запечатывания", value: "sealing-machine" }
+          - { label: "Вакуумная упаковка", value: "vacuum-packing" }
+          - { label: "Термоупаковка", value: "thermo-packing" }
           - { label: "Маркировочное оборудование", value: "printing-machine" }
-          - { label: "Пищевая промышленность", value: "food-industry" }
+          - { label: "Производственные линии", value: "production-line" }
+          - { label: "Другое оборудование", value: "other-machine" }
       - { label: "Рекомендуемое (на главной)", name: "featured", widget: "boolean", default: false }
       - { label: "Краткое описание", name: "shortDescription", widget: "text", hint: "Краткое описание в одно предложение — видно в карточке товара." }
       - { label: "Главное фото", name: "mainImage", widget: "image", hint: "Основное фото, видно в списках и карточках. Чтобы заменить фото у существующего товара, загрузите новое изображение в это же поле. Внимание: это тот же файл, что и в UZ версии — если меняете фото, обновите его и в разделе «Uskunalar (UZ)» для этого же товара, иначе на двух языках будут разные фото." }

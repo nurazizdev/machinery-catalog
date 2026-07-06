@@ -1,6 +1,6 @@
 ---
 name: "Avtomatik choy qadoqlash uskunasi (qog’oz yorlig’i bilan birga)"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Avtomatik choy qadoqlash uskunasi (qog’oz yorlig’i bilan birga) — choy va boshqa infuzion mahsulotlarni filtr-qog‘ozga avtomatik qadoqlaydigan maxsus uskuna."
 mainImage: "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
 galleryImages:

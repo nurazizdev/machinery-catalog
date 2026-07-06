@@ -1,6 +1,6 @@
 ---
 name: "4 ta tarozili avtomatik qadoqlash uksunasi"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "4 ta tarozili avtomatik qadoqlash uksunasi — bir nechta tarozi boshchasi yordamida mahsulotni yuqori aniqlik bilan o‘lchab, qadoqlash liniyasiga uzatuvchi ko‘ptarozili dozalash uskunasi."
 mainImage: "../../../assets/products/4-ta-tarozili-avtomatik-qadoqlash-uksunasi.jpg"
 galleryImages:

@@ -1,6 +1,6 @@
 ---
 name: "Горизонтальный упаковочный автомат, модель 450"
-category: "packing-machine"
+category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат, модель 450 — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
 mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-450-model.png"
 galleryImages:

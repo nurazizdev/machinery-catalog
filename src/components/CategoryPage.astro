@@ -24,8 +24,8 @@ const bannerImage = products[0]?.data.mainImage;
 
 {category && (
   <>
-    <div class="relative h-72 sm:h-96">
-      <FloatingOverlay hAlign="center" vAlign="center">
+    <div class:list={["relative h-72 sm:h-96", !bannerImage && "bg-gradient-to-br from-accent-700 to-accent-900"]}>
+      <FloatingOverlay hAlign="center" vAlign="center" scrim={bannerImage ? "full" : "none"}>
         {bannerImage && (
           <Image slot="media" src={bannerImage} alt="" class="absolute inset-0 h-full w-full object-cover" widths={[640, 1024, 1600]} sizes="100vw" loading="eager" />
         )}

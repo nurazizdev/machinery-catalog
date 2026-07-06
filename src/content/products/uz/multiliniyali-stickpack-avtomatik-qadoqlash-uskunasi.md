@@ -1,6 +1,6 @@
 ---
 name: "Multiliniyali (stickpack ) avtomatik qadoqlash uskunasi"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Multiliniyali (stickpack ) avtomatik qadoqlash uskunasi — suyuq, kukun yoki pastasimon mahsulotlarni tor stik-paketlarga avtomatik qadoqlash uskunasi."
 mainImage: "../../../assets/products/multiliniyali-stickpack-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

@@ -1,6 +1,6 @@
 ---
 name: "Автомат для упаковки в стик-пакеты"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Автомат для упаковки в стик-пакеты — автомат для фасовки жидких, порошковых или пастообразных продуктов в узкие стик-пакеты."
 mainImage: "../../../assets/products/avtomatik-stickpaket-qadoqlash-uskunasi.jpg"
 galleryImages:

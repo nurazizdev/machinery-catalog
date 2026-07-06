@@ -1,6 +1,6 @@
 ---
 name: "Avtomatik kapsula qadoqlash uskunasi"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Avtomatik kapsula qadoqlash uskunasi — bir martalik dozalar (kofe, ziravor, kimyoviy moddalar)ni germetik kapsula yoki savatchalarga qadoqlaydigan avtomatik uskuna."
 mainImage: "../../../assets/products/avtomatik-kapsula-qadoqlash-uskunasi.jpg"
 galleryImages:

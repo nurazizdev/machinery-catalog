@@ -1,6 +1,6 @@
 ---
 name: "Kukunli mahsulotlar uchun vertikal avtomatik qadoqlash uskunasi"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Kukunli mahsulotlar uchun vertikal avtomatik qadoqlash uskunasi — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
 mainImage: "../../../assets/products/kukunli-mahsulotlar-uchun-vertikal-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

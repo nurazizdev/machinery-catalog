@@ -1,6 +1,6 @@
 ---
 name: "Avtomatik choy qadoqlash uskunasi"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Avtomatik choy qadoqlash uskunasi — choy va boshqa infuzion mahsulotlarni filtr-qog‘ozga avtomatik qadoqlaydigan maxsus uskuna."
 mainImage: "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi.png"
 galleryImages:

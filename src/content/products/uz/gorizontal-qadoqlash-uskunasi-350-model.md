@@ -1,6 +1,6 @@
 ---
 name: "Gorizontal qadoqlash uskunasi 350 model"
-category: "packing-machine"
+category: "horizontal-packing"
 shortDescription: "Gorizontal qadoqlash uskunasi 350 model — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
 mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-350-model.png"
 galleryImages:

@@ -1,6 +1,6 @@
 ---
 name: "Вертикальный упаковочный автомат с вибрационной подачей"
-category: "packing-machine"
+category: "vertical-packing"
 shortDescription: "Вертикальный упаковочный автомат с вибрационной подачей — вертикальный фасовочно-упаковочный автомат для дозирования, наполнения и герметичной запайки сыпучих продуктов (гранулы, порошки, крупы)."
 mainImage: "../../../assets/products/vibratsiyali-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 galleryImages:

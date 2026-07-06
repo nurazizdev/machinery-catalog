@@ -1,6 +1,6 @@
 ---
 name: "Горизонтальный автомат для упаковки и термоусадки"
-category: "packing-machine"
+category: "thermo-packing"
 shortDescription: "Горизонтальный автомат для упаковки и термоусадки — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
 mainImage: "../../../assets/products/gorizontal-va-termoqadoqlash-uskunasi.jpg"
 galleryImages:

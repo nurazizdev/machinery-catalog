@@ -1,6 +1,6 @@
 ---
 name: "Горизонтальный упаковочный автомат с сервоприводом — XS"
-category: "packing-machine"
+category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат с сервоприводом — XS — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
 mainImage: "../../../assets/products/servo-motorli-gorizontal-qadoqlash-uskunasi-xs.jpg"
 galleryImages:

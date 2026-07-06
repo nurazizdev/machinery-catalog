@@ -1,6 +1,6 @@
 ---
 name: "Многофункциональный упаковочный автомат"
-category: "packing-machine"
+category: "other-machine"
 shortDescription: "Многофункциональный упаковочный автомат — автоматическое оборудование для специализированных задач упаковки."
 mainImage: "../../../assets/products/multifunksiyali-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:

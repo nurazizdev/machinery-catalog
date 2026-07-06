@@ -1,6 +1,6 @@
 ---
 name: "Gorizontal va termoqadoqlash uskunasi"
-category: "packing-machine"
+category: "thermo-packing"
 shortDescription: "Gorizontal va termoqadoqlash uskunasi — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
 mainImage: "../../../assets/products/gorizontal-va-termoqadoqlash-uskunasi.jpg"
 galleryImages:
