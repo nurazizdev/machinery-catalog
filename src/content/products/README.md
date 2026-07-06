@@ -7,10 +7,11 @@ add files. You never need to touch any `.astro` component.
 
 ## 1. Pick a category slug
 
-Use one of the 8 existing categories (see `src/data/categories.ts`):
+Use one of the 10 existing categories (see `src/data/categories.ts`):
 
-`production-line`, `packing-machine`, `filling-machine`, `capping-machine`,
-`labeling-machine`, `sealing-machine`, `printing-machine`, `food-industry`
+`vertical-packing`, `horizontal-packing`, `filling-machine`, `capping-machine`,
+`labeling-machine`, `vacuum-packing`, `thermo-packing`, `printing-machine`,
+`production-line`, `other-machine`
 
 ## 2. Add your images
 
@@ -35,7 +36,7 @@ fields are:
 ```yaml
 ---
 name: "Product name shown on the page"
-category: "filling-machine" # must match one of the 8 category slugs above
+category: "filling-machine" # must match one of the 10 category slugs above
 shortDescription: "One sentence shown on cards and previews."
 mainImage: "../../../assets/products/your-image.jpg"
 galleryImages:
@@ -49,7 +50,7 @@ specs:
     value: "10 - 1000 ml"
   # add/remove spec rows freely — there's no fixed list of required specs
 datasheetPdf: "/datasheets/rds-xy100.pdf" # optional, put the PDF in /public/datasheets/
-industries: ["food-beverage"] # optional, slugs from src/data/industries.ts
+industries: ["food-beverage"] # optional, slugs from src/content/industries/
 featured: true # true = shows in the homepage "Popular products" row
 ---
 

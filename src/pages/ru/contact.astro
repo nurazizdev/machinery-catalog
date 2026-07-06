@@ -2,12 +2,12 @@
 import Layout from "../../layouts/Layout.astro";
 import Section from "../../components/Section.astro";
 import { ADDRESS, MAPS_SHORT_URL, MAPS_EMBED_SRC } from "../../data/location";
+import settings from "../../data/site-settings.json";
 
-const PHONES = [
-  { display: "+998 93 590 11 22", href: "tel:+998935901122" },
-  { display: "+998 93 389 11 22", href: "tel:+998933891122" },
-];
-const TELEGRAM_URL = "https://t.me/radians_uz";
+const PHONES = settings.phones;
+const EMAIL = settings.email;
+const TELEGRAM_URL = settings.social.telegram;
+const TELEGRAM_HANDLE = "@" + TELEGRAM_URL.replace(/^https?:\/\/t\.me\//, "");
 ---
 
 <Layout title="Контакты" description="Свяжитесь с RADIANS — телефон, email, Telegram и адрес.">
@@ -26,11 +26,11 @@ const TELEGRAM_URL = "https://t.me/radians_uz";
             </li>
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-ink-400">Email</p>
-              <a href="mailto:radiansuz@mail.ru" class="mt-1 block font-semibold hover:text-accent-600">radiansuz@mail.ru</a>
+              <a href={`mailto:${EMAIL}`} class="mt-1 block font-semibold hover:text-accent-600">{EMAIL}</a>
             </li>
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-ink-400">Telegram</p>
-              <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" class="mt-1 block font-semibold hover:text-accent-600">@radians_uz</a>
+              <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" class="mt-1 block font-semibold hover:text-accent-600">{TELEGRAM_HANDLE}</a>
             </li>
             <li>
               <p class="text-xs font-semibold uppercase tracking-wide text-ink-400">Адрес</p>

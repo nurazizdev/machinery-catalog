@@ -46,14 +46,6 @@ export const ui = {
 
     "trust.eyebrow": "Afzalliklar",
     "trust.heading": "Nega aynan RADIANS?",
-    "trust.engineering.title": "Muhandislik va moslashtirish",
-    "trust.engineering.desc": "Har bir liniya mahsulot va qadoqlash talablaringizga mos ravishda ishlab chiqiladi va sozlanadi.",
-    "trust.scalability.title": "Kichikdan yiriklashgacha",
-    "trust.scalability.desc": "Kichik seriyali buyurtmalardan yirik ishlab chiqarish hajmigacha moslasha oladigan yechimlar.",
-    "trust.certified.title": "Sifat va sertifikatlar",
-    "trust.certified.desc": "Barcha uskunalar xalqaro sifat standartlariga javob beradi.",
-    "trust.support.title": "Qo‘llab-quvvatlash va tezkorlik",
-    "trust.support.desc": "O‘rnatish, ehtiyot qismlar va texnik xizmat ko‘rsatish bo‘yicha tezkor yordam.",
 
     "applications.eyebrow": "Sohalar",
     "applications.heading": "Tarmoq bo‘yicha yechimlar",
@@ -131,14 +123,6 @@ export const ui = {
 
     "trust.eyebrow": "Преимущества",
     "trust.heading": "Почему выбирают RADIANS",
-    "trust.engineering.title": "Инжиниринг и адаптация",
-    "trust.engineering.desc": "Каждая линия проектируется и настраивается под вашу продукцию и требования упаковки.",
-    "trust.scalability.title": "От малых до крупных объёмов",
-    "trust.scalability.desc": "Решения, масштабируемые от небольших партий до крупносерийного производства.",
-    "trust.certified.title": "Качество и сертификация",
-    "trust.certified.desc": "Всё оборудование соответствует международным стандартам качества.",
-    "trust.support.title": "Поддержка и оперативность",
-    "trust.support.desc": "Быстрая помощь с монтажом, поставкой запчастей и техническим обслуживанием.",
 
     "applications.eyebrow": "Отрасли",
     "applications.heading": "Отраслевые решения",

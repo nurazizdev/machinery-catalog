@@ -1,10 +1,12 @@
 ---
-import { industries } from "../data/industries";
+import { getCollection } from "astro:content";
 import { getLangFromUrl, useTranslations, useTranslatedPath } from "../i18n/utils";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
+
+const industries = (await getCollection("industries")).map((entry) => entry.data);
 ---
 
 <section class="bg-ink-900 py-20 text-white sm:py-24">

@@ -1,32 +1,21 @@
 ---
 import Section from "./Section.astro";
 import { getLangFromUrl, useTranslations } from "../i18n/utils";
+import homepageContent from "../data/homepage-content.json";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-const items = [
-  {
-    titleKey: "trust.engineering.title",
-    descKey: "trust.engineering.desc",
-    icon: "M12 20h9 M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z",
-  },
-  {
-    titleKey: "trust.scalability.title",
-    descKey: "trust.scalability.desc",
-    icon: "M3 21V9l6-3 6 3 6-3v12l-6 3-6-3-6 3Z M9 6v12 M15 9v12",
-  },
-  {
-    titleKey: "trust.certified.title",
-    descKey: "trust.certified.desc",
-    icon: "M12 2 3 6v6c0 5 4 8.5 9 10 5-1.5 9-5 9-10V6l-9-4Z M9 12l2 2 4-4",
-  },
-  {
-    titleKey: "trust.support.title",
-    descKey: "trust.support.desc",
-    icon: "M4 13v-1a8 8 0 1 1 16 0v1 M4 13a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h1v-6H4Z M20 13a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-1v-6h1Z",
-  },
-] as const;
+// Icons are fixed to each position — only the title/description text
+// (homepage-content.json, CMS-editable) changes over time.
+const icons = [
+  "M12 20h9 M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z",
+  "M3 21V9l6-3 6 3 6-3v12l-6 3-6-3-6 3Z M9 6v12 M15 9v12",
+  "M12 2 3 6v6c0 5 4 8.5 9 10 5-1.5 9-5 9-10V6l-9-4Z M9 12l2 2 4-4",
+  "M4 13v-1a8 8 0 1 1 16 0v1 M4 13a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h1v-6H4Z M20 13a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-1v-6h1Z",
+];
+
+const items = homepageContent.trust.map((item, i) => ({ ...item, icon: icons[i % icons.length] }));
 ---
 
 <Section scheme="alt">
@@ -46,8 +35,8 @@ const items = [
               <path d={item.icon} stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
             </svg>
           </div>
-          <h3 class="mt-4 font-heading text-base font-bold text-ink-900">{t(item.titleKey)}</h3>
-          <p class="mt-2 text-sm text-ink-500">{t(item.descKey)}</p>
+          <h3 class="mt-4 font-heading text-base font-bold text-ink-900">{item.title[lang]}</h3>
+          <p class="mt-2 text-sm text-ink-500">{item.description[lang]}</p>
         </div>
       ))}
     </div>

@@ -2,28 +2,14 @@
 import Layout from "../../layouts/Layout.astro";
 import Section from "../../components/Section.astro";
 import { ADDRESS, MAPS_SHORT_URL } from "../../data/location";
+import settings from "../../data/site-settings.json";
+import aboutContent from "../../data/about-content.json";
 
-const PHONES = [
-  { display: "+998 93 590 11 22", href: "tel:+998935901122" },
-  { display: "+998 93 389 11 22", href: "tel:+998933891122" },
-];
-const EMAIL = "radiansuz@mail.ru";
+const PHONES = settings.phones;
+const EMAIL = settings.email;
 
-const services = [
-  "Доставка оборудования – быстрая и безопасная доставка по всему Узбекистану.",
-  "Сервис и техническое обслуживание – установка, настройка и регулярный технический осмотр.",
-  "Обучение – практические тренинги для клиентов и операторов по правильной эксплуатации оборудования.",
-  "Гарантия и поддержка – официальная гарантия и техническая поддержка на всю продукцию.",
-];
-
-const whyUs = [
-  "Надёжное партнёрство и прозрачная ценовая политика",
-  "Оборудование напрямую от производителей",
-  "Профессиональная консультация и подход",
-  "Индивидуальные решения и оперативный сервис",
-  "8 лет опыта в сфере оборудования",
-  "500+ довольных клиентов",
-];
+const services = aboutContent.services.map((item) => item.ru);
+const whyUs = aboutContent.whyUs.map((item) => item.ru);
 ---
 
 <Layout title="О компании" description="О компании RADIANS — надёжном партнёре по промышленному оборудованию.">

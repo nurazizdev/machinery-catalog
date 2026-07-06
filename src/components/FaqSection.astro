@@ -1,47 +1,14 @@
 ---
+import { getCollection } from "astro:content";
 import Section from "./Section.astro";
 import { getLangFromUrl, useTranslations } from "../i18n/utils";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 
-const faqs = [
-  {
-    question: { uz: "Buyurtma qanday amalga oshiriladi?", ru: "Как оформляется заказ?" },
-    answer: {
-      uz: "Kerakli mahsulot sahifasida \"Narx so‘rash\" tugmasini bosing yoki biz bilan telefon/Telegram orqali bog‘laning — talablaringizni aniqlashtirib, taklif tayyorlaymiz.",
-      ru: "Нажмите «Запросить цену» на странице нужного товара или свяжитесь с нами по телефону/Telegram — мы уточним требования и подготовим предложение.",
-    },
-  },
-  {
-    question: { uz: "Yetkazib berish muddati qancha?", ru: "Какие сроки изготовления и поставки?" },
-    answer: {
-      uz: "Muddat mashina turi va buyurtma hajmiga qarab farq qiladi. Aniq muddat narx so‘rovi bilan birga taqdim etiladi.",
-      ru: "Срок зависит от типа оборудования и объёма заказа. Точный срок сообщается вместе с коммерческим предложением.",
-    },
-  },
-  {
-    question: { uz: "Kafolat qanday ta’minlanadi?", ru: "Как обеспечивается гарантия?" },
-    answer: {
-      uz: "Barcha uskunalarga standart ishlab chiqaruvchi kafolati beriladi, muddati mashina turiga qarab belgilanadi.",
-      ru: "На всё оборудование предоставляется стандартная гарантия производителя, срок зависит от типа машины.",
-    },
-  },
-  {
-    question: { uz: "Xalqaro yetkazib berish mumkinmi?", ru: "Возможна ли доставка за рубеж?" },
-    answer: {
-      uz: "Ha, eksportga tayyor qadoqlash va logistika hamkorlari orqali dunyoning istalgan nuqtasiga yetkazib beramiz.",
-      ru: "Да, доставляем в любую точку мира с экспортной упаковкой через наших логистических партнёров.",
-    },
-  },
-  {
-    question: { uz: "Mashinani ehtiyojimga moslashtirish mumkinmi?", ru: "Можно ли адаптировать машину под мои задачи?" },
-    answer: {
-      uz: "Ha, ko‘pgina modellar sig‘im, idish o‘lchami va boshqaruv talablaringizga moslashtiriladi. Batafsil ma’lumot uchun biz bilan bog‘laning.",
-      ru: "Да, многие модели адаптируются под ваш объём, размер тары и требования к управлению. Свяжитесь с нами для подробностей.",
-    },
-  },
-] as const;
+const faqs = (await getCollection("faqs"))
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((entry) => entry.data);
 ---
 
 <Section scheme="alt">

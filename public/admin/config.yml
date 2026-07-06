@@ -11,82 +11,105 @@ site_url: https://radians-catalog.example.com
 media_folder: "public/uploads"
 public_folder: "/uploads"
 
-collections:
-  - name: "products_uz"
-    label: "Uskunalar (UZ)"
-    label_singular: "Uskuna"
-    folder: "src/content/products/uz"
-    create: true
-    delete: true
-    slug: "{{slug}}"
-    identifier_field: name
-    summary: "{{name}} — {{category}}"
-    sortable_fields: [name, category, featured]
-    view_groups:
-      - field: category
-    view_filters:
-      - { label: "Vertikal qadoqlash uskunalari", field: category, pattern: "vertical-packing" }
-      - { label: "Gorizontal qadoqlash uskunalari", field: category, pattern: "horizontal-packing" }
-      - { label: "Dozatorlar", field: category, pattern: "filling-machine" }
-      - { label: "Qopqoq yopish uskunalari", field: category, pattern: "capping-machine" }
-      - { label: "Etiketka uskunalari", field: category, pattern: "labeling-machine" }
-      - { label: "Vakuum qadoqlash uskunalari", field: category, pattern: "vacuum-packing" }
-      - { label: "Termoqadoqlash uskunalari", field: category, pattern: "thermo-packing" }
-      - { label: "Chop etish uskunalari", field: category, pattern: "printing-machine" }
-      - { label: "Liniyalar", field: category, pattern: "production-line" }
-      - { label: "Boshqa uskunalar", field: category, pattern: "other-machine" }
-      - { label: "Tavsiya etilgan", field: featured, pattern: true }
-    media_folder: "../../../assets/products"
-    public_folder: "../../../assets/products"
-    fields:
-      - { label: "Nomi", name: "name", widget: "string", hint: "Mahsulot nomi — mahsulot kartochkalari va sahifa sarlavhasida shu ko‘rinadi." }
-      - label: "Kategoriya"
-        name: "category"
-        widget: "select"
-        hint: "Bu tanlov mahsulotning qaysi menyu bo‘limida chiqishini belgilaydi — saqlab, nashr etganingizdan so‘ng sayt (bir necha daqiqada) avtomatik yangilanadi."
-        options:
-          - { label: "Vertikal qadoqlash uskunalari", value: "vertical-packing" }
-          - { label: "Gorizontal qadoqlash uskunalari", value: "horizontal-packing" }
-          - { label: "Dozatorlar", value: "filling-machine" }
-          - { label: "Qopqoq yopish uskunalari", value: "capping-machine" }
-          - { label: "Etiketka uskunalari", value: "labeling-machine" }
-          - { label: "Vakuum qadoqlash uskunalari", value: "vacuum-packing" }
-          - { label: "Termoqadoqlash uskunalari", value: "thermo-packing" }
-          - { label: "Chop etish uskunalari", value: "printing-machine" }
-          - { label: "Liniyalar", value: "production-line" }
-          - { label: "Boshqa uskunalar", value: "other-machine" }
-      - { label: "Tavsiya etilgan (bosh sahifada)", name: "featured", widget: "boolean", default: false }
-      - { label: "Qisqa tavsif", name: "shortDescription", widget: "text", hint: "1 gapli qisqa tavsif — mahsulot kartochkasida ko‘rinadi." }
-      - { label: "Asosiy rasm", name: "mainImage", widget: "image", hint: "Mahsulot ro‘yxati va kartochkalarida ko‘rinadigan asosiy foto. Mavjud mahsulotda ham shu maydonga yangi rasm yuklab, eskisini almashtirishingiz mumkin. Diqqat: bu rasm RU versiyasi bilan bir xil fayl — almashtirsangiz, xuddi shu rasmni «Оборудование (RU)» bo‘limidagi shu mahsulotda ham yangilang, aks holda ikki til boshqa-boshqa foto ko‘rsatadi." }
-      - label: "Galereya rasmlari"
-        name: "galleryImages"
-        widget: "list"
-        hint: "Kamida 1 ta rasm shart. Mahsulot sahifasidagi rasm galereyasi shu tartibda chiqadi. Bu ham RU versiyasi bilan bir xil fayllardan foydalanadi — mos ravishda RU tomonda ham yangilang."
-        field: { label: "Rasm", name: "image", widget: "image" }
-      - label: "Texnik xususiyatlari"
-        name: "specs"
-        widget: "list"
-        fields:
-          - { label: "Nomi", name: "label", widget: "string" }
-          - { label: "Qiymati", name: "value", widget: "string" }
-      - label: "Sohalar"
-        name: "industries"
-        widget: "select"
-        multiple: true
-        required: false
-        options:
-          - { label: "Farmatsevtika", value: "pharmaceutical" }
-          - { label: "Oziq-ovqat va ichimliklar", value: "food-beverage" }
-          - { label: "Kosmetika", value: "cosmetic" }
-          - { label: "Kimyo sanoati", value: "chemical" }
-      - { label: "To‘liq tavsif", name: "body", widget: "markdown" }
-      - { label: "Video (YouTube havolasi)", name: "demoVideo", widget: "string", required: false, hint: "Ixtiyoriy — video bo‘lmasa bo‘sh qoldiring." }
-      - { label: "Texnik varaq (PDF yo‘li)", name: "datasheetPdf", widget: "string", required: false, hint: "Ixtiyoriy — video bo‘lmasa bo‘sh qoldiring. PDF faylni saytning public/datasheets/ papkasiga qo‘lda joylashtirib, shu yerga uning yo‘lini yozing (masalan /datasheets/model.pdf)." }
+i18n:
+  structure: multiple_folders
+  locales: [uz, ru]
+  default_locale: uz
 
-  - name: "products_ru"
-    label: "Оборудование (RU)"
-    label_singular: "Оборудование"
-    folder: "src/content/products/ru"
+collections:
+  - name: "settings"
+    label: "Sozlamalar / Настройки"
+    editor:
+      preview: false
+    files:
+      - name: "site"
+        label: "Aloqa va ijtimoiy tarmoqlar / Контакты и соцсети"
+        file: "src/data/site-settings.json"
+        fields:
+          - label: "Telefon raqamlari / Телефоны"
+            name: "phones"
+            widget: "list"
+            fields:
+              - { label: "Ko‘rinishi / Отображение", name: "display", widget: "string" }
+              - { label: "Havola (tel:...) / Ссылка (tel:...)", name: "href", widget: "string" }
+          - { label: "Email", name: "email", widget: "string" }
+          - label: "Manzil / Адрес"
+            name: "address"
+            widget: "object"
+            fields:
+              - { label: "UZ", name: "uz", widget: "string" }
+              - { label: "RU", name: "ru", widget: "string" }
+          - { label: "Google Maps havolasi / Ссылка на Google Maps", name: "mapsShortUrl", widget: "string" }
+          - label: "Xarita koordinatalari / Координаты на карте"
+            name: "mapsCoords"
+            widget: "object"
+            hint: "Google Maps’da joyni bosing va koordinatalarni nusxa oling / Кликните точку на Google Maps и скопируйте координаты."
+            fields:
+              - { label: "Latitude", name: "lat", widget: "number", value_type: "float" }
+              - { label: "Longitude", name: "lng", widget: "number", value_type: "float" }
+          - label: "Ijtimoiy tarmoqlar / Соцсети"
+            name: "social"
+            widget: "object"
+            fields:
+              - { label: "WhatsApp havolasi", name: "whatsapp", widget: "string" }
+              - { label: "YouTube havolasi", name: "youtube", widget: "string" }
+              - { label: "Instagram havolasi", name: "instagram", widget: "string" }
+              - { label: "Telegram (kanal) havolasi", name: "telegram", widget: "string" }
+          - { label: "Telegram — narx so‘rash havolasi / Telegram — запрос цены", name: "telegramQuoteUrl", widget: "string", hint: "Saytdagi barcha «Narx so‘rash» tugmalari shu havolaga olib boradi / Все кнопки «Запросить цену» ведут сюда." }
+          - label: "E’lon paneli (ixtiyoriy) / Баннер объявления (необязательно)"
+            name: "announcement"
+            widget: "object"
+            required: false
+            hint: "Bo‘sh qoldirsangiz, panel umuman ko‘rinmaydi / Если оставить пустым, баннер не отображается."
+            fields:
+              - { label: "Matn UZ", name: "uz", widget: "string", required: false }
+              - { label: "Matn RU", name: "ru", widget: "string", required: false }
+              - { label: "Havola (ixtiyoriy) / Ссылка (необязательно)", name: "href", widget: "string", required: false }
+
+      - name: "homepage"
+        label: "Bosh sahifa matnlari / Тексты на главной"
+        file: "src/data/homepage-content.json"
+        fields:
+          - label: "«Nega aynan RADIANS?» bo‘limi / Блок «Почему выбирают RADIANS»"
+            name: "trust"
+            widget: "list"
+            hint: "Aynan 4 ta band bo‘lishi kerak — belgilar (ikonka) kodda belgilangan / Должно быть ровно 4 пункта — иконки заданы в коде."
+            fields:
+              - label: "Sarlavha / Заголовок"
+                name: "title"
+                widget: "object"
+                fields:
+                  - { label: "UZ", name: "uz", widget: "string" }
+                  - { label: "RU", name: "ru", widget: "string" }
+              - label: "Tavsif / Описание"
+                name: "description"
+                widget: "object"
+                fields:
+                  - { label: "UZ", name: "uz", widget: "text" }
+                  - { label: "RU", name: "ru", widget: "text" }
+
+      - name: "about"
+        label: "«Biz haqimizda» matnlari / Тексты «О компании»"
+        file: "src/data/about-content.json"
+        fields:
+          - label: "Xizmatlarimiz ro‘yxati / Список услуг"
+            name: "services"
+            widget: "list"
+            fields:
+              - { label: "UZ", name: "uz", widget: "string" }
+              - { label: "RU", name: "ru", widget: "string" }
+          - label: "«Nega aynan biz?» ro‘yxati / Список «Почему именно мы»"
+            name: "whyUs"
+            widget: "list"
+            fields:
+              - { label: "UZ", name: "uz", widget: "string" }
+              - { label: "RU", name: "ru", widget: "string" }
+
+  - name: "products"
+    label: "Uskunalar / Оборудование"
+    label_singular: "Uskuna / Оборудование"
+    folder: "src/content/products"
+    i18n: true
     create: true
     delete: true
     slug: "{{slug}}"
@@ -96,63 +119,150 @@ collections:
     view_groups:
       - field: category
     view_filters:
-      - { label: "Вертикальная упаковка", field: category, pattern: "vertical-packing" }
-      - { label: "Горизонтальная упаковка", field: category, pattern: "horizontal-packing" }
-      - { label: "Дозаторы", field: category, pattern: "filling-machine" }
-      - { label: "Укупорочное оборудование", field: category, pattern: "capping-machine" }
-      - { label: "Этикетировочное оборудование", field: category, pattern: "labeling-machine" }
-      - { label: "Вакуумная упаковка", field: category, pattern: "vacuum-packing" }
-      - { label: "Термоупаковка", field: category, pattern: "thermo-packing" }
-      - { label: "Маркировочное оборудование", field: category, pattern: "printing-machine" }
-      - { label: "Производственные линии", field: category, pattern: "production-line" }
-      - { label: "Другое оборудование", field: category, pattern: "other-machine" }
-      - { label: "Рекомендуемое", field: featured, pattern: true }
+      - { label: "Vertikal qadoqlash / Вертикальная упаковка", field: category, pattern: "vertical-packing" }
+      - { label: "Gorizontal qadoqlash / Горизонтальная упаковка", field: category, pattern: "horizontal-packing" }
+      - { label: "Dozatorlar / Дозаторы", field: category, pattern: "filling-machine" }
+      - { label: "Qopqoq yopish / Укупорка", field: category, pattern: "capping-machine" }
+      - { label: "Etiketka / Этикетировка", field: category, pattern: "labeling-machine" }
+      - { label: "Vakuum qadoqlash / Вакуумная упаковка", field: category, pattern: "vacuum-packing" }
+      - { label: "Termoqadoqlash / Термоупаковка", field: category, pattern: "thermo-packing" }
+      - { label: "Chop etish / Маркировка", field: category, pattern: "printing-machine" }
+      - { label: "Liniyalar / Линии", field: category, pattern: "production-line" }
+      - { label: "Boshqa / Другое", field: category, pattern: "other-machine" }
+      - { label: "Tavsiya etilgan / Рекомендуемое", field: featured, pattern: true }
     media_folder: "../../../assets/products"
     public_folder: "../../../assets/products"
     fields:
-      - { label: "Название", name: "name", widget: "string", hint: "Название товара — отображается в карточках и на странице." }
-      - label: "Категория"
+      - { label: "Nomi / Название", name: "name", widget: "string", i18n: true, hint: "Mahsulot kartochkasi va sahifa sarlavhasida shu ko‘rinadi / Заголовок карточки и страницы." }
+      - label: "Kategoriya / Категория"
         name: "category"
         widget: "select"
-        hint: "Этот выбор определяет, в каком разделе меню появится товар — сайт обновится автоматически через пару минут после публикации."
+        i18n: duplicate
+        hint: "Bitta joyda tanlansa, ikkala tilga ham qo‘llanadi / Выбирается один раз, применяется к обоим языкам."
         options:
-          - { label: "Вертикальная упаковка", value: "vertical-packing" }
-          - { label: "Горизонтальная упаковка", value: "horizontal-packing" }
-          - { label: "Дозаторы", value: "filling-machine" }
-          - { label: "Укупорочное оборудование", value: "capping-machine" }
-          - { label: "Этикетировочное оборудование", value: "labeling-machine" }
-          - { label: "Вакуумная упаковка", value: "vacuum-packing" }
-          - { label: "Термоупаковка", value: "thermo-packing" }
-          - { label: "Маркировочное оборудование", value: "printing-machine" }
-          - { label: "Производственные линии", value: "production-line" }
-          - { label: "Другое оборудование", value: "other-machine" }
-      - { label: "Рекомендуемое (на главной)", name: "featured", widget: "boolean", default: false }
-      - { label: "Краткое описание", name: "shortDescription", widget: "text", hint: "Краткое описание в одно предложение — видно в карточке товара." }
-      - { label: "Главное фото", name: "mainImage", widget: "image", hint: "Основное фото, видно в списках и карточках. Чтобы заменить фото у существующего товара, загрузите новое изображение в это же поле. Внимание: это тот же файл, что и в UZ версии — если меняете фото, обновите его и в разделе «Uskunalar (UZ)» для этого же товара, иначе на двух языках будут разные фото." }
-      - label: "Фотогалерея"
+          - { label: "Vertikal qadoqlash uskunalari / Вертикальная упаковка", value: "vertical-packing" }
+          - { label: "Gorizontal qadoqlash uskunalari / Горизонтальная упаковка", value: "horizontal-packing" }
+          - { label: "Dozatorlar / Дозаторы", value: "filling-machine" }
+          - { label: "Qopqoq yopish uskunalari / Укупорочное оборудование", value: "capping-machine" }
+          - { label: "Etiketka uskunalari / Этикетировочное оборудование", value: "labeling-machine" }
+          - { label: "Vakuum qadoqlash uskunalari / Вакуумная упаковка", value: "vacuum-packing" }
+          - { label: "Termoqadoqlash uskunalari / Термоупаковка", value: "thermo-packing" }
+          - { label: "Chop etish uskunalari / Маркировочное оборудование", value: "printing-machine" }
+          - { label: "Liniyalar / Производственные линии", value: "production-line" }
+          - { label: "Boshqa uskunalar / Другое оборудование", value: "other-machine" }
+      - { label: "Tavsiya etilgan (bosh sahifada) / Рекомендуемое", name: "featured", widget: "boolean", i18n: duplicate, default: false }
+      - { label: "Qisqa tavsif / Краткое описание", name: "shortDescription", widget: "text", i18n: true, hint: "1 gapli qisqa tavsif, kartochkada ko‘rinadi / Одно предложение для карточки." }
+      - { label: "Asosiy rasm / Главное фото", name: "mainImage", widget: "image", i18n: duplicate, hint: "Ikkala til uchun bitta rasm — bir marta yuklansa, yetarli / Одно фото на оба языка." }
+      - label: "Galereya / Галерея"
         name: "galleryImages"
         widget: "list"
-        hint: "Минимум 1 фото обязательно. Порядок фото в галерее товара соответствует этому списку. Использует те же файлы, что и UZ версия — обновите и там."
-        field: { label: "Фото", name: "image", widget: "image" }
-      - label: "Технические характеристики"
+        i18n: duplicate
+        hint: "Kamida 1 ta rasm shart / Минимум 1 фото."
+        field: { label: "Rasm / Фото", name: "image", widget: "image" }
+      - label: "Texnik xususiyatlari / Характеристики"
         name: "specs"
         widget: "list"
+        i18n: true
         fields:
-          - { label: "Параметр", name: "label", widget: "string" }
-          - { label: "Значение", name: "value", widget: "string" }
-      - label: "Отрасли"
+          - { label: "Nomi / Параметр", name: "label", widget: "string" }
+          - { label: "Qiymati / Значение", name: "value", widget: "string" }
+      - label: "Sohalar / Отрасли"
         name: "industries"
         widget: "select"
+        i18n: duplicate
         multiple: true
         required: false
         options:
-          - { label: "Фармацевтика", value: "pharmaceutical" }
-          - { label: "Пищевая промышленность и напитки", value: "food-beverage" }
-          - { label: "Косметика", value: "cosmetic" }
-          - { label: "Химическая промышленность", value: "chemical" }
-      - { label: "Полное описание", name: "body", widget: "markdown" }
-      - { label: "Видео (ссылка YouTube)", name: "demoVideo", widget: "string", required: false, hint: "Необязательно — оставьте пустым, если видео нет." }
-      - { label: "Тех. паспорт (путь к PDF)", name: "datasheetPdf", widget: "string", required: false, hint: "Необязательно — оставьте пустым, если файла нет. Загрузите PDF вручную в папку public/datasheets/ сайта и укажите здесь путь к нему (например /datasheets/model.pdf)." }
+          - { label: "Farmatsevtika / Фармацевтика", value: "pharmaceutical" }
+          - { label: "Oziq-ovqat va ichimliklar / Пищевая промышленность", value: "food-beverage" }
+          - { label: "Kosmetika / Косметика", value: "cosmetic" }
+          - { label: "Kimyo sanoati / Химическая промышленность", value: "chemical" }
+      - { label: "To‘liq tavsif / Полное описание", name: "body", widget: "markdown", i18n: true }
+      - { label: "Video (YouTube havolasi) / Видео (ссылка)", name: "demoVideo", widget: "string", i18n: duplicate, required: false, hint: "Ixtiyoriy / Необязательно." }
+      - { label: "Texnik varaq (PDF yo‘li) / Тех. паспорт (путь к PDF)", name: "datasheetPdf", widget: "string", i18n: duplicate, required: false, hint: "Ixtiyoriy, masalan /datasheets/model.pdf / Необязательно, например /datasheets/model.pdf." }
+
+  - name: "hero-slides"
+    label: "Bosh sahifa banneri / Баннер на главной"
+    label_singular: "Banner"
+    folder: "src/content/hero-slides"
+    create: true
+    delete: true
+    slug: "slide-{{order}}"
+    identifier_field: order
+    summary: "{{order}} — {{headline.uz}}"
+    sortable_fields: [order]
+    fields:
+      - { label: "Tartib raqami / Порядок показа", name: "order", widget: "number", default: 1, hint: "1, 2, 3... — banner shu tartibda ko‘rsatiladi / Порядок слайдов на слайдшоу." }
+      - label: "Sarlavha / Заголовок"
+        name: "headline"
+        widget: "object"
+        fields:
+          - { label: "UZ", name: "uz", widget: "string" }
+          - { label: "RU", name: "ru", widget: "string" }
+      - label: "Qo‘shimcha matn / Подзаголовок"
+        name: "subtext"
+        widget: "object"
+        fields:
+          - { label: "UZ", name: "uz", widget: "text" }
+          - { label: "RU", name: "ru", widget: "text" }
+      - label: "Tugma matni / Текст кнопки"
+        name: "ctaLabel"
+        widget: "object"
+        fields:
+          - { label: "UZ", name: "uz", widget: "string" }
+          - { label: "RU", name: "ru", widget: "string" }
+      - { label: "Tugma havolasi / Ссылка кнопки", name: "ctaHref", widget: "string", hint: "Masalan / Например: /products, /contact, /applications" }
+      - { label: "Fon rasmi / Фоновое изображение", name: "image", widget: "image", media_folder: "../../assets/hero", public_folder: "../../assets/hero", hint: "Video bo‘lmaganda shu rasm ko‘rinadi, video bo‘lsa uning birinchi kadri o‘rnida ishlaydi / Показывается если нет видео, иначе служит постером." }
+      - { label: "Fon videosi (ixtiyoriy) / Фоновое видео (необязательно)", name: "video", widget: "file", required: false, media_folder: "/public/uploads/hero-videos", public_folder: "/uploads/hero-videos", hint: "Ixtiyoriy — bo‘lsa, rasm o‘rniga video aylanadi / Необязательно — если есть, показывается вместо фото." }
+
+  - name: "faqs"
+    label: "Savol-javob / Вопрос-ответ"
+    label_singular: "Savol"
+    folder: "src/content/faqs"
+    create: true
+    delete: true
+    slug: "faq-{{order}}"
+    identifier_field: order
+    summary: "{{order}} — {{question.uz}}"
+    sortable_fields: [order]
+    fields:
+      - { label: "Tartib raqami / Порядок показа", name: "order", widget: "number", default: 1 }
+      - label: "Savol / Вопрос"
+        name: "question"
+        widget: "object"
+        fields:
+          - { label: "UZ", name: "uz", widget: "string" }
+          - { label: "RU", name: "ru", widget: "string" }
+      - label: "Javob / Ответ"
+        name: "answer"
+        widget: "object"
+        fields:
+          - { label: "UZ", name: "uz", widget: "text" }
+          - { label: "RU", name: "ru", widget: "text" }
+
+  - name: "industries"
+    label: "Sohalar / Отрасли"
+    label_singular: "Soha"
+    folder: "src/content/industries"
+    create: true
+    delete: true
+    slug: "{{fields.slug}}"
+    identifier_field: slug
+    summary: "{{name.uz}}"
+    fields:
+      - { label: "Slug (o‘zgartirmang, ID sifatida ishlatiladi) / Slug (не менять, используется как ID)", name: "slug", widget: "string" }
+      - label: "Nomi / Название"
+        name: "name"
+        widget: "object"
+        fields:
+          - { label: "UZ", name: "uz", widget: "string" }
+          - { label: "RU", name: "ru", widget: "string" }
+      - label: "Tavsif / Описание"
+        name: "description"
+        widget: "object"
+        fields:
+          - { label: "UZ", name: "uz", widget: "text" }
+          - { label: "RU", name: "ru", widget: "text" }
 
   - name: "collaborators"
     label: "Hamkorlar / Партнёры"
@@ -163,8 +273,8 @@ collections:
     slug: "{{slug}}"
     identifier_field: name
     summary: "{{name}}"
-    media_folder: "/uploads/collaborators"
+    media_folder: "/public/uploads/collaborators"
     public_folder: "/uploads/collaborators"
     fields:
       - { label: "Nomi / Название", name: "name", widget: "string" }
-      - { label: "Logo", name: "logo", widget: "image", hint: "Fon shaffof (PNG) logo tavsiya etiladi." }
+      - { label: "Logo", name: "logo", widget: "image", hint: "Fon shaffof (PNG) yoki oq fon (JPG) logo / Логотип на прозрачном или белом фоне." }

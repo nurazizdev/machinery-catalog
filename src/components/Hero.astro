@@ -1,13 +1,17 @@
 ---
 import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
 import Slideshow from "./Slideshow.astro";
 import FloatingOverlay from "./FloatingOverlay.astro";
-import { heroSlides } from "../data/hero-slides";
 import { getLangFromUrl, useTranslations, useTranslatedPath } from "../i18n/utils";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
+
+const heroSlides = (await getCollection("hero-slides"))
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((entry) => entry.data);
 ---
 
 <section class="relative">

@@ -2,6 +2,7 @@
 import { categories } from "../data/categories";
 import { getLangFromUrl, useTranslations, useTranslatedPath } from "../i18n/utils";
 import { ADDRESS, MAPS_SHORT_URL } from "../data/location";
+import settings from "../data/site-settings.json";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -9,15 +10,12 @@ const translatePath = useTranslatedPath(lang);
 
 const year = new Date().getFullYear();
 
-const PHONES = [
-  { display: "+998 93 590 11 22", href: "tel:+998935901122" },
-  { display: "+998 93 389 11 22", href: "tel:+998933891122" },
-];
-const EMAIL = "radiansuz@mail.ru";
-const YOUTUBE_URL = "https://www.youtube.com/@RADIANSUZ";
-const INSTAGRAM_URL = "https://www.instagram.com/radians.uz/";
-const TELEGRAM_URL = "https://t.me/radians_uz";
-const WHATSAPP_URL = "https://wa.me/998933236566";
+const PHONES = settings.phones;
+const EMAIL = settings.email;
+const YOUTUBE_URL = settings.social.youtube;
+const INSTAGRAM_URL = settings.social.instagram;
+const TELEGRAM_URL = settings.social.telegram;
+const WHATSAPP_URL = settings.social.whatsapp;
 
 const infoLinks = [
   { href: translatePath("/about"), label: t("nav.aboutUs") },

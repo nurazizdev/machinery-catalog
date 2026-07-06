@@ -29,7 +29,7 @@ const productSchema = ({ image }: { image: () => z.ZodType<ImageMetadata> }) =>
       })
     ),
     datasheetPdf: z.preprocess(blankToUndefined, z.string().optional()), // path under /public, e.g. "/datasheets/model.pdf"
-    industries: z.array(z.string()).default([]), // slugs from src/data/industries.ts
+    industries: z.array(z.string()).default([]), // slugs from src/content/industries/
     featured: z.boolean().default(false),
   });
 
@@ -57,8 +57,49 @@ const collaborators = defineCollection({
   }),
 });
 
+/**
+ * Homepage hero slideshow. `image` uses the image() helper (src/assets, gets
+ * optimized/responsive srcset). `video` is a plain public/ URL string instead —
+ * Astro has no video() collection helper, so uploaded clips live under
+ * public/uploads/hero-videos and are referenced by their runtime path directly.
+ */
+const heroSlides = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/hero-slides" }),
+  schema: ({ image }: { image: () => z.ZodType<ImageMetadata> }) =>
+    z.object({
+      order: z.number().default(0),
+      headline: z.object({ uz: z.string(), ru: z.string() }),
+      subtext: z.object({ uz: z.string(), ru: z.string() }),
+      ctaLabel: z.object({ uz: z.string(), ru: z.string() }),
+      ctaHref: z.string(),
+      image: image(),
+      video: z.preprocess(blankToUndefined, z.string().optional()),
+    }),
+});
+
+const faqs = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/faqs" }),
+  schema: z.object({
+    order: z.number().default(0),
+    question: z.object({ uz: z.string(), ru: z.string() }),
+    answer: z.object({ uz: z.string(), ru: z.string() }),
+  }),
+});
+
+const industries = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/industries" }),
+  schema: z.object({
+    slug: z.string(),
+    name: z.object({ uz: z.string(), ru: z.string() }),
+    description: z.object({ uz: z.string(), ru: z.string() }),
+  }),
+});
+
 export const collections = {
   "products-uz": productsUz,
   "products-ru": productsRu,
   collaborators,
+  "hero-slides": heroSlides,
+  faqs,
+  industries,
 };

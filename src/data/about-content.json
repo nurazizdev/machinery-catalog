@@ -1,0 +1,46 @@
+{
+  "services": [
+    {
+      "uz": "Uskunalarni yetkazib berish – butun O‘zbekiston bo‘ylab tezkor va xavfsiz yetkazib beramiz.",
+      "ru": "Доставка оборудования – быстрая и безопасная доставка по всему Узбекистану."
+    },
+    {
+      "uz": "Servis va texnik xizmat ko‘rsatish – o‘rnatish, sozlash va muntazam texnik ko‘rik.",
+      "ru": "Сервис и техническое обслуживание – установка, настройка и регулярный технический осмотр."
+    },
+    {
+      "uz": "O‘qitish va o‘rgatish – mijozlar va usta/operatorlar uchun uskunadan to‘g‘ri foydalanish bo‘yicha amaliy treninglar.",
+      "ru": "Обучение – практические тренинги для клиентов и операторов по правильной эксплуатации оборудования."
+    },
+    {
+      "uz": "Kafolat va qo‘llab-quvvatlash – barcha mahsulotlarga rasmiy kafolat va texnik yordam.",
+      "ru": "Гарантия и поддержка – официальная гарантия и техническая поддержка на всю продукцию."
+    }
+  ],
+  "whyUs": [
+    {
+      "uz": "Ishonchli hamkorlik va shaffof narx siyosati",
+      "ru": "Надёжное партнёрство и прозрачная ценовая политика"
+    },
+    {
+      "uz": "To‘g‘ridan-to‘g‘ri ishlab chiqaruvchilardan uskunalar",
+      "ru": "Оборудование напрямую от производителей"
+    },
+    {
+      "uz": "Professional maslahat va yondashuv",
+      "ru": "Профессиональная консультация и подход"
+    },
+    {
+      "uz": "Moslashtirilgan echimlar va tezkor xizmat",
+      "ru": "Индивидуальные решения и оперативный сервис"
+    },
+    {
+      "uz": "Uskuna sohasida 8 yillik tajriba",
+      "ru": "8 лет опыта в сфере оборудования"
+    },
+    {
+      "uz": "500+ mamnun mijozlar",
+      "ru": "500+ довольных клиентов"
+    }
+  ]
+}

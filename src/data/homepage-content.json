@@ -1,0 +1,32 @@
+{
+  "trust": [
+    {
+      "title": { "uz": "Muhandislik va moslashtirish", "ru": "Инжиниринг и адаптация" },
+      "description": {
+        "uz": "Har bir liniya mahsulot va qadoqlash talablaringizga mos ravishda ishlab chiqiladi va sozlanadi.",
+        "ru": "Каждая линия проектируется и настраивается под вашу продукцию и требования упаковки."
+      }
+    },
+    {
+      "title": { "uz": "Kichikdan yiriklashgacha", "ru": "От малых до крупных объёмов" },
+      "description": {
+        "uz": "Kichik seriyali buyurtmalardan yirik ishlab chiqarish hajmigacha moslasha oladigan yechimlar.",
+        "ru": "Решения, масштабируемые от небольших партий до крупносерийного производства."
+      }
+    },
+    {
+      "title": { "uz": "Sifat va sertifikatlar", "ru": "Качество и сертификация" },
+      "description": {
+        "uz": "Barcha uskunalar xalqaro sifat standartlariga javob beradi.",
+        "ru": "Всё оборудование соответствует международным стандартам качества."
+      }
+    },
+    {
+      "title": { "uz": "Qo‘llab-quvvatlash va tezkorlik", "ru": "Поддержка и оперативность" },
+      "description": {
+        "uz": "O‘rnatish, ehtiyot qismlar va texnik xizmat ko‘rsatish bo‘yicha tezkor yordam.",
+        "ru": "Быстрая помощь с монтажом, поставкой запчастей и техническим обслуживанием."
+      }
+    }
+  ]
+}

@@ -4,30 +4,30 @@ import { categories } from "../data/categories";
 import { getLangFromUrl, useTranslations, useTranslatedPath, getLocalizedPath, languages } from "../i18n/utils";
 import AnnouncementBar from "./AnnouncementBar.astro";
 import logo from "../assets/logo.jpg";
+import settings from "../data/site-settings.json";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
 
-const PHONES = [
-  { display: "+998 93 590 11 22", href: "tel:+998935901122" },
-  { display: "+998 93 389 11 22", href: "tel:+998933891122" },
-];
-const YOUTUBE_URL = "https://www.youtube.com/@RADIANSUZ";
-const INSTAGRAM_URL = "https://www.instagram.com/radians.uz/";
-const TELEGRAM_URL = "https://t.me/radians_uz";
-const TELEGRAM_QUOTE_URL = "https://t.me/Encyclopedist";
-const WHATSAPP_URL = "https://wa.me/998933236566";
+const PHONES = settings.phones;
+const YOUTUBE_URL = settings.social.youtube;
+const INSTAGRAM_URL = settings.social.instagram;
+const TELEGRAM_URL = settings.social.telegram;
+const TELEGRAM_QUOTE_URL = settings.telegramQuoteUrl;
+const WHATSAPP_URL = settings.social.whatsapp;
 
 const aboutLinks = [
   { href: translatePath("/about"), label: t("nav.aboutUs") },
   { href: translatePath("/contact"), label: t("nav.contact") },
   { href: translatePath("/faq"), label: t("nav.faq") },
 ];
+
+const announcement = settings.announcement?.[lang];
 ---
 
 <header class="site-header" data-header>
-  <AnnouncementBar />
+  <AnnouncementBar text={announcement || undefined} href={settings.announcement?.href || undefined} />
 
   <!-- Slim utility strip: phones + socials, tucked above the main row so the
        logo/nav below can be bigger without the header growing taller overall. -->

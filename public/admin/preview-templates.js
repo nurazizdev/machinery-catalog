@@ -70,8 +70,7 @@
         },
       });
 
-      CMS.registerPreviewTemplate("products_uz", ProductPreview);
-      CMS.registerPreviewTemplate("products_ru", ProductPreview);
+      CMS.registerPreviewTemplate("products", ProductPreview);
       return true;
     } catch (err) {
       // Never let a preview API mismatch break the admin panel.
