@@ -11,12 +11,25 @@ gsap.registerPlugin(ScrollTrigger);
  * Elements are visible by default in markup/CSS; GSAP only sets the "from" state
  * when it actually runs, so nothing breaks if JS fails to load or the user has
  * prefers-reduced-motion enabled (in which case we skip animating entirely).
+ *
+ * Anything already inside (or close to) the viewport at load time is left
+ * alone rather than animated — for above-the-fold content, ScrollTrigger's
+ * "has this already scrolled past its trigger point" check races against
+ * Lenis's smooth-scroll events and late image/font layout shifts, and can
+ * leave the element permanently mid-fade (visible bug: first-in-a-row item
+ * settles, later ones stay a few px low/faded forever). Below-the-fold
+ * content — the actual point of a *scroll* reveal — is unaffected and still
+ * animates in normally once the user scrolls to it.
  */
 export function initScrollReveal() {
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (prefersReducedMotion) return;
 
+  const revealThreshold = window.innerHeight * 0.85;
+  const isAlreadyInView = (el: HTMLElement) => el.getBoundingClientRect().top < revealThreshold;
+
   document.querySelectorAll<HTMLElement>("[data-reveal]").forEach((el) => {
+    if (isAlreadyInView(el)) return;
     gsap.from(el, {
       opacity: 0,
       y: 24,
@@ -31,7 +44,7 @@ export function initScrollReveal() {
   });
 
   document.querySelectorAll<HTMLElement>("[data-reveal-group]").forEach((group) => {
-    const children = Array.from(group.children) as HTMLElement[];
+    const children = (Array.from(group.children) as HTMLElement[]).filter((c) => !isAlreadyInView(c));
     if (!children.length) return;
     gsap.from(children, {
       opacity: 0,

@@ -105,6 +105,31 @@ collections:
               - { label: "UZ", name: "uz", widget: "string" }
               - { label: "RU", name: "ru", widget: "string" }
 
+      - name: "brand"
+        label: "Logotip / Логотип"
+        file: "src/content/branding/logo.md"
+        fields:
+          - { label: "Logotip rasmi / Изображение логотипа", name: "logo", widget: "image", media_folder: "../../assets/branding", public_folder: "../../assets/branding", hint: "Sayt sarlavhasidagi (header) logotip shu yerdan yangilanadi / Логотип в шапке сайта обновляется отсюда." }
+
+      - name: "video-interstitial"
+        label: "Video banner (\"Ishlab chiqarish liniyangiz...\") / Видео-баннер"
+        file: "src/content/video-interstitial/main.md"
+        fields:
+          - { label: "Fon videosi / Фоновое видео", name: "video", widget: "file", media_folder: "/public/uploads/video-interstitial", public_folder: "/uploads/video-interstitial", hint: "Katta video fayllar yuklashda biroz vaqt olishi mumkin / Загрузка больших видео может занять время." }
+          - { label: "Poster rasmi (video yuklanmaguncha ko‘rinadi) / Постер (пока видео грузится)", name: "poster", widget: "image", media_folder: "../../assets/video-interstitial", public_folder: "../../assets/video-interstitial" }
+          - label: "Sarlavha / Заголовок"
+            name: "heading"
+            widget: "object"
+            fields:
+              - { label: "UZ", name: "uz", widget: "string" }
+              - { label: "RU", name: "ru", widget: "string" }
+          - label: "Qo‘shimcha matn / Подзаголовок"
+            name: "subtext"
+            widget: "object"
+            fields:
+              - { label: "UZ", name: "uz", widget: "text" }
+              - { label: "RU", name: "ru", widget: "text" }
+
   - name: "products"
     label: "Uskunalar / Оборудование"
     label_singular: "Uskuna / Оборудование"
@@ -207,7 +232,7 @@ collections:
           - { label: "Chop etish uskunalari / Маркировочное оборудование", value: "printing-machine" }
           - { label: "Liniyalar / Производственные линии", value: "production-line" }
           - { label: "Boshqa uskunalar / Другое оборудование", value: "other-machine" }
-      - { label: "Fon rasmi / Фоновое изображение", name: "image", widget: "image", media_folder: "../../assets/category-images", public_folder: "../../assets/category-images", hint: "Katta va sifatli (kamida 1600px eni) rasm tanlang — bu banner butun ekran enida cho‘ziladi / Выберите большое качественное изображение (минимум 1600px по ширине) — баннер растягивается на всю ширину экрана." }
+      - { label: "Fon rasmi / Фоновое изображение", name: "image", widget: "image", required: false, media_folder: "../../assets/category-images", public_folder: "../../assets/category-images", hint: "Katta va sifatli (kamida 1600px eni) rasm tanlang — bu banner butun ekran enida cho‘ziladi. Bo‘sh qoldirilsa, gradient fon ko‘rsatiladi / Выберите большое качественное изображение (минимум 1600px по ширине). Если оставить пустым — покажется цветной градиент." }
 
   - name: "hero-slides"
     label: "Bosh sahifa banneri / Баннер на главной"
@@ -242,6 +267,26 @@ collections:
       - { label: "Tugma havolasi / Ссылка кнопки", name: "ctaHref", widget: "string", hint: "Masalan / Например: /products, /contact, /applications" }
       - { label: "Fon rasmi / Фоновое изображение", name: "image", widget: "image", media_folder: "../../assets/hero", public_folder: "../../assets/hero", hint: "Video bo‘lmaganda shu rasm ko‘rinadi, video bo‘lsa uning birinchi kadri o‘rnida ishlaydi / Показывается если нет видео, иначе служит постером." }
       - { label: "Fon videosi (ixtiyoriy) / Фоновое видео (необязательно)", name: "video", widget: "file", required: false, media_folder: "/public/uploads/hero-videos", public_folder: "/uploads/hero-videos", hint: "Ixtiyoriy — bo‘lsa, rasm o‘rniga video aylanadi / Необязательно — если есть, показывается вместо фото." }
+
+  - name: "watch-videos"
+    label: "Amalda ko‘ring videolari / Видео «Смотрите в действии»"
+    label_singular: "Video"
+    folder: "src/content/watch-videos"
+    create: true
+    delete: true
+    slug: "video-{{order}}"
+    identifier_field: order
+    summary: "{{order}} — {{title.uz}}"
+    sortable_fields: [order]
+    fields:
+      - { label: "Tartib raqami / Порядок показа", name: "order", widget: "number", default: 1 }
+      - { label: "YouTube video ID", name: "youtubeId", widget: "string", hint: "YouTube havolasidagi v= dan keyingi qism, masalan youtube.com/watch?v=ABC123 dagi ABC123 / Часть после v= в ссылке YouTube." }
+      - label: "Sarlavha / Заголовок"
+        name: "title"
+        widget: "object"
+        fields:
+          - { label: "UZ", name: "uz", widget: "string" }
+          - { label: "RU", name: "ru", widget: "string" }
 
   - name: "faqs"
     label: "Savol-javob / Вопрос-ответ"

@@ -77,6 +77,15 @@ const heroSlides = defineCollection({
     }),
 });
 
+const watchVideos = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/watch-videos" }),
+  schema: z.object({
+    order: z.number().default(0),
+    youtubeId: z.string(),
+    title: z.object({ uz: z.string(), ru: z.string() }),
+  }),
+});
+
 const faqs = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/faqs" }),
   schema: z.object({
@@ -96,6 +105,36 @@ const industries = defineCollection({
 });
 
 /**
+ * Site logo — a single-entry collection (not a "files" JSON doc) purely so it
+ * can use the image() helper and get the same src/assets optimization as any
+ * other photo on the site.
+ */
+const branding = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/branding" }),
+  schema: ({ image }: { image: () => z.ZodType<ImageMetadata> }) =>
+    z.object({
+      logo: image(),
+    }),
+});
+
+/**
+ * The full-bleed video promo section between the video grid and the trust
+ * section ("Ishlab chiqarish liniyangiz uchun yaratilgan"). Video is a plain
+ * public/ URL (same reasoning as hero-slides' video field); poster uses
+ * image() for optimization since it's a real photo, not a fallback.
+ */
+const videoInterstitial = defineCollection({
+  loader: glob({ pattern: "**/*.md", base: "./src/content/video-interstitial" }),
+  schema: ({ image }: { image: () => z.ZodType<ImageMetadata> }) =>
+    z.object({
+      video: z.string(),
+      poster: image(),
+      heading: z.object({ uz: z.string(), ru: z.string() }),
+      subtext: z.object({ uz: z.string(), ru: z.string() }),
+    }),
+});
+
+/**
  * Optional dedicated banner photo per category (src/data/categories.ts holds
  * the name/description/icon — those rarely change and stay in code; only the
  * photo needs to be swappable without a code change). `slug` must match a
@@ -107,7 +146,7 @@ const categoryImages = defineCollection({
   schema: ({ image }: { image: () => z.ZodType<ImageMetadata> }) =>
     z.object({
       slug: z.string(),
-      image: image(),
+      image: image().optional(), // absent until an admin uploads one for this category
     }),
 });
 
@@ -119,4 +158,7 @@ export const collections = {
   faqs,
   industries,
   "category-images": categoryImages,
+  branding,
+  "video-interstitial": videoInterstitial,
+  "watch-videos": watchVideos,
 };

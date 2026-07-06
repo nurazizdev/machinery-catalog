@@ -57,8 +57,6 @@ export const ui = {
     "watch.subheading": "Uskunalarimizning real ishlab chiqarishdagi namoyishi.",
     "watch.play": "Videoni ko‘rish",
 
-    "interstitial.heading": "Ishlab chiqarish liniyangiz uchun yaratilgan",
-    "interstitial.subtext": "Har bir mashina uzluksiz, ishonchli ishlash uchun mo‘ljallangan.",
 
     "collaborators.eyebrow": "Hamkorlar",
     "collaborators.heading": "Bizning hamkorlarimiz",
@@ -134,8 +132,6 @@ export const ui = {
     "watch.subheading": "Демонстрация нашего оборудования в реальном производстве.",
     "watch.play": "Смотреть видео",
 
-    "interstitial.heading": "Создано для вашей производственной линии",
-    "interstitial.subtext": "Каждая машина рассчитана на бесперебойную, надёжную работу.",
 
     "collaborators.eyebrow": "Партнёры",
     "collaborators.heading": "Наши партнёры",
