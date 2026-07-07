@@ -3,9 +3,9 @@ name: Трёхсторонний автоматический вертикаль
 category: vertical-packing
 featured: false
 shortDescription: Трёхсторонний автоматический вертикальный упаковочный автомат (чашечный дозатор) — вертикальный фасовочно-упаковочный автомат для дозирования, наполнения и герметичной запайки сыпучих продуктов (гранулы, порошки, крупы).
-mainImage: ../../../../assets/products/H932f77c26e6242c28abf93ce6c995ddcI-1.png
+mainImage: ../../../assets/products/H932f77c26e6242c28abf93ce6c995ddcI-1.png
 galleryImages:
-  - ''
+  - ../../../assets/products/H932f77c26e6242c28abf93ce6c995ddcI-1.png
 specs:
   - label: Модель
     value: RS-280-3
