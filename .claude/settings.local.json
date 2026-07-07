@@ -71,7 +71,10 @@
       "Bash(npm run *)",
       "Bash(git rm *)",
       "Bash(curl -s https://radians-tools.netlify.app/ -o /tmp/live_home_check.html)",
-      "Read(//tmp/**)"
+      "Read(//tmp/**)",
+      "Bash(command -v chromium-cli)",
+      "Bash(command -v npx)",
+      "Bash(npx chromium-cli *)"
     ]
   }
 }
