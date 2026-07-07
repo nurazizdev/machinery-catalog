@@ -67,11 +67,11 @@ const announcement = settings.announcement?.[lang];
 
               <div class="mega-menu-panel">
                 <div class="border-t border-ink-100 bg-white shadow-card-hover">
-                  <div class="container-page flex flex-wrap items-center justify-center gap-x-6 gap-y-3 py-6">
+                  <div class="container-page grid grid-cols-10 gap-x-3 gap-y-2 py-6">
                     {categories.map((category) => (
                       <a
                         href={translatePath(`/products/category/${category.slug}`)}
-                        class="whitespace-nowrap font-heading text-xs font-bold leading-snug text-ink-900 transition-colors hover:text-accent-600 sm:text-sm"
+                        class="text-center font-heading text-[11px] font-bold leading-snug text-ink-900 transition-colors hover:text-accent-600"
                       >
                         {category.name[lang]}
                       </a>
