@@ -22,6 +22,8 @@ export const ui = {
     "category.empty": "Bu toifada hozircha mahsulot yo‘q. Tez orada qo‘shiladi.",
 
     "product.specs": "Texnik xususiyatlari",
+    "product.zoom": "Kattalashtirish",
+    "product.close": "Yopish",
 
     "cta.requestQuote": "Narx so‘rash",
     "cta.viewDetails": "Batafsil",
@@ -91,6 +93,8 @@ export const ui = {
     "category.empty": "В этой категории пока нет товаров. Скоро появятся.",
 
     "product.specs": "Технические характеристики",
+    "product.zoom": "Увеличить",
+    "product.close": "Закрыть",
 
     "cta.requestQuote": "Запросить цену",
     "cta.viewDetails": "Подробнее",

@@ -52,9 +52,22 @@ const relatedProducts = allProducts
           )}
           {product.data.galleryImages.map((image, i) => (
             <div class="gallery-layer absolute inset-0" data-gallery-index={demoVideoId ? i + 1 : i} style={i === 0 && !demoVideoId ? "" : "opacity:0;"}>
-              <Image src={image} alt={product.data.name} width={900} height={675} class="h-full w-full object-cover" loading={i === 0 ? "eager" : "lazy"} />
+              <Image src={image} alt={product.data.name} width={1600} height={1200} class="h-full w-full object-cover" loading={i === 0 ? "eager" : "lazy"} />
             </div>
           ))}
+
+          <button
+            type="button"
+            id="zoom-trigger"
+            class="absolute bottom-3 right-3 z-10 flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-ink-700 shadow-card transition-transform duration-200 hover:scale-110"
+            aria-label={t("product.zoom")}
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8" />
+              <path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M11 8v6M8 11h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+            </svg>
+          </button>
         </div>
 
         <div class="mt-4 grid grid-cols-5 gap-3 sm:grid-cols-6">
@@ -114,6 +127,22 @@ const relatedProducts = allProducts
   </div>
 </Section>
 
+<div id="zoom-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-[rgba(15,17,20,0.92)] p-4">
+  <button
+    type="button"
+    id="zoom-close"
+    class="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-white/20"
+    aria-label={t("product.close")}
+  >
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+    </svg>
+  </button>
+  <div id="zoom-viewport" class="relative h-full w-full cursor-zoom-in overflow-hidden">
+    <img id="zoom-image" src="" alt="" class="h-full w-full object-contain transition-transform duration-200 ease-out" />
+  </div>
+</div>
+
 <RelatedProducts products={relatedProducts} />
 
 <script>
@@ -146,5 +175,59 @@ const relatedProducts = allProducts
       iframe.allowFullscreen = true;
       trigger.replaceWith(iframe);
     });
+  });
+
+  // Magnifier: open the currently visible gallery image in a fullscreen,
+  // click-to-zoom viewer ("lupa"). Skips opening if the active slide is
+  // the demo video, since there's no still image to zoom into.
+  const zoomTrigger = document.getElementById("zoom-trigger");
+  const zoomModal = document.getElementById("zoom-modal");
+  const zoomViewport = document.getElementById("zoom-viewport");
+  const zoomImage = document.getElementById("zoom-image") as HTMLImageElement | null;
+  const zoomClose = document.getElementById("zoom-close");
+
+  function closeZoom() {
+    zoomModal?.classList.add("hidden");
+    zoomModal?.classList.remove("flex");
+    zoomViewport?.classList.remove("is-zoomed");
+    if (zoomImage) zoomImage.style.transform = "";
+    document.body.classList.remove("overflow-hidden");
+  }
+
+  zoomTrigger?.addEventListener("click", () => {
+    const layers = Array.from(document.querySelectorAll<HTMLElement>(".gallery-layer"));
+    const activeLayer = layers.find((layer) => layer.style.opacity !== "0") ?? layers[0];
+    const activeImg = activeLayer?.querySelector("img");
+    if (!activeImg || !zoomImage || !zoomModal) return;
+
+    zoomImage.src = activeImg.currentSrc || activeImg.src;
+    zoomImage.alt = activeImg.alt;
+    zoomModal.classList.remove("hidden");
+    zoomModal.classList.add("flex");
+    document.body.classList.add("overflow-hidden");
+  });
+
+  zoomViewport?.addEventListener("click", (e) => {
+    if (!zoomImage || !zoomViewport) return;
+    const isZoomed = zoomViewport.classList.toggle("is-zoomed");
+    if (isZoomed) {
+      const rect = zoomViewport.getBoundingClientRect();
+      const originX = (((e as MouseEvent).clientX - rect.left) / rect.width) * 100;
+      const originY = (((e as MouseEvent).clientY - rect.top) / rect.height) * 100;
+      zoomImage.style.transformOrigin = `${originX}% ${originY}%`;
+      zoomImage.style.transform = "scale(2.4)";
+      zoomViewport.classList.replace("cursor-zoom-in", "cursor-zoom-out");
+    } else {
+      zoomImage.style.transform = "";
+      zoomViewport.classList.replace("cursor-zoom-out", "cursor-zoom-in");
+    }
+  });
+
+  zoomClose?.addEventListener("click", closeZoom);
+  zoomModal?.addEventListener("click", (e) => {
+    if (e.target === zoomModal) closeZoom();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeZoom();
   });
 </script>

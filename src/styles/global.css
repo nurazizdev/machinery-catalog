@@ -153,10 +153,10 @@
     @apply !py-3;
   }
 
-  /* Mega-menu: full-bleed panel (positions against the <nav>, not the trigger),
-     pure-CSS height/opacity transition on hover or keyboard focus. */
+  /* Products dropdown: small local panel anchored to the trigger, same
+     shape as the about-menu-panel — a single column list, not a wide grid. */
   .mega-menu-panel {
-    @apply invisible absolute inset-x-0 top-full z-40 grid grid-rows-[minmax(0,0fr)] opacity-0 transition-[grid-template-rows,opacity,visibility] duration-300 ease-out;
+    @apply invisible absolute left-0 top-full z-40 grid grid-rows-[minmax(0,0fr)] opacity-0 transition-[grid-template-rows,opacity,visibility] duration-300 ease-out;
   }
   .group\/nav:hover .mega-menu-panel,
   .group\/nav:focus-within .mega-menu-panel,
