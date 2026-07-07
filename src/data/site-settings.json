@@ -1,15 +1,24 @@
 {
   "phones": [
-    { "display": "+998 93 590 11 22", "href": "tel:+998935901122" },
-    { "display": "+998 93 389 11 22", "href": "tel:+998933891122" }
+    {
+      "display": "+998 93 590 11 22",
+      "href": "tel:+998935901122"
+    },
+    {
+      "display": "+998 93 389 11 22",
+      "href": "tel:+998933891122"
+    }
   ],
   "email": "radiansuz@mail.ru",
   "address": {
-    "uz": "Toshkent shahri, Chilonzor tumani",
-    "ru": "г. Ташкент, Чиланзарский район"
+    "uz": "Toshkent shahri, Chilonzor tumani Bunyodkor shoh ko'chasi 96",
+    "ru": "г. Ташкент, Чиланзарский район проспект Бунёдкор 96"
   },
   "mapsShortUrl": "https://maps.app.goo.gl/Kiv4Z4ZSBZCeXGfF6",
-  "mapsCoords": { "lat": 41.261271, "lng": 69.196083 },
+  "mapsCoords": {
+    "lat": 41.261271,
+    "lng": 69.196083
+  },
   "social": {
     "whatsapp": "https://wa.me/998933236566",
     "youtube": "https://www.youtube.com/@RADIANSUZ",
@@ -17,5 +26,9 @@
     "telegram": "https://t.me/radians_uz"
   },
   "telegramQuoteUrl": "https://t.me/Encyclopedist",
-  "announcement": { "uz": "", "ru": "", "href": "" }
+  "announcement": {
+    "uz": "",
+    "ru": "",
+    "href": ""
+  }
 }
