@@ -41,12 +41,12 @@ const announcement = settings.announcement?.[lang];
     <div class="container-page site-header-inner">
       <div class="flex items-center gap-6 py-2 sm:py-2.5">
         <a href={translatePath("/")} class="flex shrink-0 items-center transition-transform duration-200 hover:scale-[1.03]">
-          <Image src={logo} alt="RADIANS" height={220} class="h-16 w-auto object-contain sm:h-20 lg:h-24" />
+          <Image src={logo} alt="RADIANS" height={290} class="h-[83px] w-auto object-contain sm:h-[104px] lg:h-[125px]" />
         </a>
 
         <div class="flex min-w-0 flex-1 flex-col">
       <div class="flex items-center justify-between gap-6 py-2 sm:py-2.5">
-          <nav class="relative hidden items-center gap-1 lg:flex" aria-label="Main">
+          <nav class="hidden items-center gap-1 lg:flex" aria-label="Main">
             <a href={translatePath("/")} class="nav-link text-base font-semibold text-ink-800">
               {t("nav.home")}
             </a>
@@ -67,20 +67,13 @@ const announcement = settings.announcement?.[lang];
 
               <div class="mega-menu-panel">
                 <div class="border-t border-ink-100 bg-white shadow-card-hover">
-                  <div class="container-page grid grid-cols-3 gap-x-4 gap-y-7 py-8 sm:grid-cols-4 lg:grid-cols-5">
+                  <div class="container-page flex flex-wrap items-center justify-center gap-x-6 gap-y-3 py-6">
                     {categories.map((category) => (
                       <a
                         href={translatePath(`/products/category/${category.slug}`)}
-                        class="group/cat flex flex-col items-center gap-2.5 text-center"
+                        class="whitespace-nowrap font-heading text-xs font-bold leading-snug text-ink-900 transition-colors hover:text-accent-600 sm:text-sm"
                       >
-                        <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-accent-50 text-accent-600 transition-transform duration-200 group-hover/cat:scale-110">
-                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                            <path d={category.icon} stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                          </svg>
-                        </span>
-                        <span class="font-heading text-sm font-bold leading-snug text-ink-900 transition-colors group-hover/cat:text-accent-600">
-                          {category.name[lang]}
-                        </span>
+                        {category.name[lang]}
                       </a>
                     ))}
                   </div>
@@ -94,10 +87,6 @@ const announcement = settings.announcement?.[lang];
                 </div>
               </div>
             </div>
-
-            <a href={translatePath("/applications")} class="nav-link text-base font-semibold text-ink-800">
-              {t("nav.applications")}
-            </a>
 
             <div class="group/about relative" data-menu-group>
               <button
@@ -126,17 +115,6 @@ const announcement = settings.announcement?.[lang];
             <a href={translatePath("/contact")} class="nav-link text-base font-semibold text-ink-800">
               {t("nav.contact")}
             </a>
-
-            <label
-              for="search-toggle"
-              class="nav-link flex cursor-pointer items-center gap-1.5 text-base font-semibold text-ink-800"
-            >
-              <svg width="17" height="17" viewBox="0 0 19 19" fill="none" aria-hidden="true">
-                <circle cx="8.5" cy="8.5" r="6" stroke="currentColor" stroke-width="1.5" />
-                <path d="M13.2 13.2 17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-              </svg>
-              {t("nav.search")}
-            </label>
           </nav>
 
         <!-- Desktop: phone numbers, top-right, bigger -->
@@ -182,8 +160,19 @@ const announcement = settings.announcement?.[lang];
         </div>
       </div>
 
-      <!-- Row 2 (desktop only): socials, language, CTA — under the phones -->
-      <div class="hidden items-center justify-end gap-4 border-t border-ink-100 py-2.5 lg:flex">
+      <!-- Row 2 (desktop only): search, socials, language, CTA — under the phones -->
+      <div class="hidden items-center justify-between gap-4 border-t border-ink-100 py-2.5 lg:flex">
+        <label
+          for="search-toggle"
+          class="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-ink-200 px-3.5 py-1.5 text-sm font-semibold text-ink-700 transition-colors hover:border-accent-400 hover:text-accent-600"
+        >
+          <svg width="16" height="16" viewBox="0 0 19 19" fill="none" aria-hidden="true">
+            <circle cx="8.5" cy="8.5" r="6" stroke="currentColor" stroke-width="1.5" />
+            <path d="M13.2 13.2 17 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          {t("nav.search")}
+        </label>
+
         <div class="flex items-center gap-5">
           <div class="flex items-center gap-3 border-r border-ink-100 pr-5">
             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="icon-chip text-ink-400 hover:text-leaf-600">
@@ -296,9 +285,6 @@ const announcement = settings.announcement?.[lang];
 
       <a href={translatePath("/products")} class="rounded-md px-3 py-3 text-base font-semibold text-accent-600 hover:bg-accent-50">
         {t("nav.allProducts")}
-      </a>
-      <a href={translatePath("/applications")} class="rounded-md px-3 py-3 text-base font-medium text-ink-800 hover:bg-accent-50">
-        {t("nav.applications")}
       </a>
 
       <details class="mobile-accordion">

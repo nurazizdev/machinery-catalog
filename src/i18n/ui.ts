@@ -10,7 +10,6 @@ export const ui = {
     "nav.home": "Bosh sahifa",
     "nav.products": "Uskunalar",
     "nav.allProducts": "Barcha mahsulotlar",
-    "nav.applications": "Qo‘llanilishi",
     "nav.about": "Kompaniya haqida",
     "nav.contact": "Aloqa",
     "nav.viewCategory": "Kategoriyani ko‘rish",
@@ -47,11 +46,6 @@ export const ui = {
     "trust.eyebrow": "Afzalliklar",
     "trust.heading": "Nega aynan RADIANS?",
 
-    "applications.eyebrow": "Sohalar",
-    "applications.heading": "Tarmoq bo‘yicha yechimlar",
-    "applications.subheading":
-      "Farmatsevtika, oziq-ovqat, kosmetika va kimyo sanoati uchun moslashtirilgan liniyalar.",
-
     "watch.eyebrow": "Video",
     "watch.heading": "Amalda ko‘ring",
     "watch.subheading": "Uskunalarimizning real ishlab chiqarishdagi namoyishi.",
@@ -85,7 +79,6 @@ export const ui = {
     "nav.home": "Главная",
     "nav.products": "Продукция",
     "nav.allProducts": "Вся продукция",
-    "nav.applications": "Применение",
     "nav.about": "О компании",
     "nav.contact": "Контакты",
     "nav.viewCategory": "Смотреть категорию",
@@ -121,11 +114,6 @@ export const ui = {
 
     "trust.eyebrow": "Преимущества",
     "trust.heading": "Почему выбирают RADIANS",
-
-    "applications.eyebrow": "Отрасли",
-    "applications.heading": "Отраслевые решения",
-    "applications.subheading":
-      "Линии, адаптированные для фармацевтики, пищевой промышленности, косметики и химии.",
 
     "watch.eyebrow": "Видео",
     "watch.heading": "Смотрите в действии",

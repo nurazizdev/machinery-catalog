@@ -313,30 +313,6 @@ collections:
           - { label: "UZ", name: "uz", widget: "text" }
           - { label: "RU", name: "ru", widget: "text" }
 
-  - name: "industries"
-    label: "Sohalar / Отрасли"
-    label_singular: "Soha"
-    folder: "src/content/industries"
-    create: true
-    delete: true
-    slug: "{{fields.slug}}"
-    identifier_field: slug
-    summary: "{{name.uz}}"
-    fields:
-      - { label: "Slug (o‘zgartirmang, ID sifatida ishlatiladi) / Slug (не менять, используется как ID)", name: "slug", widget: "string" }
-      - label: "Nomi / Название"
-        name: "name"
-        widget: "object"
-        fields:
-          - { label: "UZ", name: "uz", widget: "string" }
-          - { label: "RU", name: "ru", widget: "string" }
-      - label: "Tavsif / Описание"
-        name: "description"
-        widget: "object"
-        fields:
-          - { label: "UZ", name: "uz", widget: "text" }
-          - { label: "RU", name: "ru", widget: "text" }
-
   - name: "collaborators"
     label: "Hamkorlar / Партнёры"
     label_singular: "Hamkor"

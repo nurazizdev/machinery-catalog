@@ -95,15 +95,6 @@ const faqs = defineCollection({
   }),
 });
 
-const industries = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/industries" }),
-  schema: z.object({
-    slug: z.string(),
-    name: z.object({ uz: z.string(), ru: z.string() }),
-    description: z.object({ uz: z.string(), ru: z.string() }),
-  }),
-});
-
 /**
  * Site logo — a single-entry collection (not a "files" JSON doc) purely so it
  * can use the image() helper and get the same src/assets optimization as any
@@ -156,7 +147,6 @@ export const collections = {
   collaborators,
   "hero-slides": heroSlides,
   faqs,
-  industries,
   "category-images": categoryImages,
   branding,
   "video-interstitial": videoInterstitial,
