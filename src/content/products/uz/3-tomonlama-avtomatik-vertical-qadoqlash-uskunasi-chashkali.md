@@ -1,7 +1,7 @@
 ---
 name: 3 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali)
 category: vertical-packing
-featured: false
+featured: true
 shortDescription: 3 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali) — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi.
 mainImage: ../../../assets/products/H932f77c26e6242c28abf93ce6c995ddcI-1.png
 galleryImages:
