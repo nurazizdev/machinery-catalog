@@ -184,6 +184,13 @@ collections:
         i18n: duplicate
         hint: "Kamida 1 ta rasm shart / Минимум 1 фото."
         field: { label: "Rasm / Фото", name: "image", widget: "image" }
+      - label: "Galereya videolari / Видео в галерее"
+        name: "galleryVideos"
+        widget: "list"
+        i18n: duplicate
+        required: false
+        hint: "Ixtiyoriy — rasmlardan keyin qo'shimcha video sifatida ko'rinadi / Необязательно — отображаются как дополнительные слайды после фото."
+        field: { label: "Video fayli / Видеофайл", name: "video", widget: "file", media_folder: "/public/uploads/product-videos", public_folder: "/uploads/product-videos" }
       - label: "Texnik xususiyatlari / Характеристики"
         name: "specs"
         widget: "list"

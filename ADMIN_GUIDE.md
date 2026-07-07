@@ -71,6 +71,9 @@ Unlike before, **UZ and RU are edited in the same form** — no more duplicate e
    - **Qisqa tavsif / Краткое описание** — translatable, one sentence for the card.
    - **Asosiy rasm / Главное фото** — upload once, used on both languages.
    - **Galereya / Галерея** — one or more extra photos, also shared across languages.
+   - **Galereya videolari / Видео в галерее** — optional video file uploads, shown as
+     extra slides after the photos in the gallery viewer (separate from the YouTube
+     **Video** link below, which is a link, not an upload).
    - **Texnik xususiyatlari / Характеристики** — translatable label/value rows.
    - **To'liq tavsif / Полное описание** — translatable, the long page description.
    - **Video** and **Texnik varaq (PDF)** — optional, shared across languages.

@@ -24,6 +24,7 @@ function getYoutubeId(url: string): string | null {
 }
 
 const demoVideoId = product.data.demoVideo ? getYoutubeId(product.data.demoVideo) : null;
+const galleryIndexOffset = (demoVideoId ? 1 : 0) + product.data.galleryImages.length;
 
 const allProducts = await getCollection(lang === "ru" ? "products-ru" : "products-uz");
 const relatedProducts = allProducts
@@ -55,6 +56,11 @@ const relatedProducts = allProducts
               <Image src={image} alt={product.data.name} width={1600} height={1200} class="h-full w-full object-cover" loading={i === 0 ? "eager" : "lazy"} />
             </div>
           ))}
+          {product.data.galleryVideos.map((video, i) => (
+            <div class="gallery-layer absolute inset-0" data-gallery-index={galleryIndexOffset + i} style="opacity:0;">
+              <video src={video} controls class="h-full w-full object-contain bg-ink-900"></video>
+            </div>
+          ))}
 
           <button
             type="button"
@@ -83,6 +89,18 @@ const relatedProducts = allProducts
               data-gallery-index={demoVideoId ? i + 1 : i}
             >
               <Image src={image} alt="" width={120} height={120} class="h-full w-full object-cover" />
+            </button>
+          ))}
+          {product.data.galleryVideos.map((_, i) => (
+            <button
+              type="button"
+              class="gallery-thumb relative flex aspect-square items-center justify-center overflow-hidden rounded-md bg-ink-800 ring-2 ring-transparent"
+              data-gallery-index={galleryIndexOffset + i}
+              aria-label={t("watch.play")}
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="text-white">
+                <path d="M8 5v14l11-7Z" fill="currentColor" />
+              </svg>
             </button>
           ))}
         </div>
@@ -154,6 +172,7 @@ const relatedProducts = allProducts
         layer.style.opacity = layer.dataset.galleryIndex === index ? "1" : "0";
         layer.style.transition = "opacity 300ms ease-out";
         layer.style.zIndex = layer.dataset.galleryIndex === index ? "1" : "0";
+        if (layer.dataset.galleryIndex !== index) layer.querySelector("video")?.pause();
       });
       document.querySelectorAll<HTMLElement>(".gallery-thumb").forEach((t) => {
         t.classList.toggle("ring-accent-600", t === thumb);
