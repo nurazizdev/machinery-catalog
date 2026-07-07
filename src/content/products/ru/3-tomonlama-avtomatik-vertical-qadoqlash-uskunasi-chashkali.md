@@ -31,7 +31,7 @@ specs:
     value: 320 кг
   - label: Размеры оборудования
     value: 1080*850*1750 мм
-demoVideo: https://www.youtube.com/shorts/EquKPWb2psQ
+demoVideo: https://www.youtube.com/shorts/IzltFV7_JHc
 datasheetPdf: ''
 ---
 

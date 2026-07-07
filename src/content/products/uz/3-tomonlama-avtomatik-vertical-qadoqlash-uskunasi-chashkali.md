@@ -31,7 +31,7 @@ specs:
     value: 320 kg
   - label: Uskuna o’lchamlari
     value: 1080*850*1750 mm
-demoVideo: https://www.youtube.com/shorts/EquKPWb2psQ
+demoVideo: https://www.youtube.com/shorts/IzltFV7_JHc
 datasheetPdf: ''
 ---
 
