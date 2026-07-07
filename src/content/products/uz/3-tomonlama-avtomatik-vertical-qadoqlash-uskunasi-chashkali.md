@@ -1,12 +1,13 @@
 ---
 name: 3 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali)
-category: "vertical-packing"
+category: vertical-packing
 featured: false
 shortDescription: 3 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali) — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi.
 mainImage: ../../../assets/products/3-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg
 galleryImages:
   - ../../../assets/products/3-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg
   - ../../../assets/products/image (33).webp
+  - https://www.youtube.com/shorts/IzltFV7_JHc
 specs:
   - label: Model
     value: RS-280-3
