@@ -5,7 +5,6 @@ featured: false
 shortDescription: Трёхсторонний автоматический вертикальный упаковочный автомат (чашечный дозатор) — вертикальный фасовочно-упаковочный автомат для дозирования, наполнения и герметичной запайки сыпучих продуктов (гранулы, порошки, крупы).
 mainImage: ../../../assets/products/3-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg
 galleryImages:
-  - ../../../assets/products/3-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg
   - ''
 specs:
   - label: Модель
