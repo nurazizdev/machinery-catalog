@@ -69,7 +69,9 @@
       "WebFetch(domain:decapcms.org)",
       "Bash(git pull *)",
       "Bash(npm run *)",
-      "Bash(git rm *)"
+      "Bash(git rm *)",
+      "Bash(curl -s https://radians-tools.netlify.app/ -o /tmp/live_home_check.html)",
+      "Read(//tmp/**)"
     ]
   }
 }
