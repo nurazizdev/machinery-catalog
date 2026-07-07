@@ -6,6 +6,8 @@ shortDescription: 3 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali) 
 mainImage: ../../../assets/products/H932f77c26e6242c28abf93ce6c995ddcI-1.png
 galleryImages:
   - ../../../assets/products/H932f77c26e6242c28abf93ce6c995ddcI-1.png
+galleryVideos:
+  - /uploads/product-videos/faotPRCZloaUAaOvgiFw+IzltFV7_JHc.mp4
 specs:
   - label: Model
     value: RS-280-3
