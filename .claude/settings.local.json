@@ -66,7 +66,10 @@
       "Bash(cp \"src/assets/partners/photo_2026-07-06_16-18-57.jpg\" \"public/uploads/collaborators/historia-de-kubra.jpg\")",
       "Bash(cp \"src/assets/partners/photo_2026-07-06_16-19-00.jpg\" \"public/uploads/collaborators/ifoda.jpg\")",
       "Bash(cp \"src/assets/partners/photo_2026-07-06_16-19-02.jpg\" \"public/uploads/collaborators/shchedraya-ferma.jpg\")",
-      "WebFetch(domain:decapcms.org)"
+      "WebFetch(domain:decapcms.org)",
+      "Bash(git pull *)",
+      "Bash(npm run *)",
+      "Bash(git rm *)"
     ]
   }
 }
