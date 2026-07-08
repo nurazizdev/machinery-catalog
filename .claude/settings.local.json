@@ -74,7 +74,16 @@
       "Read(//tmp/**)",
       "Bash(command -v chromium-cli)",
       "Bash(command -v npx)",
-      "Bash(npx chromium-cli *)"
+      "Bash(npx chromium-cli *)",
+      "Bash(netlify --version)",
+      "Bash(curl -sI https://radians-tools.netlify.app/)",
+      "Bash(curl -s https://radians-tools.netlify.app/)",
+      "Bash(curl -s \"https://radians-tools.netlify.app/products/3-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali\")",
+      "Bash(git count-objects *)",
+      "Bash(git rev-list *)",
+      "Bash(git cat-file *)",
+      "Bash(awk '$1==\"blob\"{print $3, $4}')",
+      "Bash(git mv *)"
     ]
   }
 }
