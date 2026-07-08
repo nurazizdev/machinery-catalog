@@ -83,7 +83,8 @@
       "Bash(git rev-list *)",
       "Bash(git cat-file *)",
       "Bash(awk '$1==\"blob\"{print $3, $4}')",
-      "Bash(git mv *)"
+      "Bash(git mv *)",
+      "Bash(grep -rn \"\\\\.\\\\./\\\\.\\\\./\\\\.\\\\./\\\\.\\\\./assets\" src/content/products/)"
     ]
   }
 }
