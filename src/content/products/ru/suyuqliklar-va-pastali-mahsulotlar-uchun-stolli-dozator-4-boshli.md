@@ -2,9 +2,9 @@
 name: "Настольный дозатор для жидких и пастообразных продуктов (4-головочный)"
 category: "filling-machine"
 shortDescription: "Настольный дозатор для жидких и пастообразных продуктов (4-головочный) — настольный дозатор для точной подачи пастообразных и густых продуктов в тару."
-mainImage: "../../../assets/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator-4-boshli.jpg"
+mainImage: "/uploads/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator-4-boshli.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator-4-boshli.jpg"
+  - "/uploads/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator-4-boshli.jpg"
 specs:
   - label: "Модель"
     value: "LFT-1"

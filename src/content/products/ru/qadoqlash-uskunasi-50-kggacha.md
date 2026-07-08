@@ -2,9 +2,9 @@
 name: "Упаковочный автомат для мешков до 50 кг"
 category: "other-machine"
 shortDescription: "Упаковочный автомат для мешков до 50 кг — автоматическое оборудование для специализированных задач упаковки."
-mainImage: "../../../assets/products/qadoqlash-uskunasi-50-kggacha.png"
+mainImage: "/uploads/products/qadoqlash-uskunasi-50-kggacha.png"
 galleryImages:
-  - "../../../assets/products/qadoqlash-uskunasi-50-kggacha.png"
+  - "/uploads/products/qadoqlash-uskunasi-50-kggacha.png"
 specs:
   - label: "Модель"
     value: "FPT-600"

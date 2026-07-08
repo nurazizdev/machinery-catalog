@@ -2,9 +2,9 @@
 name: "Автомат для упаковки порошковых продуктов"
 category: "vertical-packing"
 shortDescription: "Автомат для упаковки порошковых продуктов — автоматическое оборудование для специализированных задач упаковки."
-mainImage: "../../../assets/products/kukunli-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/kukunli-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/kukunli-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/kukunli-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "PM-420"

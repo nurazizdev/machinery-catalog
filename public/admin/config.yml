@@ -155,8 +155,8 @@ collections:
       - { label: "Liniyalar / Линии", field: category, pattern: "production-line" }
       - { label: "Boshqa / Другое", field: category, pattern: "other-machine" }
       - { label: "Tavsiya etilgan / Рекомендуемое", field: featured, pattern: true }
-    media_folder: "../../../assets/products"
-    public_folder: "../../../assets/products"
+    media_folder: "/public/uploads/products"
+    public_folder: "/uploads/products"
     fields:
       - { label: "Nomi / Название", name: "name", widget: "string", i18n: true, hint: "Mahsulot kartochkasi va sahifa sarlavhasida shu ko‘rinadi / Заголовок карточки и страницы." }
       - label: "Kategoriya / Категория"

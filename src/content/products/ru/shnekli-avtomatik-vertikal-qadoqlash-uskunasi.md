@@ -2,9 +2,9 @@
 name: "Вертикальный упаковочный автомат со шнековым дозатором"
 category: "vertical-packing"
 shortDescription: "Вертикальный упаковочный автомат со шнековым дозатором — вертикальный фасовочно-упаковочный автомат для дозирования, наполнения и герметичной запайки сыпучих продуктов (гранулы, порошки, крупы)."
-mainImage: "../../../assets/products/shnekli-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/shnekli-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/shnekli-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/shnekli-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "SC-320"

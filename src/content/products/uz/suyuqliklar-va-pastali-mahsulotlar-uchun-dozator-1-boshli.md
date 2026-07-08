@@ -2,9 +2,9 @@
 name: "Suyuqliklar va pastali mahsulotlar uchun  dozator (1 boshli)"
 category: "filling-machine"
 shortDescription: "Suyuqliklar va pastali mahsulotlar uchun  dozator (1 boshli) — pastasimon va quyuq mahsulotlarni idishga aniq dozada joylashtiruvchi dozalash uskunasi."
-mainImage: "../../../assets/products/suyuqliklar-va-pastali-mahsulotlar-uchun-dozator-1-boshli.jpg"
+mainImage: "/uploads/products/suyuqliklar-va-pastali-mahsulotlar-uchun-dozator-1-boshli.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-va-pastali-mahsulotlar-uchun-dozator-1-boshli.jpg"
+  - "/uploads/products/suyuqliklar-va-pastali-mahsulotlar-uchun-dozator-1-boshli.jpg"
 specs:
   - label: "Model"
     value: "LFM-2"

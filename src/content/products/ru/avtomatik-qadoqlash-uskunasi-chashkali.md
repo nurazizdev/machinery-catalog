@@ -2,9 +2,9 @@
 name: "Автоматический упаковочный автомат (чашечный дозатор)"
 category: "vertical-packing"
 shortDescription: "Автоматический упаковочный автомат (чашечный дозатор) — вертикальный фасовочно-упаковочный автомат для дозирования, наполнения и герметичной запайки сыпучих продуктов (гранулы, порошки, крупы)."
-mainImage: "../../../assets/products/avtomatik-qadoqlash-uskunasi-chashkali.png"
+mainImage: "/uploads/products/avtomatik-qadoqlash-uskunasi-chashkali.png"
 galleryImages:
-  - "../../../assets/products/avtomatik-qadoqlash-uskunasi-chashkali.png"
+  - "/uploads/products/avtomatik-qadoqlash-uskunasi-chashkali.png"
 specs:
   - label: "Модель"
     value: "MC-420"

@@ -2,9 +2,9 @@
 name: "Suyuq va pastali mahsulotlar uchun vertikal dozator (havo bosimi bilan) (VLF-1)"
 category: "filling-machine"
 shortDescription: "Suyuq va pastali mahsulotlar uchun vertikal dozator (havo bosimi bilan) — pastasimon va quyuq mahsulotlarni idishga aniq dozada joylashtiruvchi vertikal dozalash uskunasi."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vlf-1.jpg"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vlf-1.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vlf-1.jpg"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vlf-1.jpg"
 specs:
   - label: "Model"
     value: "VLF-1"

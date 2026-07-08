@@ -2,9 +2,9 @@
 name: "Multifunksiyali avtomatik qadoqlash uskunasi"
 category: "other-machine"
 shortDescription: "Multifunksiyali avtomatik qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
-mainImage: "../../../assets/products/multifunksiyali-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/multifunksiyali-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/multifunksiyali-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/multifunksiyali-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "MF-280"

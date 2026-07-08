@@ -2,9 +2,9 @@
 name: "4 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali)"
 category: "vertical-packing"
 shortDescription: "4 tomonlama avtomatik vertical qadoqlash uskunasi (chashkali) — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
-mainImage: "../../../assets/products/4-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg"
+mainImage: "/uploads/products/4-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg"
 galleryImages:
-  - "../../../assets/products/4-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg"
+  - "/uploads/products/4-tomonlama-avtomatik-vertical-qadoqlash-uskunasi-chashkali.jpg"
 specs:
   - label: "Model"
     value: "RS-260-4"

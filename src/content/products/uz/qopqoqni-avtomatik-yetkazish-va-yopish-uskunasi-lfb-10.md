@@ -2,9 +2,9 @@
 name: "Qopqoqni avtomatik yetkazish va  yopish uskunasi (LFB-10)"
 category: "capping-machine"
 shortDescription: "Qopqoqni avtomatik yetkazish va  yopish uskunasi — qopqoqlarni avtomatik yetkazib berib, idish og‘ziga o‘rnatuvchi va yopuvchi uskuna."
-mainImage: "../../../assets/products/qopqoqni-avtomatik-yetkazish-va-yopish-uskunasi-lfb-10.jpg"
+mainImage: "/uploads/products/qopqoqni-avtomatik-yetkazish-va-yopish-uskunasi-lfb-10.jpg"
 galleryImages:
-  - "../../../assets/products/qopqoqni-avtomatik-yetkazish-va-yopish-uskunasi-lfb-10.jpg"
+  - "/uploads/products/qopqoqni-avtomatik-yetkazish-va-yopish-uskunasi-lfb-10.jpg"
 specs:
   - label: "Model"
     value: "LFB-10"

@@ -2,9 +2,9 @@
 name: "Дозатор для жидких и пастообразных продуктов (с подогревом и миксером)"
 category: "filling-machine"
 shortDescription: "Дозатор для жидких и пастообразных продуктов (с подогревом и миксером) — дозатор для точной подачи пастообразных и густых продуктов в тару."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-qizdirish-va-mikseri-bilan.jpg"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-qizdirish-va-mikseri-bilan.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-qizdirish-va-mikseri-bilan.jpg"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-qizdirish-va-mikseri-bilan.jpg"
 specs:
   - label: "Модель"
     value: "LFA-1"

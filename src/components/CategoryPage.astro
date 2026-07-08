@@ -22,6 +22,9 @@ const products = allProducts.filter((p) => p.data.category === categorySlug);
 
 const categoryImages = await getCollection("category-images");
 const categoryImage = categoryImages.find((entry) => entry.data.slug === categorySlug);
+// categoryImage.data.image is an optimized src/assets import; a product's mainImage
+// fallback is a plain public/ URL string — rendered with a plain <img> below since
+// there's nothing for astro:assets to optimize.
 const bannerImage = categoryImage?.data.image ?? products[0]?.data.mainImage;
 ---
 
@@ -30,7 +33,11 @@ const bannerImage = categoryImage?.data.image ?? products[0]?.data.mainImage;
     <div class:list={["relative h-72 sm:h-96", !bannerImage && "bg-gradient-to-br from-accent-700 to-accent-900"]}>
       <FloatingOverlay hAlign="right" vAlign="center" scrim={bannerImage ? "side" : "none"}>
         {bannerImage && (
-          <Image slot="media" src={bannerImage} alt="" class="absolute inset-0 h-full w-full object-cover" widths={[640, 1024, 1600]} sizes="100vw" loading="eager" />
+          typeof bannerImage === "string" ? (
+            <img slot="media" src={bannerImage} alt="" class="absolute inset-0 h-full w-full object-cover" loading="eager" />
+          ) : (
+            <Image slot="media" src={bannerImage} alt="" class="absolute inset-0 h-full w-full object-cover" widths={[640, 1024, 1600]} sizes="100vw" loading="eager" />
+          )
         )}
         <Fragment slot="content">
           <h1 class="font-heading text-3xl font-extrabold sm:text-5xl">{category.name[lang]}</h1>

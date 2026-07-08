@@ -2,9 +2,9 @@
 name: "Qopqoq yopish uskunasi (aylana shakldagi)"
 category: "capping-machine"
 shortDescription: "Qopqoq yopish uskunasi (aylana shakldagi) — aylanma stol tizimi asosida ishlaydigan, yuqori tezlikda qopqoq burab yopuvchi uskuna."
-mainImage: "../../../assets/products/qopqoq-yopish-uskunasi-aylana-shakldagi.jpg"
+mainImage: "/uploads/products/qopqoq-yopish-uskunasi-aylana-shakldagi.jpg"
 galleryImages:
-  - "../../../assets/products/qopqoq-yopish-uskunasi-aylana-shakldagi.jpg"
+  - "/uploads/products/qopqoq-yopish-uskunasi-aylana-shakldagi.jpg"
 specs:
   - label: "Model"
     value: "HSC-80"

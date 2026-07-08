@@ -2,9 +2,9 @@
 name: "Avtomatik yetkazib beruvchi gorizontal qadoqlash uskunasi (servo motorli)"
 category: "horizontal-packing"
 shortDescription: "Avtomatik yetkazib beruvchi gorizontal qadoqlash uskunasi (servo motorli) — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
-mainImage: "../../../assets/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-servo-motorli.png"
+mainImage: "/uploads/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-servo-motorli.png"
 galleryImages:
-  - "../../../assets/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-servo-motorli.png"
+  - "/uploads/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-servo-motorli.png"
 specs:
   - label: "Model"
     value: "AFP-160"

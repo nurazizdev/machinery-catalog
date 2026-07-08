@@ -2,9 +2,9 @@
 name: "Автомат розлива жидких продуктов (без бункера) (LFM-2)"
 category: "filling-machine"
 shortDescription: "Автомат розлива жидких продуктов (без бункера) (LFM-2) — автомат точного розлива жидких продуктов по таре."
-mainImage: "../../../assets/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-bunkersiz-lfm-2.jpg"
+mainImage: "/uploads/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-bunkersiz-lfm-2.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-bunkersiz-lfm-2.jpg"
+  - "/uploads/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-bunkersiz-lfm-2.jpg"
 specs:
   - label: "Модель"
     value: "LFM-2"

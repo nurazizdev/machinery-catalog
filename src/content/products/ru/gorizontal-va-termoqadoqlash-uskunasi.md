@@ -2,9 +2,9 @@
 name: "Горизонтальный автомат для упаковки и термоусадки"
 category: "thermo-packing"
 shortDescription: "Горизонтальный автомат для упаковки и термоусадки — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
-mainImage: "../../../assets/products/gorizontal-va-termoqadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/gorizontal-va-termoqadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/gorizontal-va-termoqadoqlash-uskunasi.jpg"
+  - "/uploads/products/gorizontal-va-termoqadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "FP-320XS"

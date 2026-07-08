@@ -2,9 +2,9 @@
 name: "Gorizontal va termoqadoqlash uskunasi"
 category: "thermo-packing"
 shortDescription: "Gorizontal va termoqadoqlash uskunasi — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
-mainImage: "../../../assets/products/gorizontal-va-termoqadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/gorizontal-va-termoqadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/gorizontal-va-termoqadoqlash-uskunasi.jpg"
+  - "/uploads/products/gorizontal-va-termoqadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "FP-320XS"

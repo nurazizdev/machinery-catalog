@@ -2,9 +2,9 @@
 name: "Автомат подачи и укупорки крышек (LFB-2)"
 category: "capping-machine"
 shortDescription: "Автомат подачи и укупорки крышек (LFB-2) — автомат для подачи крышек и их автоматической установки на тару."
-mainImage: "../../../assets/products/qopqoqni-avtomatik-yetkazish-va-yopish-uskunasi-lfb-2.jpg"
+mainImage: "/uploads/products/qopqoqni-avtomatik-yetkazish-va-yopish-uskunasi-lfb-2.jpg"
 galleryImages:
-  - "../../../assets/products/qopqoqni-avtomatik-yetkazish-va-yopish-uskunasi-lfb-2.jpg"
+  - "/uploads/products/qopqoqni-avtomatik-yetkazish-va-yopish-uskunasi-lfb-2.jpg"
 specs:
   - label: "Модель"
     value: "LFB-2"

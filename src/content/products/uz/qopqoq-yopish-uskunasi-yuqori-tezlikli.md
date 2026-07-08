@@ -2,9 +2,9 @@
 name: "Qopqoq yopish uskunasi (yuqori tezlikli)"
 category: "capping-machine"
 shortDescription: "Qopqoq yopish uskunasi (yuqori tezlikli) — aylanma stol tizimi asosida ishlaydigan, yuqori tezlikda qopqoq burab yopuvchi uskuna."
-mainImage: "../../../assets/products/qopqoq-yopish-uskunasi-yuqori-tezlikli.jpg"
+mainImage: "/uploads/products/qopqoq-yopish-uskunasi-yuqori-tezlikli.jpg"
 galleryImages:
-  - "../../../assets/products/qopqoq-yopish-uskunasi-yuqori-tezlikli.jpg"
+  - "/uploads/products/qopqoq-yopish-uskunasi-yuqori-tezlikli.jpg"
 specs:
   - label: "Model"
     value: "CM2050"

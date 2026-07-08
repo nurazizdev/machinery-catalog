@@ -2,9 +2,9 @@
 name: "Дозатор для жидких и пастообразных продуктов (одноголовочный)"
 category: "filling-machine"
 shortDescription: "Дозатор для жидких и пастообразных продуктов (одноголовочный) — дозатор для точной подачи пастообразных и густых продуктов в тару."
-mainImage: "../../../assets/products/suyuqliklar-va-pastali-mahsulotlar-uchun-dozator-1-boshli.jpg"
+mainImage: "/uploads/products/suyuqliklar-va-pastali-mahsulotlar-uchun-dozator-1-boshli.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-va-pastali-mahsulotlar-uchun-dozator-1-boshli.jpg"
+  - "/uploads/products/suyuqliklar-va-pastali-mahsulotlar-uchun-dozator-1-boshli.jpg"
 specs:
   - label: "Модель"
     value: "LFM-2"

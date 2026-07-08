@@ -2,9 +2,9 @@
 name: "Avtomatik stickpaket qadoqlash uskunasi"
 category: "vertical-packing"
 shortDescription: "Avtomatik stickpaket qadoqlash uskunasi — suyuq, kukun yoki pastasimon mahsulotlarni tor stik-paketlarga avtomatik qadoqlash uskunasi."
-mainImage: "../../../assets/products/avtomatik-stickpaket-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/avtomatik-stickpaket-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/avtomatik-stickpaket-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/avtomatik-stickpaket-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "SP-220"

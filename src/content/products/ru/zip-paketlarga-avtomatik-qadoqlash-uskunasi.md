@@ -2,9 +2,9 @@
 name: "Автомат для упаковки в пакеты с zip-замком"
 category: "other-machine"
 shortDescription: "Автомат для упаковки в пакеты с zip-замком — автоматическое оборудование для специализированных задач упаковки."
-mainImage: "../../../assets/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "ZP-8R"

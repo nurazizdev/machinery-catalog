@@ -2,9 +2,9 @@
 name: "Автомат для упаковки чая (с бумажным ярлыком)"
 category: "other-machine"
 shortDescription: "Автомат для упаковки чая (с бумажным ярлыком) — специализированный автомат для фасовки чая и других настойных продуктов в фильтр-пакеты."
-mainImage: "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
+mainImage: "/uploads/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
 galleryImages:
-  - "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
+  - "/uploads/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
 specs:
   - label: "Модель"
     value: "TPQ-150"

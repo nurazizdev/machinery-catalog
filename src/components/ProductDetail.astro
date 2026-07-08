@@ -1,5 +1,4 @@
 ---
-import { Image } from "astro:assets";
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import Section from "./Section.astro";
 import RelatedProducts from "./RelatedProducts.astro";
@@ -53,7 +52,7 @@ const relatedProducts = allProducts
           )}
           {product.data.galleryImages.map((image, i) => (
             <div class="gallery-layer absolute inset-0" data-gallery-index={demoVideoId ? i + 1 : i} style={i === 0 && !demoVideoId ? "" : "opacity:0;"}>
-              <Image src={image} alt={product.data.name} width={1600} height={1200} class="h-full w-full object-cover" loading={i === 0 ? "eager" : "lazy"} />
+              <img src={image} alt={product.data.name} width={1600} height={1200} class="h-full w-full object-cover" loading={i === 0 ? "eager" : "lazy"} />
             </div>
           ))}
           {product.data.galleryVideos.map((video, i) => (
@@ -88,7 +87,7 @@ const relatedProducts = allProducts
               class:list={["gallery-thumb aspect-square overflow-hidden rounded-md ring-2", (i === 0 && !demoVideoId) ? "ring-accent-600" : "ring-transparent"]}
               data-gallery-index={demoVideoId ? i + 1 : i}
             >
-              <Image src={image} alt="" width={120} height={120} class="h-full w-full object-cover" />
+              <img src={image} alt="" width={120} height={120} class="h-full w-full object-cover" />
             </button>
           ))}
           {product.data.galleryVideos.map((_, i) => (

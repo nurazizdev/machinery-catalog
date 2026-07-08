@@ -2,9 +2,9 @@
 name: "Автомат розлива густых продуктов (с предварительной запайкой) (LFM-2)"
 category: "filling-machine"
 shortDescription: "Автомат розлива густых продуктов (с предварительной запайкой) (LFM-2) — автомат точного розлива густых и пастообразных продуктов (соусы, кремы, пасты) по таре."
-mainImage: "../../../assets/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopiladigan-lfm-2.png"
+mainImage: "/uploads/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopiladigan-lfm-2.png"
 galleryImages:
-  - "../../../assets/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopiladigan-lfm-2.png"
+  - "/uploads/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopiladigan-lfm-2.png"
 specs:
   - label: "Модель"
     value: "LFM-2"

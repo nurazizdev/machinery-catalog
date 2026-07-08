@@ -2,9 +2,9 @@
 name: "Suyuq va pastali mahsulotlar uchun dozator (havo bosimi bilan)"
 category: "filling-machine"
 shortDescription: "Suyuq va pastali mahsulotlar uchun dozator (havo bosimi bilan) — pastasimon va quyuq mahsulotlarni idishga aniq dozada joylashtiruvchi dozalash uskunasi."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-havo-bosimi-bilan.jpg"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-havo-bosimi-bilan.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-havo-bosimi-bilan.jpg"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-havo-bosimi-bilan.jpg"
 specs:
   - label: "Model"
     value: "LFM-2"

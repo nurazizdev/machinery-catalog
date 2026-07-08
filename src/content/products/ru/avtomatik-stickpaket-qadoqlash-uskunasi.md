@@ -2,9 +2,9 @@
 name: "Автомат для упаковки в стик-пакеты"
 category: "vertical-packing"
 shortDescription: "Автомат для упаковки в стик-пакеты — автомат для фасовки жидких, порошковых или пастообразных продуктов в узкие стик-пакеты."
-mainImage: "../../../assets/products/avtomatik-stickpaket-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/avtomatik-stickpaket-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/avtomatik-stickpaket-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/avtomatik-stickpaket-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "SP-220"

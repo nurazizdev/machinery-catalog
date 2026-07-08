@@ -2,9 +2,9 @@
 name: "Gorizontal qadoqlash uskunasi"
 category: "horizontal-packing"
 shortDescription: "Gorizontal qadoqlash uskunasi — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
-mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi.png"
+mainImage: "/uploads/products/gorizontal-qadoqlash-uskunasi.png"
 galleryImages:
-  - "../../../assets/products/gorizontal-qadoqlash-uskunasi.png"
+  - "/uploads/products/gorizontal-qadoqlash-uskunasi.png"
 specs:
   - label: "Model"
     value: "EFP-250"

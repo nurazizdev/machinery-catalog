@@ -2,9 +2,9 @@
 name: "Автомат для упаковки жидкостей"
 category: "vertical-packing"
 shortDescription: "Автомат для упаковки жидкостей — автоматическое оборудование для специализированных задач упаковки."
-mainImage: "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-3.png"
+mainImage: "/uploads/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-3.png"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-3.png"
+  - "/uploads/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-3.png"
 specs:
   - label: "Модель"
     value: "LFM-420"

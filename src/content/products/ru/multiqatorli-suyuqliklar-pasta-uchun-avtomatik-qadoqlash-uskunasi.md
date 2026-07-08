@@ -2,9 +2,9 @@
 name: "Многорядный автомат для упаковки жидких и пастообразных продуктов"
 category: "vertical-packing"
 shortDescription: "Многорядный автомат для упаковки жидких и пастообразных продуктов — автомат для фасовки жидких, порошковых или пастообразных продуктов в узкие стик-пакеты."
-mainImage: "../../../assets/products/multiqatorli-suyuqliklar-pasta-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/multiqatorli-suyuqliklar-pasta-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/multiqatorli-suyuqliklar-pasta-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/multiqatorli-suyuqliklar-pasta-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "MLP-560"

@@ -2,9 +2,9 @@
 name: "Автомат для упаковки жидкостей (с фотометкой)"
 category: "vertical-packing"
 shortDescription: "Автомат для упаковки жидкостей (с фотометкой) — автоматическое оборудование для специализированных задач упаковки."
-mainImage: "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-fotometkali.jpg"
+mainImage: "/uploads/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-fotometkali.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-fotometkali.jpg"
+  - "/uploads/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-fotometkali.jpg"
 specs:
   - label: "Модель"
     value: "LFM-1000"

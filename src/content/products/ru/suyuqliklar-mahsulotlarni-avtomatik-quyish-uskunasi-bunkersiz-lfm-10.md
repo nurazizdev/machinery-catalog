@@ -2,9 +2,9 @@
 name: "Автомат розлива жидких продуктов (без бункера) (LFM-10)"
 category: "filling-machine"
 shortDescription: "Автомат розлива жидких продуктов (без бункера) (LFM-10) — автомат точного розлива жидких продуктов по таре."
-mainImage: "../../../assets/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-bunkersiz-lfm-10.jpg"
+mainImage: "/uploads/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-bunkersiz-lfm-10.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-bunkersiz-lfm-10.jpg"
+  - "/uploads/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-bunkersiz-lfm-10.jpg"
 specs:
   - label: "Модель"
     value: "LFM-10"

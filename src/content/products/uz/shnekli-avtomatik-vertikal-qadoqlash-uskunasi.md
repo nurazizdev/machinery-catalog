@@ -2,9 +2,9 @@
 name: "Shnekli avtomatik vertikal qadoqlash uskunasi"
 category: "vertical-packing"
 shortDescription: "Shnekli avtomatik vertikal qadoqlash uskunasi — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
-mainImage: "../../../assets/products/shnekli-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/shnekli-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/shnekli-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/shnekli-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "SC-320"

@@ -2,9 +2,9 @@
 name: "Gorizontal qadoqlash uskunasi 320 model"
 category: "horizontal-packing"
 shortDescription: "Gorizontal qadoqlash uskunasi 320 model — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
-mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-320-model.png"
+mainImage: "/uploads/products/gorizontal-qadoqlash-uskunasi-320-model.png"
 galleryImages:
-  - "../../../assets/products/gorizontal-qadoqlash-uskunasi-320-model.png"
+  - "/uploads/products/gorizontal-qadoqlash-uskunasi-320-model.png"
 specs:
   - label: "Model"
     value: "FPT-250"

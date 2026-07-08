@@ -2,9 +2,9 @@
 name: "Qadoqlash uskunasi 50 kggacha"
 category: "other-machine"
 shortDescription: "Qadoqlash uskunasi 50 kggacha — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
-mainImage: "../../../assets/products/qadoqlash-uskunasi-50-kggacha.png"
+mainImage: "/uploads/products/qadoqlash-uskunasi-50-kggacha.png"
 galleryImages:
-  - "../../../assets/products/qadoqlash-uskunasi-50-kggacha.png"
+  - "/uploads/products/qadoqlash-uskunasi-50-kggacha.png"
 specs:
   - label: "Model"
     value: "FPT-600"

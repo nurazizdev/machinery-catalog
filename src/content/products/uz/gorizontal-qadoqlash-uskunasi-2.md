@@ -3,9 +3,9 @@ name: Gorizontal qadoqlash uskunasi
 category: "horizontal-packing"
 featured: false
 shortDescription: Gorizontal qadoqlash uskunasi — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna.
-mainImage: ../../../assets/products/gorizontal-qadoqlash-uskunasi-2.jpg
+mainImage: /uploads/products/gorizontal-qadoqlash-uskunasi-2.jpg
 galleryImages:
-  - ../../../assets/products/gorizontal-qadoqlash-uskunasi-2.jpg
+  - /uploads/products/gorizontal-qadoqlash-uskunasi-2.jpg
 specs:
   - label: Model
     value: RFP-450

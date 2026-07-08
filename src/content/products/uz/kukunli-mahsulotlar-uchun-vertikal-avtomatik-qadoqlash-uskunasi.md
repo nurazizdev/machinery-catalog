@@ -2,9 +2,9 @@
 name: "Kukunli mahsulotlar uchun vertikal avtomatik qadoqlash uskunasi"
 category: "vertical-packing"
 shortDescription: "Kukunli mahsulotlar uchun vertikal avtomatik qadoqlash uskunasi — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
-mainImage: "../../../assets/products/kukunli-mahsulotlar-uchun-vertikal-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/kukunli-mahsulotlar-uchun-vertikal-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/kukunli-mahsulotlar-uchun-vertikal-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/kukunli-mahsulotlar-uchun-vertikal-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "SC-280"

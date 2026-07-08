@@ -2,9 +2,9 @@
 name: "Konveyerli qadoqlash uskunasi"
 category: "other-machine"
 shortDescription: "Konveyerli qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
-mainImage: "../../../assets/products/konveyerli-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/konveyerli-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/konveyerli-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/konveyerli-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "CV-280"

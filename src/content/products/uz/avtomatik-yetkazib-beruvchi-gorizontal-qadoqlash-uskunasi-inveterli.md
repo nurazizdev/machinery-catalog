@@ -2,9 +2,9 @@
 name: "Avtomatik yetkazib beruvchi gorizontal qadoqlash uskunasi ( inveterli)"
 category: "horizontal-packing"
 shortDescription: "Avtomatik yetkazib beruvchi gorizontal qadoqlash uskunasi ( inveterli) — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
-mainImage: "../../../assets/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-inveterli.jpg"
+mainImage: "/uploads/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-inveterli.jpg"
 galleryImages:
-  - "../../../assets/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-inveterli.jpg"
+  - "/uploads/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-inveterli.jpg"
 specs:
   - label: "Model"
     value: "GVT-590"

@@ -2,9 +2,9 @@
 name: "Автоматический вертикальный упаковочный автомат (чашечный дозатор)"
 category: "vertical-packing"
 shortDescription: "Автоматический вертикальный упаковочный автомат (чашечный дозатор) — вертикальный фасовочно-упаковочный автомат для дозирования, наполнения и герметичной запайки сыпучих продуктов (гранулы, порошки, крупы)."
-mainImage: "../../../assets/products/avtomatik-vertical-qadoqlash-uskunasi-chashkali-3.jpg"
+mainImage: "/uploads/products/avtomatik-vertical-qadoqlash-uskunasi-chashkali-3.jpg"
 galleryImages:
-  - "../../../assets/products/avtomatik-vertical-qadoqlash-uskunasi-chashkali-3.jpg"
+  - "/uploads/products/avtomatik-vertical-qadoqlash-uskunasi-chashkali-3.jpg"
 specs:
   - label: "Модель"
     value: "RS-480"

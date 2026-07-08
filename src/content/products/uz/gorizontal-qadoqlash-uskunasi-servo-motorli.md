@@ -2,9 +2,9 @@
 name: "Gorizontal qadoqlash uskunasi servo motorli"
 category: "horizontal-packing"
 shortDescription: "Gorizontal qadoqlash uskunasi servo motorli — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
-mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-servo-motorli.jpg"
+mainImage: "/uploads/products/gorizontal-qadoqlash-uskunasi-servo-motorli.jpg"
 galleryImages:
-  - "../../../assets/products/gorizontal-qadoqlash-uskunasi-servo-motorli.jpg"
+  - "/uploads/products/gorizontal-qadoqlash-uskunasi-servo-motorli.jpg"
 specs:
   - label: "Model"
     value: "FP-250R"

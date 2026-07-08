@@ -2,9 +2,9 @@
 name: "Suyuqliklar mahsulotlarni avtomatik quyish uskunasi (oldi yopilgan) (bunkersiz) (LFB-10)"
 category: "filling-machine"
 shortDescription: "Suyuqliklar mahsulotlarni avtomatik quyish uskunasi (oldi yopilgan) (bunkersiz) — suyuq mahsulotlarni idishlarga aniq hajmda to‘ldiruvchi avtomatik quyish uskunasi."
-mainImage: "../../../assets/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopilgan-bunkersiz-lfb-2.jpg"
+mainImage: "/uploads/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopilgan-bunkersiz-lfb-2.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopilgan-bunkersiz-lfb-2.jpg"
+  - "/uploads/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopilgan-bunkersiz-lfb-2.jpg"
 specs:
   - label: "Model"
     value: "LFB-10"

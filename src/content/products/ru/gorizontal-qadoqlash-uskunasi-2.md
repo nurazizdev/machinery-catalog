@@ -2,9 +2,9 @@
 name: "Горизонтальный упаковочный автомат"
 category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
-mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-2.jpg"
+mainImage: "/uploads/products/gorizontal-qadoqlash-uskunasi-2.jpg"
 galleryImages:
-  - "../../../assets/products/gorizontal-qadoqlash-uskunasi-2.jpg"
+  - "/uploads/products/gorizontal-qadoqlash-uskunasi-2.jpg"
 specs:
   - label: "Модель"
     value: "RFP-450"

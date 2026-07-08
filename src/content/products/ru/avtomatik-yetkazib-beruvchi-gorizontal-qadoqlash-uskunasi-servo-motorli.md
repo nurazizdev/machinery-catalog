@@ -2,9 +2,9 @@
 name: "Горизонтальный упаковочный автомат с автоподачей (сервопривод)"
 category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат с автоподачей (сервопривод) — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
-mainImage: "../../../assets/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-servo-motorli.png"
+mainImage: "/uploads/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-servo-motorli.png"
 galleryImages:
-  - "../../../assets/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-servo-motorli.png"
+  - "/uploads/products/avtomatik-yetkazib-beruvchi-gorizontal-qadoqlash-uskunasi-servo-motorli.png"
 specs:
   - label: "Модель"
     value: "AFP-160"

@@ -2,9 +2,9 @@
 name: "Avtomatik 3 burchakli qadoqlash uskunasi"
 category: "vertical-packing"
 shortDescription: "Avtomatik 3 burchakli qadoqlash uskunasi — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
-mainImage: "../../../assets/products/avtomatik-3-burchakli-qadoqlash-uskunasi.png"
+mainImage: "/uploads/products/avtomatik-3-burchakli-qadoqlash-uskunasi.png"
 galleryImages:
-  - "../../../assets/products/avtomatik-3-burchakli-qadoqlash-uskunasi.png"
+  - "/uploads/products/avtomatik-3-burchakli-qadoqlash-uskunasi.png"
 specs:
   - label: "Model"
     value: "280-3S"

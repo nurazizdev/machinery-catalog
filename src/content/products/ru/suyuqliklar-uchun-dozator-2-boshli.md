@@ -2,9 +2,9 @@
 name: "Дозатор для жидкостей (двухголовочный)"
 category: "filling-machine"
 shortDescription: "Дозатор для жидкостей (двухголовочный) — компактный дозатор для точного розлива жидких продуктов по таре."
-mainImage: "../../../assets/products/suyuqliklar-uchun-dozator-2-boshli.jpg"
+mainImage: "/uploads/products/suyuqliklar-uchun-dozator-2-boshli.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-uchun-dozator-2-boshli.jpg"
+  - "/uploads/products/suyuqliklar-uchun-dozator-2-boshli.jpg"
 specs:
   - label: "Модель"
     value: "LFM-1"

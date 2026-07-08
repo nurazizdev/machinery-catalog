@@ -2,9 +2,9 @@
 name: "Barabanli kapsula qadoqlash uksunasi"
 category: "other-machine"
 shortDescription: "Barabanli kapsula qadoqlash uksunasi — bir martalik dozalar (kofe, ziravor, kimyoviy moddalar)ni germetik kapsula yoki savatchalarga qadoqlaydigan avtomatik uskuna."
-mainImage: "../../../assets/products/barabanli-kapsula-qadoqlash-uksunasi.jpg"
+mainImage: "/uploads/products/barabanli-kapsula-qadoqlash-uksunasi.jpg"
 galleryImages:
-  - "../../../assets/products/barabanli-kapsula-qadoqlash-uksunasi.jpg"
+  - "/uploads/products/barabanli-kapsula-qadoqlash-uksunasi.jpg"
 specs:
   - label: "Model"
     value: "RP-50"

@@ -2,9 +2,9 @@
 name: "Горизонтальный упаковочный автомат, модель 450"
 category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат, модель 450 — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
-mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-450-model.png"
+mainImage: "/uploads/products/gorizontal-qadoqlash-uskunasi-450-model.png"
 galleryImages:
-  - "../../../assets/products/gorizontal-qadoqlash-uskunasi-450-model.png"
+  - "/uploads/products/gorizontal-qadoqlash-uskunasi-450-model.png"
 specs:
   - label: "Модель"
     value: "FPT-350"

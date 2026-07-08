@@ -3,9 +3,9 @@ name: Автомат для упаковки чая (с внутренним и 
 category: vertical-packing
 featured: false
 shortDescription: Автомат для упаковки чая (с внутренним и внешним пакетом) — специализированный автомат для фасовки чая и других настойных продуктов в фильтр-пакеты.
-mainImage: ../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-ichki-va-tashqi-qadoqli.png
+mainImage: /uploads/products/avtomatik-choy-qadoqlash-uskunasi-ichki-va-tashqi-qadoqli.png
 galleryImages:
-  - ../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-ichki-va-tashqi-qadoqli.png
+  - /uploads/products/avtomatik-choy-qadoqlash-uskunasi-ichki-va-tashqi-qadoqli.png
 specs:
   - label: Модель
     value: TPD-150

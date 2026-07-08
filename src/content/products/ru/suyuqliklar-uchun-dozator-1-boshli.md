@@ -2,9 +2,9 @@
 name: "Дозатор для жидкостей (одноголовочный)"
 category: "filling-machine"
 shortDescription: "Дозатор для жидкостей (одноголовочный) — компактный дозатор для точного розлива жидких продуктов по таре."
-mainImage: "../../../assets/products/suyuqliklar-uchun-dozator-1-boshli.jpg"
+mainImage: "/uploads/products/suyuqliklar-uchun-dozator-1-boshli.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-uchun-dozator-1-boshli.jpg"
+  - "/uploads/products/suyuqliklar-uchun-dozator-1-boshli.jpg"
 specs:
   - label: "Модель"
     value: "CCM-130"

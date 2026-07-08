@@ -2,9 +2,9 @@
 name: "Вертикальный дозатор для жидких и пастообразных продуктов (пневматический) (VLA-1)"
 category: "filling-machine"
 shortDescription: "Вертикальный дозатор для жидких и пастообразных продуктов (пневматический) (VLA-1) — вертикальный дозатор для точной подачи пастообразных и густых продуктов в тару."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vla-1.jpg"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vla-1.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vla-1.jpg"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vla-1.jpg"
 specs:
   - label: "Модель"
     value: "VLA-1"

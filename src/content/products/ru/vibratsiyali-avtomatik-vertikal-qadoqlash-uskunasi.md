@@ -2,9 +2,9 @@
 name: "Вертикальный упаковочный автомат с вибрационной подачей"
 category: "vertical-packing"
 shortDescription: "Вертикальный упаковочный автомат с вибрационной подачей — вертикальный фасовочно-упаковочный автомат для дозирования, наполнения и герметичной запайки сыпучих продуктов (гранулы, порошки, крупы)."
-mainImage: "../../../assets/products/vibratsiyali-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/vibratsiyali-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/vibratsiyali-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/vibratsiyali-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "VP-280"

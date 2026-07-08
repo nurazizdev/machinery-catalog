@@ -2,9 +2,9 @@
 name: "Упаковочный автомат с 4 весовыми головками"
 category: "vertical-packing"
 shortDescription: "Упаковочный автомат с 4 весовыми головками — многоголовочный весовой дозатор, точно взвешивающий продукт и подающий его на упаковочную линию."
-mainImage: "../../../assets/products/4-ta-tarozili-avtomatik-qadoqlash-uksunasi.jpg"
+mainImage: "/uploads/products/4-ta-tarozili-avtomatik-qadoqlash-uksunasi.jpg"
 galleryImages:
-  - "../../../assets/products/4-ta-tarozili-avtomatik-qadoqlash-uksunasi.jpg"
+  - "/uploads/products/4-ta-tarozili-avtomatik-qadoqlash-uksunasi.jpg"
 specs:
   - label: "Модель"
     value: "WT-320"

@@ -2,9 +2,9 @@
 name: "Suyuq va pastali mahsulotlar uchun vertikal dozator"
 category: "filling-machine"
 shortDescription: "Suyuq va pastali mahsulotlar uchun vertikal dozator — pastasimon va quyuq mahsulotlarni idishga aniq dozada joylashtiruvchi vertikal dozalash uskunasi."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator.png"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator.png"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator.png"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator.png"
 specs:
   - label: "Model"
     value: "LFH-1"

@@ -2,9 +2,9 @@
 name: "Quyuq(pastali) mahsulotlarni  avtomatik quyish uskunasi (oldi yopiladigan) (LFM-10)"
 category: "filling-machine"
 shortDescription: "Quyuq(pastali) mahsulotlarni  avtomatik quyish uskunasi (oldi yopiladigan) — quyuq va pastasimon mahsulotlarni (souslar, krem, pasta) idishlarga aniqlik bilan to‘ldiruvchi avtomatik uskuna."
-mainImage: "../../../assets/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopiladigan-lfm-10.png"
+mainImage: "/uploads/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopiladigan-lfm-10.png"
 galleryImages:
-  - "../../../assets/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopiladigan-lfm-10.png"
+  - "/uploads/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopiladigan-lfm-10.png"
 specs:
   - label: "Model"
     value: "LFM-10"

@@ -2,9 +2,9 @@
 name: "Multiliniyali (stickpack ) avtomatik qadoqlash uskunasi"
 category: "vertical-packing"
 shortDescription: "Multiliniyali (stickpack ) avtomatik qadoqlash uskunasi — suyuq, kukun yoki pastasimon mahsulotlarni tor stik-paketlarga avtomatik qadoqlash uskunasi."
-mainImage: "../../../assets/products/multiliniyali-stickpack-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/multiliniyali-stickpack-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/multiliniyali-stickpack-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/multiliniyali-stickpack-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "MLS-480"

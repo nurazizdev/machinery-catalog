@@ -2,9 +2,9 @@
 name: "Chashkali dozator uskunasi"
 category: "filling-machine"
 shortDescription: "Chashkali dozator uskunasi — kukun yoki granula mahsulotlarni o‘lchov chashkalari yordamida aniq dozalab beruvchi uskuna."
-mainImage: "../../../assets/products/chashkali-dozator-uskunasi.png"
+mainImage: "/uploads/products/chashkali-dozator-uskunasi.png"
 galleryImages:
-  - "../../../assets/products/chashkali-dozator-uskunasi.png"
+  - "/uploads/products/chashkali-dozator-uskunasi.png"
 specs:
   - label: "Model"
     value: "DC-1000"

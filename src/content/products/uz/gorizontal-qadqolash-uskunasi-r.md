@@ -2,9 +2,9 @@
 name: "Gorizontal qadqolash uskunasi – R"
 category: "horizontal-packing"
 shortDescription: "Gorizontal qadqolash uskunasi – R — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
-mainImage: "../../../assets/products/gorizontal-qadqolash-uskunasi-r.jpg"
+mainImage: "/uploads/products/gorizontal-qadqolash-uskunasi-r.jpg"
 galleryImages:
-  - "../../../assets/products/gorizontal-qadqolash-uskunasi-r.jpg"
+  - "/uploads/products/gorizontal-qadqolash-uskunasi-r.jpg"
 specs:
   - label: "Model"
     value: "DC-45"

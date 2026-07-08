@@ -2,9 +2,9 @@
 name: "Suyuq va pastali mahsulotlar uchun dozator (qizdirish va mikseri bilan)"
 category: "filling-machine"
 shortDescription: "Suyuq va pastali mahsulotlar uchun dozator (qizdirish va mikseri bilan) — pastasimon va quyuq mahsulotlarni idishga aniq dozada joylashtiruvchi dozalash uskunasi."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-qizdirish-va-mikseri-bilan.jpg"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-qizdirish-va-mikseri-bilan.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-qizdirish-va-mikseri-bilan.jpg"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-qizdirish-va-mikseri-bilan.jpg"
 specs:
   - label: "Model"
     value: "LFA-1"

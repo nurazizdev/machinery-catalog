@@ -2,9 +2,9 @@
 name: "Автомат для упаковки в капсулы"
 category: "other-machine"
 shortDescription: "Автомат для упаковки в капсулы — автомат для герметичной упаковки разовых доз (кофе, специи, химические составы) в капсулы или корзиночки."
-mainImage: "../../../assets/products/avtomatik-kapsula-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/avtomatik-kapsula-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/avtomatik-kapsula-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/avtomatik-kapsula-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "CP-280"

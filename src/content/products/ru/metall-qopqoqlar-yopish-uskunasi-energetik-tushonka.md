@@ -2,9 +2,9 @@
 name: "Закаточная машина для металлических крышек (тушёнка, энергетики)"
 category: "capping-machine"
 shortDescription: "Закаточная машина для металлических крышек (тушёнка, энергетики) — специализированный автомат для герметичной закатки консервных и других банок металлическими крышками."
-mainImage: "../../../assets/products/metall-qopqoqlar-yopish-uskunasi-energetik-tushonka.jpg"
+mainImage: "/uploads/products/metall-qopqoqlar-yopish-uskunasi-energetik-tushonka.jpg"
 galleryImages:
-  - "../../../assets/products/metall-qopqoqlar-yopish-uskunasi-energetik-tushonka.jpg"
+  - "/uploads/products/metall-qopqoqlar-yopish-uskunasi-energetik-tushonka.jpg"
 specs:
   - label: "Модель"
     value: "HSC-80"

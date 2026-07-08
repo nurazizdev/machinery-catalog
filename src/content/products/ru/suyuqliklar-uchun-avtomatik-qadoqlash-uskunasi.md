@@ -2,9 +2,9 @@
 name: "Автомат для упаковки жидкостей"
 category: "vertical-packing"
 shortDescription: "Автомат для упаковки жидкостей — автоматическое оборудование для специализированных задач упаковки."
-mainImage: "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "LF-320"

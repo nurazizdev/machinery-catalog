@@ -2,9 +2,9 @@
 name: "Avtomatik kapsula qadoqlash uskunasi"
 category: "other-machine"
 shortDescription: "Avtomatik kapsula qadoqlash uskunasi — bir martalik dozalar (kofe, ziravor, kimyoviy moddalar)ni germetik kapsula yoki savatchalarga qadoqlaydigan avtomatik uskuna."
-mainImage: "../../../assets/products/avtomatik-kapsula-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/avtomatik-kapsula-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/avtomatik-kapsula-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/avtomatik-kapsula-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "CP-280"

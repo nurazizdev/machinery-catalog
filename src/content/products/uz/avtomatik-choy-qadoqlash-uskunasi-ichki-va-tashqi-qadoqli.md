@@ -3,9 +3,9 @@ name: Avtomatik choy qadoqlash uskunasi (ichki va tashqi qadoqli)
 category: vertical-packing
 featured: false
 shortDescription: Avtomatik choy qadoqlash uskunasi (ichki va tashqi qadoqli) — choy va boshqa infuzion mahsulotlarni filtr-qog‘ozga avtomatik qadoqlaydigan maxsus uskuna.
-mainImage: ../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-ichki-va-tashqi-qadoqli.png
+mainImage: /uploads/products/avtomatik-choy-qadoqlash-uskunasi-ichki-va-tashqi-qadoqli.png
 galleryImages:
-  - ../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-ichki-va-tashqi-qadoqli.png
+  - /uploads/products/avtomatik-choy-qadoqlash-uskunasi-ichki-va-tashqi-qadoqli.png
 specs:
   - label: Model
     value: TPD-150

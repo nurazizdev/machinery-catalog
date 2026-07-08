@@ -2,9 +2,9 @@
 name: "Автомат для упаковки чая"
 category: "other-machine"
 shortDescription: "Автомат для упаковки чая — специализированный автомат для фасовки чая и других настойных продуктов в фильтр-пакеты."
-mainImage: "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi.png"
+mainImage: "/uploads/products/avtomatik-choy-qadoqlash-uskunasi.png"
 galleryImages:
-  - "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi.png"
+  - "/uploads/products/avtomatik-choy-qadoqlash-uskunasi.png"
 specs:
   - label: "Модель"
     value: "TP-150"

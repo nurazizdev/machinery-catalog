@@ -2,9 +2,9 @@
 name: "Avtomatik vertical qadoqlash uskunasi (chashkali)"
 category: "vertical-packing"
 shortDescription: "Avtomatik vertical qadoqlash uskunasi (chashkali) — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
-mainImage: "../../../assets/products/avtomatik-vertical-qadoqlash-uskunasi-chashkali.png"
+mainImage: "/uploads/products/avtomatik-vertical-qadoqlash-uskunasi-chashkali.png"
 galleryImages:
-  - "../../../assets/products/avtomatik-vertical-qadoqlash-uskunasi-chashkali.png"
+  - "/uploads/products/avtomatik-vertical-qadoqlash-uskunasi-chashkali.png"
 specs:
   - label: "Model"
     value: "RS-280"

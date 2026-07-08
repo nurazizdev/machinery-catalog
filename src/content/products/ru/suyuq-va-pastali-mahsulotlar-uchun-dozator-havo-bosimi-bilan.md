@@ -2,9 +2,9 @@
 name: "Дозатор для жидких и пастообразных продуктов (пневматический)"
 category: "filling-machine"
 shortDescription: "Дозатор для жидких и пастообразных продуктов (пневматический) — дозатор для точной подачи пастообразных и густых продуктов в тару."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-havo-bosimi-bilan.jpg"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-havo-bosimi-bilan.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-havo-bosimi-bilan.jpg"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-havo-bosimi-bilan.jpg"
 specs:
   - label: "Модель"
     value: "LFM-2"

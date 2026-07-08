@@ -14,13 +14,18 @@ import { glob } from "astro/loaders";
 // so leaving an optional field blank in the CMS never fails the content build.
 const blankToUndefined = (value: unknown) => (value === "" ? undefined : value);
 
-const productSchema = ({ image }: { image: () => z.ZodType<ImageMetadata> }) =>
+const productSchema = () =>
   z.object({
     name: z.string(),
     category: z.string(), // slug from src/data/categories.ts
     shortDescription: z.string(),
-    mainImage: image(),
-    galleryImages: z.array(image()).min(1),
+    // Plain public/ URLs, not the image() helper: the admin CMS repeatedly wrote
+    // broken relative paths for these two fields (off-by-one ../ depth against
+    // src/content/products/<locale>/), breaking the Netlify build. Root-relative
+    // strings have no relative depth to get wrong. Trade-off: no Astro image
+    // optimization (resize/webp conversion) for product photos.
+    mainImage: z.string(),
+    galleryImages: z.array(z.string()).min(1),
     galleryVideos: z.array(z.string()).default([]), // uploaded video files under public/uploads, shown as extra gallery slides after the photos
     demoVideo: z.preprocess(blankToUndefined, z.string().url().optional()), // YouTube URL, shown as the first gallery item when present
     specs: z.array(

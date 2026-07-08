@@ -2,9 +2,9 @@
 name: "Metall qopqoqlar yopish uskunasi (energetik, tushonka)"
 category: "capping-machine"
 shortDescription: "Metall qopqoqlar yopish uskunasi (energetik, tushonka) — konserva va boshqa metall qopqoqli idishlarni germetik zichlab yopuvchi maxsus uskuna."
-mainImage: "../../../assets/products/metall-qopqoqlar-yopish-uskunasi-energetik-tushonka.jpg"
+mainImage: "/uploads/products/metall-qopqoqlar-yopish-uskunasi-energetik-tushonka.jpg"
 galleryImages:
-  - "../../../assets/products/metall-qopqoqlar-yopish-uskunasi-energetik-tushonka.jpg"
+  - "/uploads/products/metall-qopqoqlar-yopish-uskunasi-energetik-tushonka.jpg"
 specs:
   - label: "Model"
     value: "HSC-80"

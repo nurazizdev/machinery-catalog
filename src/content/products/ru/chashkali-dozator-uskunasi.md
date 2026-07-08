@@ -2,9 +2,9 @@
 name: "Чашечный объёмный дозатор"
 category: "filling-machine"
 shortDescription: "Чашечный объёмный дозатор — дозатор объёмного типа, отмеряющий порошковые или гранулированные продукты с помощью мерных стаканов."
-mainImage: "../../../assets/products/chashkali-dozator-uskunasi.png"
+mainImage: "/uploads/products/chashkali-dozator-uskunasi.png"
 galleryImages:
-  - "../../../assets/products/chashkali-dozator-uskunasi.png"
+  - "/uploads/products/chashkali-dozator-uskunasi.png"
 specs:
   - label: "Модель"
     value: "DC-1000"

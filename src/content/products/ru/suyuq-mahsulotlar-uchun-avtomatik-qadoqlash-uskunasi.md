@@ -2,9 +2,9 @@
 name: "Автомат для упаковки жидких продуктов"
 category: "vertical-packing"
 shortDescription: "Автомат для упаковки жидких продуктов — автоматическое оборудование для специализированных задач упаковки."
-mainImage: "../../../assets/products/suyuq-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/suyuq-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/suyuq-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "LQ-240"

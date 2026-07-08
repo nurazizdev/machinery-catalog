@@ -2,9 +2,9 @@
 name: "Упаковочный автомат с многоголовочным весовым дозатором"
 category: "vertical-packing"
 shortDescription: "Упаковочный автомат с многоголовочным весовым дозатором — многоголовочный весовой дозатор, точно взвешивающий продукт и подающий его на упаковочную линию."
-mainImage: "../../../assets/products/koptarozili-avtomatik-qadoqlash-uskunasi-2.jpg"
+mainImage: "/uploads/products/koptarozili-avtomatik-qadoqlash-uskunasi-2.jpg"
 galleryImages:
-  - "../../../assets/products/koptarozili-avtomatik-qadoqlash-uskunasi-2.jpg"
+  - "/uploads/products/koptarozili-avtomatik-qadoqlash-uskunasi-2.jpg"
 specs:
   - label: "Модель"
     value: "MWP-420"

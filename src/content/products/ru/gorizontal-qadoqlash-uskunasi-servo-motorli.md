@@ -2,9 +2,9 @@
 name: "Горизонтальный упаковочный автомат с сервоприводом"
 category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат с сервоприводом — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
-mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-servo-motorli.jpg"
+mainImage: "/uploads/products/gorizontal-qadoqlash-uskunasi-servo-motorli.jpg"
 galleryImages:
-  - "../../../assets/products/gorizontal-qadoqlash-uskunasi-servo-motorli.jpg"
+  - "/uploads/products/gorizontal-qadoqlash-uskunasi-servo-motorli.jpg"
 specs:
   - label: "Модель"
     value: "FP-250R"

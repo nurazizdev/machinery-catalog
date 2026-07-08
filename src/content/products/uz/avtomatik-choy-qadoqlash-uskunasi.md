@@ -2,9 +2,9 @@
 name: "Avtomatik choy qadoqlash uskunasi"
 category: "other-machine"
 shortDescription: "Avtomatik choy qadoqlash uskunasi — choy va boshqa infuzion mahsulotlarni filtr-qog‘ozga avtomatik qadoqlaydigan maxsus uskuna."
-mainImage: "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi.png"
+mainImage: "/uploads/products/avtomatik-choy-qadoqlash-uskunasi.png"
 galleryImages:
-  - "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi.png"
+  - "/uploads/products/avtomatik-choy-qadoqlash-uskunasi.png"
 specs:
   - label: "Model"
     value: "TP-150"

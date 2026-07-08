@@ -2,9 +2,9 @@
 name: "Настольный дозатор для жидких и пастообразных продуктов"
 category: "filling-machine"
 shortDescription: "Настольный дозатор для жидких и пастообразных продуктов — настольный дозатор для точной подачи пастообразных и густых продуктов в тару."
-mainImage: "../../../assets/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator.png"
+mainImage: "/uploads/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator.png"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator.png"
+  - "/uploads/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator.png"
 specs:
   - label: "Модель"
     value: "LFM-2B"

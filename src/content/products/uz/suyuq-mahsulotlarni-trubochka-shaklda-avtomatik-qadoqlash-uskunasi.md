@@ -2,9 +2,9 @@
 name: "Suyuq mahsulotlarni trubochka shaklda avtomatik qadoqlash uskunasi"
 category: "vertical-packing"
 shortDescription: "Suyuq mahsulotlarni trubochka shaklda avtomatik qadoqlash uskunasi — suyuq, kukun yoki pastasimon mahsulotlarni tor stik-paketlarga avtomatik qadoqlash uskunasi."
-mainImage: "../../../assets/products/suyuq-mahsulotlarni-trubochka-shaklda-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/suyuq-mahsulotlarni-trubochka-shaklda-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-mahsulotlarni-trubochka-shaklda-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/suyuq-mahsulotlarni-trubochka-shaklda-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "TB-160"

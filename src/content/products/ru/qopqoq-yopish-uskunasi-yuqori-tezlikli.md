@@ -2,9 +2,9 @@
 name: "Укупорочная машина (высокоскоростная)"
 category: "capping-machine"
 shortDescription: "Укупорочная машина (высокоскоростная) — ротационный автомат для закручивания и герметичного закрытия крышек с высокой скоростью."
-mainImage: "../../../assets/products/qopqoq-yopish-uskunasi-yuqori-tezlikli.jpg"
+mainImage: "/uploads/products/qopqoq-yopish-uskunasi-yuqori-tezlikli.jpg"
 galleryImages:
-  - "../../../assets/products/qopqoq-yopish-uskunasi-yuqori-tezlikli.jpg"
+  - "/uploads/products/qopqoq-yopish-uskunasi-yuqori-tezlikli.jpg"
 specs:
   - label: "Модель"
     value: "CM2050"

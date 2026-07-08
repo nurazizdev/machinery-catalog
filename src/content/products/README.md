@@ -15,8 +15,8 @@ Use one of the 10 existing categories (see `src/data/categories.ts`):
 
 ## 2. Add your images
 
-Drop the product's photos into `src/assets/products/`. Any filename is fine,
-just keep it readable (e.g. `rds-xy100-front.jpg`).
+Drop the product's photos into `public/uploads/products/`. Any filename is
+fine, just keep it readable (e.g. `rds-xy100-front.jpg`).
 
 ## 3. Create the product file(s)
 
@@ -38,10 +38,10 @@ fields are:
 name: "Product name shown on the page"
 category: "filling-machine" # must match one of the 10 category slugs above
 shortDescription: "One sentence shown on cards and previews."
-mainImage: "../../../assets/products/your-image.jpg"
+mainImage: "/uploads/products/your-image.jpg"
 galleryImages:
-  - "../../../assets/products/your-image.jpg"
-  - "../../../assets/products/your-image-2.jpg" # add as many as you have
+  - "/uploads/products/your-image.jpg"
+  - "/uploads/products/your-image-2.jpg" # add as many as you have
 demoVideo: "https://youtu.be/xxxxxxxxxxx" # optional — YouTube link, shown first in the gallery
 specs:
   - label: "Model"

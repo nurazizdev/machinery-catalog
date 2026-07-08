@@ -2,9 +2,9 @@
 name: "Автомат розлива жидких продуктов (с предварительной запайкой, без бункера) (LFB-2)"
 category: "filling-machine"
 shortDescription: "Автомат розлива жидких продуктов (с предварительной запайкой, без бункера) (LFB-2) — автомат точного розлива жидких продуктов по таре."
-mainImage: "../../../assets/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopilgan-bunkersiz-lfb.jpg"
+mainImage: "/uploads/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopilgan-bunkersiz-lfb.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopilgan-bunkersiz-lfb.jpg"
+  - "/uploads/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-oldi-yopilgan-bunkersiz-lfb.jpg"
 specs:
   - label: "Модель"
     value: "LFB-2"

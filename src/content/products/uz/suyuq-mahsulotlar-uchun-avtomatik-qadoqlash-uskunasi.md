@@ -2,9 +2,9 @@
 name: "Suyuq mahsulotlar uchun avtomatik qadoqlash uskunasi"
 category: "vertical-packing"
 shortDescription: "Suyuq mahsulotlar uchun avtomatik qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
-mainImage: "../../../assets/products/suyuq-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/suyuq-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/suyuq-mahsulotlar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "LQ-240"

@@ -2,9 +2,9 @@
 name: "Горизонтальный упаковочный автомат"
 category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
-mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi.png"
+mainImage: "/uploads/products/gorizontal-qadoqlash-uskunasi.png"
 galleryImages:
-  - "../../../assets/products/gorizontal-qadoqlash-uskunasi.png"
+  - "/uploads/products/gorizontal-qadoqlash-uskunasi.png"
 specs:
   - label: "Модель"
     value: "EFP-250"

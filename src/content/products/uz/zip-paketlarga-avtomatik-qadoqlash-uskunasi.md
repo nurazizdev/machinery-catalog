@@ -2,9 +2,9 @@
 name: "ZIP paketlarga avtomatik qadoqlash uskunasi"
 category: "other-machine"
 shortDescription: "ZIP paketlarga avtomatik qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
-mainImage: "../../../assets/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/zip-paketlarga-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "ZP-8R"

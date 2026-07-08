@@ -2,9 +2,9 @@
 name: "Suyuq va pastali mahsulotlar uchun dozator (mikserli)"
 category: "filling-machine"
 shortDescription: "Suyuq va pastali mahsulotlar uchun dozator (mikserli) — pastasimon va quyuq mahsulotlarni idishga aniq dozada joylashtiruvchi dozalash uskunasi."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-mikserli.jpg"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-mikserli.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-mikserli.jpg"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-mikserli.jpg"
 specs:
   - label: "Model"
     value: "LFT-4"

@@ -2,9 +2,9 @@
 name: "Вертикальный дозатор для жидких и пастообразных продуктов"
 category: "filling-machine"
 shortDescription: "Вертикальный дозатор для жидких и пастообразных продуктов — вертикальный дозатор для точной подачи пастообразных и густых продуктов в тару."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator.png"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator.png"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator.png"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator.png"
 specs:
   - label: "Модель"
     value: "LFH-1"

@@ -2,9 +2,9 @@
 name: "Kukunli mahulotlarni to’ldirish, qopqoq yopish va folga yopishtirish uskunasi  3 tasi  1 da"
 category: "production-line"
 shortDescription: "Kukunli mahulotlarni to’ldirish, qopqoq yopish va folga yopishtirish uskunasi  3 tasi  1 da — bitta liniyada idishni to‘ldirish, qopqoq o‘rnatish va folga bilan muhrlashni bajaradigan 3-in-1 kombinatsiyalangan uskuna."
-mainImage: "../../../assets/products/kukunli-mahulotlarni-toldirish-qopqoq-yopish-va-folga-yopishtirish-uskunasi-3.jpg"
+mainImage: "/uploads/products/kukunli-mahulotlarni-toldirish-qopqoq-yopish-va-folga-yopishtirish-uskunasi-3.jpg"
 galleryImages:
-  - "../../../assets/products/kukunli-mahulotlarni-toldirish-qopqoq-yopish-va-folga-yopishtirish-uskunasi-3.jpg"
+  - "/uploads/products/kukunli-mahulotlarni-toldirish-qopqoq-yopish-va-folga-yopishtirish-uskunasi-3.jpg"
 specs:
   - label: "Model"
     value: "SC-30"

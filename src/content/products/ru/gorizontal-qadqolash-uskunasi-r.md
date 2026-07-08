@@ -2,9 +2,9 @@
 name: "Горизонтальный упаковочный автомат — R"
 category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат — R — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
-mainImage: "../../../assets/products/gorizontal-qadqolash-uskunasi-r.jpg"
+mainImage: "/uploads/products/gorizontal-qadqolash-uskunasi-r.jpg"
 galleryImages:
-  - "../../../assets/products/gorizontal-qadqolash-uskunasi-r.jpg"
+  - "/uploads/products/gorizontal-qadqolash-uskunasi-r.jpg"
 specs:
   - label: "Модель"
     value: "DC-45"

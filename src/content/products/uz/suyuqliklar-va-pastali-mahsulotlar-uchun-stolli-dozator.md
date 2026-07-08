@@ -2,9 +2,9 @@
 name: "Suyuqliklar va pastali mahsulotlar uchun  stolli dozator"
 category: "filling-machine"
 shortDescription: "Suyuqliklar va pastali mahsulotlar uchun  stolli dozator — pastasimon va quyuq mahsulotlarni idishga aniq dozada joylashtiruvchi stol usti dozalash uskunasi."
-mainImage: "../../../assets/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator.png"
+mainImage: "/uploads/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator.png"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator.png"
+  - "/uploads/products/suyuqliklar-va-pastali-mahsulotlar-uchun-stolli-dozator.png"
 specs:
   - label: "Model"
     value: "LFM-2B"

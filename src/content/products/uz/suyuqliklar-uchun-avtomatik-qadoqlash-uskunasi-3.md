@@ -2,9 +2,9 @@
 name: "Suyuqliklar uchun avtomatik qadoqlash uskunasi"
 category: "vertical-packing"
 shortDescription: "Suyuqliklar uchun avtomatik qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
-mainImage: "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-3.png"
+mainImage: "/uploads/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-3.png"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-3.png"
+  - "/uploads/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi-3.png"
 specs:
   - label: "Model"
     value: "LFM-420"

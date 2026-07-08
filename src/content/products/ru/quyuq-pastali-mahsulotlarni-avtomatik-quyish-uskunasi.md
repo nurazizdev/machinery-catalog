@@ -2,9 +2,9 @@
 name: "Автомат розлива густых (пастообразных) продуктов"
 category: "filling-machine"
 shortDescription: "Автомат розлива густых (пастообразных) продуктов — автомат точного розлива густых и пастообразных продуктов (соусы, кремы, пасты) по таре."
-mainImage: "../../../assets/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi.png"
+mainImage: "/uploads/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi.png"
 galleryImages:
-  - "../../../assets/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi.png"
+  - "/uploads/products/quyuq-pastali-mahsulotlarni-avtomatik-quyish-uskunasi.png"
 specs:
   - label: "Модель"
     value: "RFP-600"

@@ -2,9 +2,9 @@
 name: "Suyuqliklar uchun avtomatik qadoqlash uskunasi"
 category: "vertical-packing"
 shortDescription: "Suyuqliklar uchun avtomatik qadoqlash uskunasi — maxsus qadoqlash vazifalari uchun mo‘ljallangan avtomatik uskuna."
-mainImage: "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/suyuqliklar-uchun-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "LF-320"

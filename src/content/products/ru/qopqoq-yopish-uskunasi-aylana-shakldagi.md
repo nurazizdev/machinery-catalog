@@ -2,9 +2,9 @@
 name: "Укупорочная машина (роторного типа)"
 category: "capping-machine"
 shortDescription: "Укупорочная машина (роторного типа) — ротационный автомат для закручивания и герметичного закрытия крышек с высокой скоростью."
-mainImage: "../../../assets/products/qopqoq-yopish-uskunasi-aylana-shakldagi.jpg"
+mainImage: "/uploads/products/qopqoq-yopish-uskunasi-aylana-shakldagi.jpg"
 galleryImages:
-  - "../../../assets/products/qopqoq-yopish-uskunasi-aylana-shakldagi.jpg"
+  - "/uploads/products/qopqoq-yopish-uskunasi-aylana-shakldagi.jpg"
 specs:
   - label: "Модель"
     value: "HSC-80"

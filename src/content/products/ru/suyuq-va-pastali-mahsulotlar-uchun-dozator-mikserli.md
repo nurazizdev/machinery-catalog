@@ -2,9 +2,9 @@
 name: "Дозатор для жидких и пастообразных продуктов (с миксером)"
 category: "filling-machine"
 shortDescription: "Дозатор для жидких и пастообразных продуктов (с миксером) — дозатор для точной подачи пастообразных и густых продуктов в тару."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-mikserli.jpg"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-mikserli.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-mikserli.jpg"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-dozator-mikserli.jpg"
 specs:
   - label: "Модель"
     value: "LFT-4"

@@ -2,9 +2,9 @@
 name: "Вертикальный дозатор для жидких и пастообразных продуктов (пневматический) (VLF-1)"
 category: "filling-machine"
 shortDescription: "Вертикальный дозатор для жидких и пастообразных продуктов (пневматический) (VLF-1) — вертикальный дозатор для точной подачи пастообразных и густых продуктов в тару."
-mainImage: "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vlf-1.jpg"
+mainImage: "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vlf-1.jpg"
 galleryImages:
-  - "../../../assets/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vlf-1.jpg"
+  - "/uploads/products/suyuq-va-pastali-mahsulotlar-uchun-vertikal-dozator-havo-bosimi-bilan-vlf-1.jpg"
 specs:
   - label: "Модель"
     value: "VLF-1"

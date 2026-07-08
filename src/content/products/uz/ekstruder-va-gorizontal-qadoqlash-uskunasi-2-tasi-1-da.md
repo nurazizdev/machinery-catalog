@@ -2,9 +2,9 @@
 name: "Ekstruder va gorizontal qadoqlash uskunasi 2 tasi 1 da"
 category: "production-line"
 shortDescription: "Ekstruder va gorizontal qadoqlash uskunasi 2 tasi 1 da — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna."
-mainImage: "../../../assets/products/ekstruder-va-gorizontal-qadoqlash-uskunasi-2-tasi-1-da.jpg"
+mainImage: "/uploads/products/ekstruder-va-gorizontal-qadoqlash-uskunasi-2-tasi-1-da.jpg"
 galleryImages:
-  - "../../../assets/products/ekstruder-va-gorizontal-qadoqlash-uskunasi-2-tasi-1-da.jpg"
+  - "/uploads/products/ekstruder-va-gorizontal-qadoqlash-uskunasi-2-tasi-1-da.jpg"
 specs:
   - label: "Model"
     value: "DTP-32"

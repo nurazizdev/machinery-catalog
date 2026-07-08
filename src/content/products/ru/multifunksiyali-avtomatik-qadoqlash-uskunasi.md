@@ -2,9 +2,9 @@
 name: "Многофункциональный упаковочный автомат"
 category: "other-machine"
 shortDescription: "Многофункциональный упаковочный автомат — автоматическое оборудование для специализированных задач упаковки."
-mainImage: "../../../assets/products/multifunksiyali-avtomatik-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/multifunksiyali-avtomatik-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/multifunksiyali-avtomatik-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/multifunksiyali-avtomatik-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "MF-280"

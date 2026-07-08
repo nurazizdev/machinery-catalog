@@ -3,9 +3,9 @@ name: Gorizontal qadoqlash uskunasi 250 model
 category: "horizontal-packing"
 featured: false
 shortDescription: Gorizontal qadoqlash uskunasi 250 model — konditer, non mahsulotlari va boshqa qattiq shaklidagi mahsulotlarni gorizontal oqim usulida qadoqlaydigan avtomatik uskuna.
-mainImage: ../../../assets/products/gorizontal-qadoqlash-uskunasi-250-model.jpg
+mainImage: /uploads/products/gorizontal-qadoqlash-uskunasi-250-model.jpg
 galleryImages:
-  - ../../../assets/products/gorizontal-qadoqlash-uskunasi-250-model.jpg
+  - /uploads/products/gorizontal-qadoqlash-uskunasi-250-model.jpg
 specs:
   - label: Model
     value: SCA-30

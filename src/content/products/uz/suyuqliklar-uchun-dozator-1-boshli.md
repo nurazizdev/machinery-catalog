@@ -2,9 +2,9 @@
 name: "Suyuqliklar uchun  dozator (1 boshli)"
 category: "filling-machine"
 shortDescription: "Suyuqliklar uchun  dozator (1 boshli) — suyuq mahsulotlarni idishga aniq dozada quyuvchi kichik hajmli dozalash uskunasi."
-mainImage: "../../../assets/products/suyuqliklar-uchun-dozator-1-boshli.jpg"
+mainImage: "/uploads/products/suyuqliklar-uchun-dozator-1-boshli.jpg"
 galleryImages:
-  - "../../../assets/products/suyuqliklar-uchun-dozator-1-boshli.jpg"
+  - "/uploads/products/suyuqliklar-uchun-dozator-1-boshli.jpg"
 specs:
   - label: "Model"
     value: "CCM-130"

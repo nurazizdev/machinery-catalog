@@ -2,9 +2,9 @@
 name: "Avtomatik choy qadoqlash uskunasi (qog’oz yorlig’i bilan birga)"
 category: "other-machine"
 shortDescription: "Avtomatik choy qadoqlash uskunasi (qog’oz yorlig’i bilan birga) — choy va boshqa infuzion mahsulotlarni filtr-qog‘ozga avtomatik qadoqlaydigan maxsus uskuna."
-mainImage: "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
+mainImage: "/uploads/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
 galleryImages:
-  - "../../../assets/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
+  - "/uploads/products/avtomatik-choy-qadoqlash-uskunasi-qogoz-yorligi-bilan-birga.jpg"
 specs:
   - label: "Model"
     value: "TPQ-150"

@@ -2,9 +2,9 @@
 name: "Vibratsiyali avtomatik vertikal qadoqlash uskunasi"
 category: "vertical-packing"
 shortDescription: "Vibratsiyali avtomatik vertikal qadoqlash uskunasi — granula, kukun, don va boshqa quruq mahsulotlarni avtomatik ravishda o‘lchab, qadoqqa joylab, muhrlaydigan vertikal qadoqlash uskunasi."
-mainImage: "../../../assets/products/vibratsiyali-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/vibratsiyali-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/vibratsiyali-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/vibratsiyali-avtomatik-vertikal-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Model"
     value: "VP-280"

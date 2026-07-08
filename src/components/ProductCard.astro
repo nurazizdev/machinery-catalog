@@ -1,5 +1,4 @@
 ---
-import { Image } from "astro:assets";
 import type { CollectionEntry } from "astro:content";
 import { getCategory } from "../data/categories";
 import { getLangFromUrl, useTranslations, useTranslatedPath } from "../i18n/utils";
@@ -19,7 +18,7 @@ const secondaryImage = product.data.galleryImages[1] ?? product.data.galleryImag
 
 <a href={translatePath(`/products/${product.id}`)} class="product-card card group block overflow-hidden">
   <div class="relative aspect-[4/3] overflow-hidden bg-ink-50">
-    <Image
+    <img
       src={product.data.mainImage}
       alt={product.data.name}
       width={640}
@@ -27,7 +26,7 @@ const secondaryImage = product.data.galleryImages[1] ?? product.data.galleryImag
       class="product-card-img-primary"
       loading="lazy"
     />
-    <Image
+    <img
       src={secondaryImage}
       alt=""
       width={640}

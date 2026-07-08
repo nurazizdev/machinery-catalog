@@ -2,9 +2,9 @@
 name: "Упаковочный автомат с конвейерной подачей"
 category: "other-machine"
 shortDescription: "Упаковочный автомат с конвейерной подачей — автоматическое оборудование для специализированных задач упаковки."
-mainImage: "../../../assets/products/konveyerli-qadoqlash-uskunasi.jpg"
+mainImage: "/uploads/products/konveyerli-qadoqlash-uskunasi.jpg"
 galleryImages:
-  - "../../../assets/products/konveyerli-qadoqlash-uskunasi.jpg"
+  - "/uploads/products/konveyerli-qadoqlash-uskunasi.jpg"
 specs:
   - label: "Модель"
     value: "CV-280"

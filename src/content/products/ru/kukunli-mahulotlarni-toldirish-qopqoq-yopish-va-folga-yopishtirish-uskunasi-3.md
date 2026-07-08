@@ -2,9 +2,9 @@
 name: "Автомат «3 в 1»: наполнение порошком, укупорка и запайка фольгой"
 category: "production-line"
 shortDescription: "Автомат «3 в 1»: наполнение порошком, укупорка и запайка фольгой — комбинированный автомат «3 в 1», выполняющий наполнение тары, закрытие крышкой и запайку фольгой на одной линии."
-mainImage: "../../../assets/products/kukunli-mahulotlarni-toldirish-qopqoq-yopish-va-folga-yopishtirish-uskunasi-3.jpg"
+mainImage: "/uploads/products/kukunli-mahulotlarni-toldirish-qopqoq-yopish-va-folga-yopishtirish-uskunasi-3.jpg"
 galleryImages:
-  - "../../../assets/products/kukunli-mahulotlarni-toldirish-qopqoq-yopish-va-folga-yopishtirish-uskunasi-3.jpg"
+  - "/uploads/products/kukunli-mahulotlarni-toldirish-qopqoq-yopish-va-folga-yopishtirish-uskunasi-3.jpg"
 specs:
   - label: "Модель"
     value: "SC-30"

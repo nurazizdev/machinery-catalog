@@ -2,9 +2,9 @@
 name: "Горизонтальный упаковочный автомат, модель 250"
 category: "horizontal-packing"
 shortDescription: "Горизонтальный упаковочный автомат, модель 250 — горизонтальный флоу-пак автомат для упаковки кондитерских, хлебобулочных и других штучных изделий."
-mainImage: "../../../assets/products/gorizontal-qadoqlash-uskunasi-250-model.jpg"
+mainImage: "/uploads/products/gorizontal-qadoqlash-uskunasi-250-model.jpg"
 galleryImages:
-  - "../../../assets/products/gorizontal-qadoqlash-uskunasi-250-model.jpg"
+  - "/uploads/products/gorizontal-qadoqlash-uskunasi-250-model.jpg"
 specs:
   - label: "Модель"
     value: "SCA-30"
