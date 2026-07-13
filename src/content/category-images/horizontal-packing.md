@@ -1,4 +1,4 @@
 ---
-slug: "horizontal-packing"
-image: "../../assets/products/gorizontal-qadoqlash-uskunasi-450-model.png"
+slug: horizontal-packing
+image: ../../assets/category-images/Gemini_Generated_Image_gbnzzzgbnzzzgbnz.png
 ---
