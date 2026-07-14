@@ -1,4 +1,4 @@
 ---
-slug: "filling-machine"
-image: "../../assets/products/suyuqliklar-mahsulotlarni-avtomatik-quyish-uskunasi-bunkersiz-lfm-10.jpg"
+slug: filling-machine
+image: ../../assets/category-images/Gemini_Generated_Image_y8zuhuy8zuhuy8zu.png
 ---
