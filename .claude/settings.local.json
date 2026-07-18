@@ -84,7 +84,11 @@
       "Bash(git cat-file *)",
       "Bash(awk '$1==\"blob\"{print $3, $4}')",
       "Bash(git mv *)",
-      "Bash(grep -rn \"\\\\.\\\\./\\\\.\\\\./\\\\.\\\\./\\\\.\\\\./assets\" src/content/products/)"
+      "Bash(grep -rn \"\\\\.\\\\./\\\\.\\\\./\\\\.\\\\./\\\\.\\\\./assets\" src/content/products/)",
+      "Bash(curl -s \"https://dns.google/resolve?name=radiance.uz&type=CAA\")",
+      "Bash(curl -s \"https://dns.google/resolve?name=radiance.uz&type=NS\")",
+      "Bash(curl -4 -s \"https://dns.google/resolve?name=radiance.uz&type=CAA\")",
+      "Bash(curl -4 -s \"https://dns.google/resolve?name=radiance.uz&type=NS\")"
     ]
   }
 }
