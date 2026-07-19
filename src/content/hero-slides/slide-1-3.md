@@ -9,7 +9,7 @@ subtext:
 ctaLabel:
   uz: Malumot olish uchun
   ru: Подробный
-ctaHref: .https://radiance.uz/about/
+ctaHref: https://radiance.uz/about/
 image: ../../assets/hero/IMG_1110.PNG
 video: ''
 ---
