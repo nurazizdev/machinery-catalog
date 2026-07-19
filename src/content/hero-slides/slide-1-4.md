@@ -1,5 +1,5 @@
 ---
-order: 1
+order: 2
 headline:
   uz: Vertikal qadoqlash uskunasi
   ru: Оборудование для вертикальной упаковки
