@@ -10,6 +10,6 @@ ctaLabel:
   uz: Uskunalarni ko'rish
   ru: Посмотреть оборудование
 ctaHref: https://radiance.uz/products/category/vertical-packing/
-image: ../../assets/hero/Gemini_Generated_Image_pnirlopnirlopnir.png
+image: ../../assets/hero/Gemini_Generated_Image_sx609hsx609hsx60.png
 video: ''
 ---
