@@ -7,6 +7,7 @@ mainImage: /uploads/products/Hb53be07d8b5849ada4e36617fe84fdd7T.jpg
 galleryImages:
   - /uploads/products/4-ta-tarozili-avtomatik-qadoqlash-uksunasi.jpg
   - ''
+  - ''
 galleryVideos: []
 specs:
   - label: Модель

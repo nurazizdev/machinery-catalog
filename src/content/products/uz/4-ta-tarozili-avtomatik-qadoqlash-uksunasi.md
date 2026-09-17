@@ -5,8 +5,9 @@ featured: false
 shortDescription: 4 ta tarozili avtomatik qadoqlash uksunasi — bir nechta tarozi boshchasi yordamida mahsulotni yuqori aniqlik bilan o‘lchab, qadoqlash liniyasiga uzatuvchi ko‘ptarozili dozalash uskunasi.
 mainImage: /uploads/products/Hb53be07d8b5849ada4e36617fe84fdd7T.jpg
 galleryImages:
-  - /uploads/products/He041aebc4bd641f48d725e6da66ebdd5j.jpg
+  - /uploads/products/Hb53be07d8b5849ada4e36617fe84fdd7T.jpg
   - /uploads/products/H738f9a79fdd84a7a8c284e683ad7ab3ff.jpg
+  - /uploads/products/He041aebc4bd641f48d725e6da66ebdd5j.jpg
 galleryVideos: []
 specs:
   - label: Model
