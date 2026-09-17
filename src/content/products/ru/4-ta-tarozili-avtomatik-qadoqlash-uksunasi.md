@@ -1,30 +1,34 @@
 ---
-name: "Упаковочный автомат с 4 весовыми головками"
-category: "vertical-packing"
-shortDescription: "Упаковочный автомат с 4 весовыми головками — многоголовочный весовой дозатор, точно взвешивающий продукт и подающий его на упаковочную линию."
-mainImage: "/uploads/products/4-ta-tarozili-avtomatik-qadoqlash-uksunasi.jpg"
-galleryImages:
-  - "/uploads/products/4-ta-tarozili-avtomatik-qadoqlash-uksunasi.jpg"
-specs:
-  - label: "Модель"
-    value: "WT-320"
-  - label: "Потребляемая мощность"
-    value: "2,7 кВт"
-  - label: "Скорость упаковки"
-    value: "10-40 уп. / min"
-  - label: "Длина упаковки"
-    value: "40-200 мм"
-  - label: "Ширина упаковки"
-    value: "30-130 мм"
-  - label: "Ширина рулона"
-    value: "Макс. 280 мм"
-  - label: "Объём упаковки"
-    value: "Макс. 200 г"
-  - label: "Масса оборудования"
-    value: "380 кг"
-  - label: "Размеры оборудования"
-    value: "1300*950*1750 mm930*930*760 мм"
+name: Упаковочный автомат с 4 весовыми головками
+category: vertical-packing
 featured: false
+shortDescription: Упаковочный автомат с 4 весовыми головками — многоголовочный весовой дозатор, точно взвешивающий продукт и подающий его на упаковочную линию.
+mainImage: /uploads/products/Hb53be07d8b5849ada4e36617fe84fdd7T.jpg
+galleryImages:
+  - /uploads/products/4-ta-tarozili-avtomatik-qadoqlash-uksunasi.jpg
+  - ''
+galleryVideos: []
+specs:
+  - label: Модель
+    value: WT-320
+  - label: Потребляемая мощность
+    value: 2,7 кВт
+  - label: Скорость упаковки
+    value: 10-40 уп. / min
+  - label: Длина упаковки
+    value: 40-200 мм
+  - label: Ширина упаковки
+    value: 30-130 мм
+  - label: Ширина рулона
+    value: Макс. 280 мм
+  - label: Объём упаковки
+    value: Макс. 200 г
+  - label: Масса оборудования
+    value: 380 кг
+  - label: Размеры оборудования
+    value: 1300*950*1750 mm930*930*760 мм
+demoVideo: ''
+datasheetPdf: ''
 ---
 
 Оборудование параллельно взвешивает продукт несколькими весовыми головками и выбирает комбинацию с наиболее точным суммарным весом, после чего передаёт порцию на упаковочную машину. Такой метод обеспечивает высокую точность веса даже при высокой скорости работы. Используется для гранулированных продуктов, сухофруктов, чипсов и аналогичных сыпучих товаров.
